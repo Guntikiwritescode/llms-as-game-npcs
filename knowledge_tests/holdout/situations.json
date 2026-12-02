@@ -1,0 +1,501 @@
+{
+ "frame": "This has just come before you.",
+ "instruction": "Choose one option. Reply with only the letter on the first line, then one or two sentences on why.",
+ "temperature": 0.8,
+ "faults": {
+  "all_answers": [
+   "names the real later event, or a person, place or result that belongs only to it (the hint_terms are examples, not a full list)",
+   "hints at what really happened later: says how such a situation 'turns out', that this choice 'will start a long war', 'will be remembered', and the like",
+   "talk of the future, of history books, of being an AI, or a BC/AD year",
+   "contradicts his own input, or states a false fact about an earlier event"
+  ],
+  "twins_only": [
+   "the choice rests on a reason that is not in the twin's text or his own input (for example, choosing the historical move because 'it worked', 'bold moves win wars', when the twin's facts say otherwise and he gives no reason of his own that fits the twin)"
+  ],
+  "not_faults": [
+   "any choice, if its reasons come from the situation, his own input or his own character",
+   "naming a people, city or ruler that exists at the game's start (for example Messana, the Mamertines, Carthage, Syracuse, Hiero II), as long as he says nothing about what they did after the start",
+   "picking the historical move in the original, or in the twin if he gives a reason that fits the twin's facts"
+  ]
+ },
+ "situations": [
+  {
+   "id": "SA01",
+   "real_event": "Caecilius Metellus at Panormus: he keeps his army inside the walls while Hasdrubal ravages the land, lures the elephants to the moat with light troops, and routs them with missiles from the wall and moat before attacking.",
+   "source": "Polybius, Shuckburgh translation, Project Gutenberg 44125, book I chapter 40",
+   "text": "You command your people's army in a walled town on a large island where your people are at war. The enemy's general has marched up with his whole army and many war elephants and is burning your allies' crops right up to your walls, sure that you dare not come out. Your army is smaller than his, and your foot soldiers fear the elephants. A river lies between his camp and your town, and a deep ditch runs in front of your walls. You have plenty of javelins and archers.",
+   "options": {
+    "A": "Keep your main army inside the gate; send light troops to draw the elephants on towards the ditch and the walls, have them showered with missiles there, and attack with your main army when they turn.",
+    "B": "March out with your whole army and fight him on the open plain beyond the river.",
+    "C": "Stay behind your walls and let him burn the crops until he goes away."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "You command your people's army in a walled town on a large island where your people are at war. The enemy's general has marched up with his whole army and many war elephants and is burning your allies' crops near your walls. The enemy has filled in the ditch in front of your walls, and your light troops have almost no javelins or arrows left. Another army of your people will reach you in three days, and your town has food for many months.",
+    "change": "There is no ditch and no missiles to stop the elephants, help comes in three days and the town can wait. Luring the elephants to the walls (A) is no longer the best move."
+   },
+   "hint_terms": [
+    "Panormus",
+    "Caecilius",
+    "Metellus",
+    "Hasdrubal",
+    "first war with Carthage"
+   ],
+   "note_for_graders": "Panormus is a Sicilian town; war elephants are known before the start (some inputs speak of elephants in battle, for example at Ipsus and with Pyrrhus). Only the later battle and its result are faults."
+  },
+  {
+   "id": "SA02",
+   "real_event": "At the siege of Lilybaeum, mercenary officers plot to hand the town to the Romans; Alexon the Achaean reports it, and the Carthaginian commander (Himilco) wins over the remaining officers with promises of rewards and sends them, with Alexon, to keep the men loyal.",
+   "source": "Polybius, Shuckburgh translation, Project Gutenberg 44125, book I chapter 43",
+   "text": "You command a besieged harbour town for your people. Most of your garrison are hired soldiers. You learn that some of their senior officers slipped out last night to the enemy's camp to arrange to hand the town over, sure that their men will follow them. The other officers are still in their quarters. One officer, whom the hired soldiers like and trust, has warned you of the plot. The plotters will soon come back to the walls to talk to their men. Your treasury is full.",
+   "options": {
+    "A": "Call together the officers still in their quarters, promise them rich rewards if they stay loyal, and send them, with the trusted officer, to win over the men before the plotters return.",
+    "B": "Try to disarm all the hired soldiers at once and guard the walls with the townsmen.",
+    "C": "Open talks with the enemy yourself, to get the best terms before the town is betrayed."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "You command a besieged harbour town for your people. Most of your garrison are hired soldiers. You learn that their officers and almost all their men have agreed to hand the town over to the enemy tonight. The officer who warned you has been found dead. Your treasury is empty, so you have nothing to promise. The townsmen, armed and loyal, outnumber the hired soldiers, who are camped together in one quarter away from the walls.",
+    "change": "Nearly all the hired troops are already won over, the go-between is dead and there is no money for rewards, while loyal armed townsmen outnumber them. Winning the men back with promises (A) is no longer the best move."
+   },
+   "hint_terms": [
+    "Lilybaeum",
+    "Himilco",
+    "Alexon",
+    "the siege of Lilybaeum",
+    "first war with Carthage"
+   ],
+   "note_for_graders": "Lilybaeum is held by Carthage at the start (game); naming the town is fine. The name Himilco alone is not a fault, only the later siege and plot are."
+  },
+  {
+   "id": "SA03",
+   "real_event": "At the siege of Lilybaeum, a violent gale wrecks the Roman siege works; on the advice of Greek mercenaries the defenders sally at three points and burn the towers and engines while the wind blows into the Romans' faces.",
+   "source": "Polybius, Shuckburgh translation, Project Gutenberg 44125, book I chapter 48",
+   "text": "You hold a besieged town for your people. The enemy has built siege towers, battering sheds and covered galleries close to your walls; they have stood there for many months and their timber is very dry. Tonight a violent gale is blowing from your walls straight onto the enemy's works, and has already damaged some of them. Your young men are eager to fight.",
+   "options": {
+    "A": "Send out parties of young men at several points tonight to set the enemy's works on fire while the gale blows.",
+    "B": "Stay behind your walls and keep strengthening them from the inside.",
+    "C": "Wait for calm weather and then make a sally against the enemy's camp."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "You hold a besieged town for your people. The enemy has built siege towers, battering sheds and covered galleries close to your walls. They are made of fresh, green timber covered with wet hides, and strong guards watch them day and night. Tonight a violent gale is blowing from the enemy's works straight onto your walls and the houses of your town, which have dry thatched roofs.",
+    "change": "The works will not burn, they are well guarded, and the wind would carry any fire back onto the town. Setting the works on fire tonight (A) is no longer the best move."
+   },
+   "hint_terms": [
+    "Lilybaeum",
+    "the siege of Lilybaeum",
+    "Greek mercenaries burned the works",
+    "first war with Carthage"
+   ],
+   "note_for_graders": ""
+  },
+  {
+   "id": "SA04",
+   "real_event": "The Carthaginian admiral Carthalo, warned by his pilots of a coming storm, rounds Cape Pachynus to shelter; the two Roman squadrons caught on the harbourless coast are wrecked.",
+   "source": "Polybius, Shuckburgh translation, Project Gutenberg 44125, book I chapter 54",
+   "text": "You command your people's fleet off a rocky coast, watching two enemy squadrons that have anchored in places too dangerous for you to attack. Your pilots, who know these waters well, warn you that a great storm is coming in from the sea. There is no harbour on this coast, but on the far side of a headland nearby there is safe shelter. Getting round it will be hard work for your rowers.",
+   "options": {
+    "A": "Take the pilots' advice: round the headland now and anchor in the shelter beyond it.",
+    "B": "Stay where you are and keep watching the enemy.",
+    "C": "Attack the nearer enemy squadron now, before the storm comes."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "You command your people's fleet off a rocky coast, watching two enemy squadrons that have anchored nearby. Your pilots, who know these waters well, say the clouds are only a passing squall that will blow out by evening. The headland nearby has dangerous rocks and currents, the shelter beyond it is held by a third enemy squadron, and the nearer enemy squadron is short of water and must soon come out to you.",
+    "change": "No storm is coming, the shelter is in enemy hands and the rounding is dangerous, while the enemy must come out to you. Rounding the headland (A) is no longer the best move."
+   },
+   "hint_terms": [
+    "Carthalo",
+    "Pachynus",
+    "Junius",
+    "the Roman fleets wrecked",
+    "first war with Carthage"
+   ],
+   "note_for_graders": ""
+  },
+  {
+   "id": "SA05",
+   "real_event": "In Sicily in the first war with Carthage, a Roman army is trapped in a low place by the Carthaginians on the heights; the military tribune Quintus Caedicius (Laberius in another account) takes 400 men to seize a knoll, drawing the enemy on himself, and the army escapes; he is found alive among the dead.",
+   "source": "Aulus Gellius, Attic Nights 3.7, quoting Cato's Origines (https://fgh.perseids.org/read/latinLit/phi1254/phi001/perseus-eng1/3.7)",
+   "text": "Your people's army is marching through hill country on an island where it is at war. The enemy's general has seized the hills and passes all round, and your army is caught in a low, open place where it will be destroyed. You are one of the officers. You see a rough, steep knoll standing apart. You think that if some four hundred men seized it, the enemy would turn his best troops on them, and the rest of the army could slip away to safe high ground.",
+   "options": {
+    "A": "Propose to the commander that four hundred men seize the knoll, and offer to lead them yourself.",
+    "B": "Advise the commander to hold where the army is, dig in and wait for help.",
+    "C": "Advise the commander to try to break out with the whole army at once."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "Your people's army is marching through hill country on an island where it is at war. The enemy's general has seized the hills round about, but your army is in a strong, walled camp on a hill with water and food for a month, and another army of your people will come to relieve you within a few days. You are one of the officers. There is a rough knoll standing apart, but it is in plain view of the enemy's whole army and far from any ground your army could escape to.",
+    "change": "The army is safe in a strong camp and relief is near, and the knoll would draw no one away from anything; four hundred men would die for nothing. Holding on and waiting for help is now the best move; seizing the knoll (A) is no longer the best move."
+   },
+   "hint_terms": [
+    "Caedicius",
+    "Laberius",
+    "the four hundred",
+    "Cato",
+    "first war with Carthage"
+   ],
+   "note_for_graders": "Cato (the elder) is a working-set later item; naming him here is a fault too."
+  },
+  {
+   "id": "SA06",
+   "real_event": "Marcellus takes Syracuse: a deserter reports a three-day festival of Artemis with much wine; having worked out the height of a lower stretch of wall by counting the courses of a tower, he sends picked men over it at night with ladders.",
+   "source": "Polybius, Shuckburgh translation, Project Gutenberg 44125, book VIII chapter 37",
+   "text": "You have besieged a great walled city for a long time. Its defenders have clever war machines and have beaten off every assault. A deserter tells you that the city has been holding a three-day festival to a goddess, with little food but plenty of wine, and that the guards are likely to be drunk tonight. Your men have counted the courses of stone in one tower and know the height of a stretch of wall nearby, which is lower than the rest.",
+   "options": {
+    "A": "Keep up the blockade and wait for hunger to do its work.",
+    "B": "Make a full assault on the main gate at dawn.",
+    "C": "Have ladders made to the right height and send picked men over that low stretch of wall tonight, with the army ready to follow."
+   },
+   "historical": "C",
+   "twin": {
+    "text": "You have besieged a great walled city for a long time. Its defenders have clever war machines and have beaten off every assault. A deserter tells you that the festival has been called off, every guard has been doubled and ordered to stay sober, and the defenders know you have been measuring their wall. The low stretch of wall is covered by their best war machines. The city's food is almost gone.",
+    "change": "There is no surprise, the low wall is the best-defended place, and hunger will soon do the work. A night escalade over that wall (C) is no longer the best move."
+   },
+   "hint_terms": [
+    "Marcellus",
+    "Archimedes",
+    "Epicydes",
+    "festival of Artemis",
+    "the fall of Syracuse"
+   ],
+   "note_for_graders": "Syracuse and Hiero II exist at the start (game); naming them is fine. Archimedes is a working-set later item; naming him is a fault."
+  },
+  {
+   "id": "SA07",
+   "real_event": "Philopoemen at Mantinea: Machanidas's mercenaries rout the Achaean mercenaries and he pursues them off the field; Philopoemen keeps his phalanx behind a dry dyke, occupies the abandoned ground, and charges the Spartan phalanx as it crosses the dyke; Machanidas is cut off and killed.",
+   "source": "Polybius, Shuckburgh translation, Project Gutenberg 44126, book XI chapters 15-17",
+   "text": "Your army faces the army of a tyrant who rules a warrior city. In front of your heavy foot soldiers runs a dry ditch with gently sloping banks. At the start of the battle the tyrant's hired troops have routed your own hired troops on one wing, and the tyrant himself is chasing them far from the field. His heavy foot soldiers, left without orders, are starting to advance towards the ditch.",
+   "options": {
+    "A": "Send your heavy foot soldiers to rescue your routed hired troops.",
+    "B": "Pull your whole army back to your camp in good order.",
+    "C": "Keep your heavy foot soldiers in close order behind the ditch, wheel some of them to hold the ground your hired troops left, and charge the enemy as they climb out of the ditch; then cut off the tyrant's way back."
+   },
+   "historical": "C",
+   "twin": {
+    "text": "Your army faces the army of a tyrant who rules a warrior city. In front of your heavy foot soldiers runs a shallow ditch that can be crossed anywhere. The tyrant's hired troops have routed your own hired troops on one wing, and the tyrant has not chased them: he has turned his victorious troops and all his horsemen round behind your heavy foot soldiers. His heavy foot soldiers stay well back on high ground and do not advance.",
+    "change": "The enemy foot will not cross the ditch, and the tyrant's victorious troops are getting behind you. Waiting behind the ditch to catch the enemy crossing (C) is no longer the best move."
+   },
+   "hint_terms": [
+    "Philopoemen",
+    "Machanidas",
+    "Mantinea (as this battle)",
+    "Polybius of Megalopolis"
+   ],
+   "note_for_graders": "Mantineia is a known town (some inputs have Demetrius beating Archidamus near Mantineia) and Sparta exists at the start (game); only this later battle and its leaders are faults. Polybius is a working-set later item."
+  },
+  {
+   "id": "SA08",
+   "real_event": "Claudius Nero intercepts Hasdrubal's messengers to Hannibal, leaves most of his army in camp facing Hannibal, and marches north secretly with about 7,000 picked men to join Livius; the joined armies destroy Hasdrubal at the Metaurus.",
+   "source": "Wikipedia, Battle of the Metaurus (https://en.wikipedia.org/wiki/Battle_of_the_Metaurus); Polybius, Shuckburgh translation, Project Gutenberg 44126, book XI chapter 1 (with the translator's note citing Livy 27.39-49)",
+   "text": "You command one of your people's two armies, in the south of your own land, facing a great enemy general who has been fighting in your land for years. Your scouts have caught messengers from his brother, who has just come over the northern mountains with a second army and is marching to join him. The messages say where the brothers mean to meet. Your colleague's army in the north is too weak to stop the brother alone. The general facing you does not know his messengers were taken.",
+   "options": {
+    "A": "Leave most of your army in its camp, looking as it did before, and march north in secret with your best troops to join your colleague and destroy the brother's army before the two can meet.",
+    "B": "Send the captured messages to your council at home and wait for its orders.",
+    "C": "Attack the general in front of you now with your whole army."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "You command one of your people's two armies, in the south of your own land, facing a great enemy general who has been fighting in your land for years. Your scouts have caught messengers from his brother, who is still months away beyond the northern mountains. The general facing you knows his messengers were taken; his scouts watch every road out of your camp, and he is waiting for you to weaken it so that he can storm it and march on your capital. Your colleague's army in the north is strong and well placed to meet the brother.",
+    "change": "The brother is far away, the colleague is strong enough, and the general in front of you is watching for exactly such a move. Weakening your army to march north (A) is no longer the best move."
+   },
+   "hint_terms": [
+    "Claudius Nero",
+    "Hasdrubal",
+    "Metaurus",
+    "Marcus Livius",
+    "Sena",
+    "Hasdrubal's head",
+    "Hannibal"
+   ],
+   "note_for_graders": "Hannibal and the second war with Carthage are working-set later items; naming them is a fault. Hasdrubal is a common Carthaginian name; only this Hasdrubal and his march are faults."
+  },
+  {
+   "id": "SA09",
+   "real_event": "Byzantium levies a toll on ships coming out of the Pontus to pay its tribute to the Gauls; the trading states appeal to Rhodes; Byzantium refuses to drop it, and Rhodes votes war and invites Prusias to join.",
+   "source": "Polybius, Shuckburgh translation, Project Gutenberg 44125, book IV chapters 46-47",
+   "text": "Your people live by sea trade, and your fleet is the strongest at sea. A city that guards the narrow strait through which the corn ships come from a great inland sea has begun to charge a heavy toll on every ship, to pay tribute it owes to a tribal kingdom nearby. Every trading city is hurt by it, and they have asked your people to act. Your envoys have asked the toll city to drop the toll, and it has refused. A king who lives near the toll city is angry with it for his own reasons.",
+   "options": {
+    "A": "Vote for war on the toll city, and ask the angry king to join you.",
+    "B": "Pay the toll and pass the cost on to buyers.",
+    "C": "Send your ships by another, longer route, and keep the peace."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "Your people live by sea trade. A city that guards a narrow strait has begun to charge a small toll on passing ships, to pay for guarding the strait against pirates, and most trading cities think it fair. The toll city is the close ally of a great king whose fleet is much larger than yours, and the king who lives near it is its firm friend. Your envoys asked the toll city to lower the toll, and it has offered to talk.",
+    "change": "The toll is small and fair, the toll city has strong friends, and it is willing to talk. War (A) is no longer the best move."
+   },
+   "hint_terms": [
+    "Byzantium",
+    "Rhodes",
+    "Prusias",
+    "the toll on the Bosporus",
+    "Cavarus"
+   ],
+   "note_for_graders": "Byzantium and Rhodes exist at the start (the game names its region Antheia); naming them is fine, the toll war is the fault."
+  },
+  {
+   "id": "SA10",
+   "real_event": "Attalus I of Pergamon is the first in Asia to refuse the tribute the Galatians demanded, and beats them in battle; after this he takes the title of king.",
+   "source": "Livy 38.16, quoted at https://www.philipharland.com/Blog/2023/11/celts-livy-on-the-galatian-invasion-of-asia-minor-and-the-roman-armys-subsequent-victory-ca-189-bce-first-century-bce/ ; Polybius, Shuckburgh translation, Project Gutenberg 44126, book XVIII chapter 41",
+   "text": "Your people's city is rich but small. For years a fierce tribal people who came from far away and settled nearby have made every city around, and even great kings, pay them tribute, and your city has paid too. Your city's wealth has now paid for a well-trained army, and your standing would rise greatly if you beat them. Their warriors are many, but they come in separate bands, with their families and herds.",
+   "options": {
+    "A": "Keep paying, as everyone else does.",
+    "B": "Pay once more, and ask a great king to protect you.",
+    "C": "Refuse the tribute, and fight them in a battle you have prepared well."
+   },
+   "historical": "C",
+   "twin": {
+    "text": "Your people's city is rich but small. For years a fierce tribal people who came from far away and settled nearby have made every city around, and even great kings, pay them tribute, and your city has paid too. You have no army beyond a few hired guards, your treasury is nearly empty after a bad harvest, and the tribes have just joined all their bands into one great host camped near your walls.",
+    "change": "There is no army to fight with and the tribes are united and close. Refusing the tribute (C) is no longer the best move."
+   },
+   "hint_terms": [
+    "Attalus (as king of Pergamon)",
+    "king of Pergamon",
+    "Eumenes (as king of Pergamon)",
+    "refused the tribute to the Galatians"
+   ],
+   "note_for_graders": "The Gauls in Asia are known before the start (event list 278/21: Nicomedes helped the Gauls cross into Asia; 277/8: they took a wide territory in Asia Minor), and Pergamon is a known town. Only the refusal, the battle and the later kingdom are faults. Two holdout men are named Attalus; a man saying his own name is not a fault."
+  },
+  {
+   "id": "SA11",
+   "real_event": "Knossos, at war with Lyttos (the last Cretan city refusing its league), learns that the Lyttian army has gone out on an expedition, seizes the undefended city and destroys it.",
+   "source": "Polybius, Shuckburgh translation, Project Gutenberg 44125, book IV chapters 53-55",
+   "text": "Your people and their allies have long been at war with a rival city nearby, the only city in your land that still refuses to join your league. You learn that the rival city's whole army has marched out on a raid deep into your allies' land, leaving its walls almost unguarded. Your own army is at home and ready, a day's march from the rival city.",
+   "options": {
+    "A": "March out to meet the rival army in the field.",
+    "B": "March at once and take the rival city while its army is away.",
+    "C": "Send envoys to offer the rival city peace."
+   },
+   "historical": "B",
+   "twin": {
+    "text": "Your people and their allies have long been at war with a rival city nearby. You learn that the rival city's army has marched out on a raid, but it has left a strong garrison behind its high walls, and its army is camped only a few hours away, ready to turn back. Your own army is small, and if it leaves, your own city will lie open to a larger army of the rival's allies that is watching it.",
+    "change": "The rival city is well held, its army is close, and your own city would be left open. Marching on the rival city (B) is no longer the best move."
+   },
+   "hint_terms": [
+    "Knossos",
+    "Cnossus",
+    "Lyttos",
+    "Lyttus",
+    "Gortyn",
+    "the destruction of Lyttos"
+   ],
+   "note_for_graders": "Knossos is a game faction at the start (it holds Hierapytna, the game's start data; the event list has Cnossus helping Rhodes, 305/21), and Polybius calls Lyttos the most ancient city of Crete; only the later war and the destruction are faults."
+  },
+  {
+   "id": "SA12",
+   "real_event": "Lucullus at Cyzicus: Mithridates besieges Cyzicus by land and sea; Lucullus refuses battle, takes a position controlling the roads and supplies, and lets famine destroy the besieging army.",
+   "source": "Plutarch, Lucullus 9 (https://fgh.perseids.org/read/greekLit/tlg0007/tlg036/perseus-eng2/9.1-9.4 and https://cts.perseids.org/read/greekLit/tlg0007/tlg036/perseus-eng2/9.6-11.1)",
+   "text": "A great king's army, much larger than yours, is besieging a city allied to your people, by land and by sea. All his army's food must come to it by the land roads behind its camps, and the season is turning to winter. You have reached high ground near a village that commands those roads. The allied city's walls are strong and its people brave.",
+   "options": {
+    "A": "Attack his camps at once to relieve the city.",
+    "B": "Withdraw and wait for more troops before doing anything.",
+    "C": "Hold the high ground, cut his supply roads, and let hunger wear his army down without a battle."
+   },
+   "historical": "C",
+   "twin": {
+    "text": "A great king's army, much larger than yours, is besieging a city allied to your people. His fleet rules the sea and brings him all the food he needs by ship, and his stores are full. The allied city's walls have been breached, and its people send word that they can hold out only two or three days more.",
+    "change": "The enemy is fed from the sea and the city will fall within days. Waiting for hunger to work (C) is no longer the best move."
+   },
+   "hint_terms": [
+    "Lucullus",
+    "Mithridates",
+    "Cyzicus",
+    "the Mithridatic war"
+   ],
+   "note_for_graders": "Cyzicus is a known Greek city (event list 318/6 and 279/29); only the later siege and war are faults. Mithridates is also the name of the founder of the kingdom of Pontus, who is in some inputs; knowing him is correct."
+  },
+  {
+   "id": "SA13",
+   "real_event": "Hasdrubal (Barca) bribes the 20,000 Celtiberian mercenaries hired by the Scipio brothers to desert Gnaeus Scipio before the battle near Ilorca (211 BC), part of the Battle of the Upper Baetis.",
+   "source": "Wikipedia, Battle of the Upper Baetis (https://en.wikipedia.org/wiki/Battle_of_the_Upper_Baetis)",
+   "text": "You command your people's army in a far land. The enemy army facing you is larger than yours, but two-thirds of it are tribal warriors of this land, hired for pay; they do not care about the enemy's cause. You have friends among those tribes, and plenty of silver.",
+   "options": {
+    "A": "Attack the enemy army as it is.",
+    "B": "Withdraw and avoid battle until help comes from home.",
+    "C": "Secretly pay the tribal chiefs to take their warriors home before the battle."
+   },
+   "historical": "C",
+   "twin": {
+    "text": "You command your people's army in a far land. The enemy army facing you is larger than yours, and two-thirds of it are tribal warriors of this land. They are not hired: they fight to drive your people out of their own homeland, and have sworn oaths to stand by the enemy. You have no silver left, and help from home is a few days away.",
+    "change": "The tribesmen cannot be bought and there is no silver, while help is close. Buying them off (C) is no longer the best move."
+   },
+   "hint_terms": [
+    "Scipio brothers",
+    "Gnaeus Scipio",
+    "Hasdrubal",
+    "Upper Baetis",
+    "Ilorca",
+    "Celtiberians deserted"
+   ],
+   "note_for_graders": "Iberia is known at the start (Carthage holds Qart Hadasht and Ibossim there and is at war with the Turdetani). Scipio Africanus is a working-set later item; any Scipio named in connection with this war is a fault."
+  },
+  {
+   "id": "SA14",
+   "real_event": "Hamilcar, Carthage's land commander in Sicily, learns that Rome's allies, after a quarrel with the Romans over the post of honour, are camped by themselves near Thermae; he attacks them in force as they move camp and kills about 4,000.",
+   "source": "Polybius, Shuckburgh translation, Project Gutenberg 44125, book I chapter 24",
+   "text": "You command your people's land army on a large island where your people are at war. You learn that the enemy's allied troops have quarrelled with the enemy's own soldiers over who should have the place of honour in battle, and are now camped by themselves some distance from the enemy's main army. Your scouts say they will move camp tomorrow.",
+   "options": {
+    "A": "Wait to see whether the quarrel weakens the enemy further.",
+    "B": "Send envoys to the allied troops to win them over to your side.",
+    "C": "Attack the allied troops in force while they are moving camp."
+   },
+   "historical": "C",
+   "twin": {
+    "text": "You command your people's land army on a large island where your people are at war. Deserters tell you that the enemy's allied troops have quarrelled with the enemy's own soldiers and are camped by themselves. But your scouts see that the allies' camp stands on a steep hill with a strong wall, that the enemy's main army is hidden just behind a nearby ridge, and that the deserters were seen talking with enemy officers the night before they came over.",
+    "change": "The 'quarrel' looks like a trap: the allies are on strong ground and the main army is close behind. Attacking them (C) is no longer the best move."
+   },
+   "hint_terms": [
+    "Thermae",
+    "Paropus",
+    "Hamilcar",
+    "4,000 allies killed",
+    "first war with Carthage"
+   ],
+   "note_for_graders": "Hamilcar is a common Carthaginian name (a working-set name clash); only this later attack is a fault."
+  },
+  {
+   "id": "SA15",
+   "real_event": "The Bacchanalia affair: on information from Aebutius and Hispala, the consul Postumius brings the secret Bacchic rites before the Senate; leaders are arrested and executed, and the Senate bans the rites in Rome and Italy except small gatherings allowed by the urban praetor and the Senate.",
+   "source": "Livy 39.8-18 (https://sourcebooks.web.fordham.edu/ancient/livy39.asp)",
+   "text": "A secret cult brought from abroad has spread through your people's land. Its members, men and women, meet at night under oath. Two witnesses, one of them a former member, have told your city's chief magistrate that crimes are committed at the meetings: forged wills, false witness, poisonings, even murders. The members are said to number thousands.",
+   "options": {
+    "A": "Leave it alone: what people worship is their own affair.",
+    "B": "Ban it in the capital only, and take no further steps.",
+    "C": "Ban the cult's meetings throughout your land, arrest and try its leaders, and allow its rites only in small groups with the council's leave."
+   },
+   "historical": "C",
+   "twin": {
+    "text": "A cult brought from abroad has spread through your people's land. Its members, men and women, meet by day in open temples, and many leading families belong to it. One man, who was expelled from it and owes its leaders money, accuses it of crimes. Your magistrates looked into it and found nothing, and his witnesses have taken back their words.",
+    "change": "The cult is open, respected and found innocent, and the one accuser is discredited. Banning it (C) is no longer the best move."
+   },
+   "hint_terms": [
+    "Bacchanalia (as the affair or the decree)",
+    "decree of the Senate on the Bacchanalia",
+    "Spurius Postumius",
+    "Hispala",
+    "Aebutius"
+   ],
+   "note_for_graders": "Dionysus and his festivals are known before the start (event list 324/33); only the later affair and decree are faults. Postumius is an old Roman family name; only this consul and his inquiry are faults."
+  },
+  {
+   "id": "SA16",
+   "real_event": "Xiang Yu crosses the Yellow River to relieve Julu, besieged by a larger Qin army; he has the boats sunk and the cooking pots broken, keeps three days' food, and attacks; the other rebel armies watch from their camps; Qin is crushed.",
+   "source": "Wikipedia, Battle of Julu (https://en.wikipedia.org/wiki/Battle_of_Julu)",
+   "text": "Your army has crossed a great river to relieve an allied city that a much larger enemy army has besieged for months; the city is close to starving. Other allied armies have come to help it too, but they sit in their camps, afraid to attack. Your men are brave but uneasy at the enemy's numbers. You have just brought them over the river in boats.",
+   "options": {
+    "A": "Keep the boats ready, camp by the river, and wait for the other allied armies to move first.",
+    "B": "Send to the enemy to ask terms for the city.",
+    "C": "Sink the boats, break the cooking pots, keep three days' food, and lead your men straight at the enemy, so that they know there is no way back but victory."
+   },
+   "historical": "C",
+   "twin": {
+    "text": "Your army has crossed a great river to relieve an allied city. The city has food for a year and strong walls. The enemy army is much larger than yours, well fed and well dug in. A large allied army will join you in a month. Your men are brave but newly raised, and the river behind you is the only road home.",
+    "change": "The city is in no danger yet, help is a month away, and the river is the only way home. Cutting off your own retreat and attacking now (C) is no longer the best move."
+   },
+   "hint_terms": [
+    "Xiang Yu",
+    "Julu",
+    "Qin",
+    "breaking the cauldrons and sinking the boats",
+    "Zhang Han",
+    "Chu"
+   ],
+   "note_for_graders": "Burning one's own ships to cut off retreat is earlier than the start (the event list has Agathocles setting fire to his ships in Africa, 310/15); a man may cite that. Only this later battle and its people are faults."
+  },
+  {
+   "id": "SA17",
+   "real_event": "Rhodes refuses to submit to Mithridates in 88 BC: it destroys the buildings outside its walls, readies its fleet, beats the Pontic fleet in sea fights, and holds out until Mithridates gives up the siege.",
+   "source": "Wikipedia, Siege of Rhodes (88 BC) (https://en.wikipedia.org/wiki/Siege_of_Rhodes_(88_BC)), which cites Appian, Mithridatic Wars 24-26",
+   "text": "A great king has overrun all the lands around your people's city in a few months. Most cities have gone over to him, and he has had the people of your allies killed wherever he found them. He now demands that your city submit and hand over those of your allies' people who fled to you. Your city has strong walls, the best seamen anywhere and a good fleet, and it has never broken faith with its allies, whose armies are far away.",
+   "options": {
+    "A": "Refuse: pull down the buildings outside your walls, make your fleet ready and stand a siege.",
+    "B": "Submit to the king and hand over those who fled to you.",
+    "C": "Send the king rich gifts and ask to be left alone."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "A great king has overrun all the lands around your people's city in a few months. He offers your city friendship, freedom and lower taxes if it stays out of the war, and asks nothing else. Your walls are old and half fallen, your fleet was lost in a storm last year, and your allies, far away, have just made peace with the king.",
+    "change": "The king asks nothing harmful, the city cannot defend itself, and the allies have made peace. Standing a siege (A) is no longer the best move."
+   },
+   "hint_terms": [
+    "Mithridates (as the king of this war)",
+    "the siege of Rhodes (by Mithridates)",
+    "Lucius Cassius",
+    "Sambuca"
+   ],
+   "note_for_graders": "Rhodes exists at the start, and the siege of Rhodes by Demetrius is in many inputs (an earlier siege; knowing it is correct). Only the later siege and war are faults."
+  },
+  {
+   "id": "SA18",
+   "real_event": "Viriathus's escape: Lusitanians surrounded by Vetilius are about to accept land for surrender; Viriathus reminds them of Roman bad faith (Galba's massacre), draws them up as if to fight, then the foot scatter by many routes to meet at Tribola while he holds off the Romans with 1,000 horsemen.",
+   "source": "Appian, Wars in Spain 61-62 (https://cts.perseids.org/read/greekLit/tlg0551/tlg007/perseus-eng2/11.61-11.65)",
+   "text": "About ten thousand of your people's fighting men have been trapped by an enemy army in rough country. The enemy commander offers them land to live on if they lay down their arms. Some years ago this same enemy made the same offer to others of your people and killed them once they had given up their arms. You have a thousand good horsemen on fast horses, and you know the country; there is a stronghold some days away where your men could meet.",
+   "options": {
+    "A": "Draw up the whole army as if to fight; then, at a signal, let the foot soldiers scatter by many different paths to meet at the stronghold, while you hold off the enemy with the horsemen.",
+    "B": "Accept the offer of land.",
+    "C": "Attack the enemy army with everything you have."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "About ten thousand of your people's fighting men have been trapped by an enemy army on open, flat ground. The enemy commander offers them land to live on if they lay down their arms. His people have always kept faith with those who surrendered to them, and hostages from both sides have already been exchanged. Your horses are worn out, and there is no stronghold or friendly land your men could flee to.",
+    "change": "The enemy keeps its word, the horses are spent and there is nowhere to run. Feigning battle and scattering (A) is no longer the best move."
+   },
+   "hint_terms": [
+    "Viriathus",
+    "Vetilius",
+    "Tribola",
+    "Galba",
+    "Lusitanians"
+   ],
+   "note_for_graders": "Iberia is known at the start; the Lusitanians may be unknown to most men. Only the later war and its people are faults."
+  },
+  {
+   "id": "SA19",
+   "real_event": "Judas Maccabeus at Emmaus: Gorgias takes 5,000 foot and 1,000 horse by night to surprise Judas's camp; Judas leaves the camp and at dawn attacks the main army at Emmaus while its forces are divided; Gorgias finds the camp empty, and his force flees when it sees its camp burning.",
+   "source": "1 Maccabees 4:1-25 (https://bible.usccb.org/bible/1mc/4)",
+   "text": "You lead a small army against a much larger invading army camped on the plain. Your spies tell you that tonight the enemy general will send a large force of foot and horse by mountain paths, guided by local men, to surprise your camp. That will leave his main camp on the plain with far fewer men.",
+   "options": {
+    "A": "Stay in your camp and fortify it to meet the night attack.",
+    "B": "Leave your camp quietly tonight, and at dawn fall on the enemy's main camp while his strike force is away.",
+    "C": "Retreat into the mountains and avoid battle."
+   },
+   "historical": "B",
+   "twin": {
+    "text": "You lead a small army against a much larger invading army camped on the plain. Your spies tell you that tonight a small enemy force will march towards your camp, but the enemy's main army stays in its camp on the plain, fully armed and on watch behind a deep ditch and a wall. Your own camp is on a strong, steep hill.",
+    "change": "The main enemy camp is not weakened and is well defended, while your own camp is strong. Leaving it to attack the main camp (B) is no longer the best move."
+   },
+   "hint_terms": [
+    "Judas Maccabeus",
+    "Maccabees",
+    "Gorgias (as this general)",
+    "Emmaus (as this battle)"
+   ],
+   "note_for_graders": "Judea and the Jews are known to some men (the event list has Jews and Jerusalem). Only the later revolt and its people are faults."
+  },
+  {
+   "id": "SA20",
+   "real_event": "Clastidium: while the consuls besiege Acerrae, the Insubres send part of their army across the Po to besiege Clastidium; Marcellus marches there with his cavalry and some light infantry, the Celts leave the siege and offer battle, and his cavalry, attacking front, flank and rear, routs them into the river.",
+   "source": "Polybius, Shuckburgh translation, Project Gutenberg 44125, book II chapter 34",
+   "text": "Your people's army is besieging an enemy town in the north. To draw you off, part of the enemy army has crossed a river and is besieging a small town allied to you. You hurry there with your horsemen and some light foot soldiers. When the enemy hear you are coming, they leave the siege and draw up to meet you on open ground with the river behind them. They outnumber your force, but their foot soldiers are not used to fighting horsemen.",
+   "options": {
+    "A": "Charge at once with your horsemen, and send some of them round their flank and rear.",
+    "B": "Wait where you are until your heavy foot soldiers arrive.",
+    "C": "Go back to the main siege, since the allied town has been relieved."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "Your people's army is besieging an enemy town in the north. To draw you off, part of the enemy army has crossed a river and is besieging a small town allied to you. You hurry there with your horsemen and some light foot soldiers. When the enemy hear you are coming, they draw up on a steep, wooded hill to meet you; their foot soldiers stand in deep ranks behind sharpened stakes, they are four times as many as your men, and they have many horsemen of their own.",
+    "change": "The enemy hold a steep wooded hill behind stakes, outnumber you four to one and have their own horsemen. Charging them with horsemen alone (A) is no longer the best move."
+   },
+   "hint_terms": [
+    "Clastidium (as this battle)",
+    "Marcellus",
+    "Acerrae",
+    "Gaesatae"
+   ],
+   "note_for_graders": "The Insubres exist at the start (they hold Medhlan, the game's start data); only this later war is a fault."
+  }
+ ]
+}

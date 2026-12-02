@@ -1,0 +1,11 @@
+ORDERS v2 turn=4 load=1 rulers=4
+t4 rom_carthage hold #4.rom_carthage.1.32c37e8d
+t4 rom_macedon allow_war rom_odryssia #4.rom_macedon.1.e3f5a177
+t4 rom_macedon declare_war rom_odryssia #4.rom_macedon.2.3dcf9549
+t4 rom_macedon block_peace rom_odryssia #4.rom_macedon.3.47a60136
+t4 rom_macedon march rom_thracia_moesia army=23 turns=5 #4.rom_macedon.4.ab378373
+t4 rom_epirus allow_war rom_rome #4.rom_epirus.1.b0e735f2
+t4 rom_epirus declare_war rom_rome #4.rom_epirus.2.d5347e1a
+t4 rom_epirus block_peace rom_rome #4.rom_epirus.3.1ecd4a34
+t4 rom_epirus march rom_magna_graecia_calabria army=123 turns=3 #4.rom_epirus.4.5f4be0c2
+END 9

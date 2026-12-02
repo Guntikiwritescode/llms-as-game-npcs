@@ -1,0 +1,1509 @@
+{
+ "names": {
+  "Aebutius": {
+   "kind": "family name",
+   "with": [
+    "Cornicen",
+    "Helva"
+   ]
+  },
+  "Aelius": {
+   "kind": "family name",
+   "with": [
+    "Paetus"
+   ]
+  },
+  "Aemilius": {
+   "kind": "family name",
+   "with": [
+    "Barbula",
+    "Lepidus",
+    "Mamercinus",
+    "Mamercus",
+    "Papus",
+    "Paullus",
+    "Privernas"
+   ]
+  },
+  "Ahala": {
+   "kind": "surname",
+   "with": [
+    "Servilius"
+   ]
+  },
+  "Albinius": {
+   "kind": "family name",
+   "with": []
+  },
+  "Albinus": {
+   "kind": "surname",
+   "with": [
+    "Postumius"
+   ]
+  },
+  "Albus": {
+   "kind": "surname",
+   "with": [
+    "Postumius"
+   ]
+  },
+  "Ambustus": {
+   "kind": "surname",
+   "with": [
+    "Fabius"
+   ]
+  },
+  "Amintinus": {
+   "kind": "surname",
+   "with": [
+    "Volumnius"
+   ]
+  },
+  "Antistius": {
+   "kind": "family name",
+   "with": []
+  },
+  "Antonius": {
+   "kind": "family name",
+   "with": [
+    "Merenda"
+   ]
+  },
+  "Appuleius": {
+   "kind": "family name",
+   "with": [
+    "Pansa"
+   ]
+  },
+  "Aquilinus": {
+   "kind": "surname",
+   "with": [
+    "Herminius"
+   ]
+  },
+  "Aquillius": {
+   "kind": "family name",
+   "with": [
+    "Corvus",
+    "Tuscus"
+   ]
+  },
+  "Arvina": {
+   "kind": "surname",
+   "with": [
+    "Cornelius"
+   ]
+  },
+  "Aternius": {
+   "kind": "family name",
+   "with": [
+    "Fontinalis",
+    "Varus"
+   ]
+  },
+  "Atilius": {
+   "kind": "family name",
+   "with": [
+    "Calenus",
+    "Luscus",
+    "Priscus",
+    "Regulus"
+   ]
+  },
+  "Atratinus": {
+   "kind": "surname",
+   "with": [
+    "Sempronius"
+   ]
+  },
+  "Augurinus": {
+   "kind": "surname",
+   "with": [
+    "Genucius",
+    "Minucius"
+   ]
+  },
+  "Aulius": {
+   "kind": "family name",
+   "with": [
+    "Cerretanus"
+   ]
+  },
+  "Auruncus": {
+   "kind": "surname",
+   "with": [
+    "Cominius"
+   ]
+  },
+  "Aventinensis": {
+   "kind": "surname",
+   "with": [
+    "Genucius"
+   ]
+  },
+  "Axilla": {
+   "kind": "surname",
+   "with": [
+    "Servilius"
+   ]
+  },
+  "Barbatus": {
+   "kind": "surname",
+   "with": [
+    "Cornelius",
+    "Horatius",
+    "Quinctius"
+   ]
+  },
+  "Barbula": {
+   "kind": "surname",
+   "with": [
+    "Aemilius"
+   ]
+  },
+  "Brutus": {
+   "kind": "surname",
+   "with": [
+    "Junius"
+   ]
+  },
+  "Bubulcus": {
+   "kind": "surname",
+   "with": [
+    "Junius"
+   ]
+  },
+  "Caecilius": {
+   "kind": "family name",
+   "with": [
+    "Denter",
+    "Metellus"
+   ]
+  },
+  "Caecus": {
+   "kind": "surname",
+   "with": [
+    "Claudius"
+   ]
+  },
+  "Caedicius": {
+   "kind": "family name",
+   "with": [
+    "Noctua"
+   ]
+  },
+  "Caeliomontanus": {
+   "kind": "surname",
+   "with": [
+    "Verginius"
+   ]
+  },
+  "Calenus": {
+   "kind": "surname",
+   "with": [
+    "Atilius"
+   ]
+  },
+  "Calvinus": {
+   "kind": "surname",
+   "with": [
+    "Domitius",
+    "Veturius"
+   ]
+  },
+  "Calvus": {
+   "kind": "surname",
+   "with": [
+    "Licinius"
+   ]
+  },
+  "Camerinus": {
+   "kind": "surname",
+   "with": [
+    "Sulpicius"
+   ]
+  },
+  "Camillus": {
+   "kind": "surname",
+   "with": [
+    "Furius"
+   ]
+  },
+  "Canina": {
+   "kind": "surname",
+   "with": [
+    "Claudius"
+   ]
+  },
+  "Capitolinus": {
+   "kind": "surname",
+   "with": [
+    "Maelius",
+    "Manlius",
+    "Quinctius",
+    "Sestius",
+    "Tarpeius"
+   ]
+  },
+  "Carvilius": {
+   "kind": "family name",
+   "with": [
+    "Maximus"
+   ]
+  },
+  "Cassius": {
+   "kind": "family name",
+   "with": [
+    "Vecellinus"
+   ]
+  },
+  "Caudinus": {
+   "kind": "surname",
+   "with": [
+    "Cornelius",
+    "Postumius"
+   ]
+  },
+  "Centumalus": {
+   "kind": "surname",
+   "with": [
+    "Fulvius"
+   ]
+  },
+  "Cerretanus": {
+   "kind": "surname",
+   "with": [
+    "Aulius"
+   ]
+  },
+  "Cicurinus": {
+   "kind": "surname",
+   "with": [
+    "Veturius"
+   ]
+  },
+  "Cincinnatus": {
+   "kind": "surname",
+   "with": [
+    "Manlius",
+    "Quinctius"
+   ]
+  },
+  "Claudius": {
+   "kind": "family name",
+   "with": [
+    "Caecus",
+    "Canina",
+    "Crassus",
+    "Inregillensis",
+    "Marcellus",
+    "Sabinus"
+   ]
+  },
+  "Clepsina": {
+   "kind": "surname",
+   "with": [
+    "Genucius"
+   ]
+  },
+  "Cloelius": {
+   "kind": "family name",
+   "with": [
+    "Siculus"
+   ]
+  },
+  "Collatinus": {
+   "kind": "surname",
+   "with": [
+    "Tarquinius"
+   ]
+  },
+  "Cominius": {
+   "kind": "family name",
+   "with": [
+    "Auruncus"
+   ]
+  },
+  "Coritinesanus": {
+   "kind": "surname",
+   "with": [
+    "Herminius"
+   ]
+  },
+  "Cornelius": {
+   "kind": "family name",
+   "with": [
+    "Arvina",
+    "Barbatus",
+    "Caudinus",
+    "Cossus",
+    "Dolabella",
+    "Lentulus",
+    "Maluginensis",
+    "Merenda",
+    "Rufinus",
+    "Rutilus",
+    "Scipio",
+    "Uritinus"
+   ]
+  },
+  "Cornicen": {
+   "kind": "surname",
+   "with": [
+    "Aebutius",
+    "Oppius"
+   ]
+  },
+  "Cornutus": {
+   "kind": "surname",
+   "with": [
+    "Sulpicius"
+   ]
+  },
+  "Coruncanius": {
+   "kind": "family name",
+   "with": []
+  },
+  "Corvinus": {
+   "kind": "surname",
+   "with": [
+    "Valerius"
+   ]
+  },
+  "Corvus": {
+   "kind": "surname",
+   "with": [
+    "Aquillius",
+    "Valerius"
+   ]
+  },
+  "Cossus": {
+   "kind": "surname",
+   "with": [
+    "Cornelius"
+   ]
+  },
+  "Coxo": {
+   "kind": "surname",
+   "with": [
+    "Sergius"
+   ]
+  },
+  "Crassus": {
+   "kind": "surname",
+   "with": [
+    "Claudius",
+    "Papirius",
+    "Veturius"
+   ]
+  },
+  "Crispinus": {
+   "kind": "surname",
+   "with": [
+    "Quinctius"
+   ]
+  },
+  "Curiatius": {
+   "kind": "family name",
+   "with": [
+    "Fistus",
+    "Philo",
+    "Trigeminus"
+   ]
+  },
+  "Curius": {
+   "kind": "family name",
+   "with": [
+    "Dentatus"
+   ]
+  },
+  "Cursor": {
+   "kind": "surname",
+   "with": [
+    "Papirius"
+   ]
+  },
+  "Curvus": {
+   "kind": "surname",
+   "with": [
+    "Fulvius"
+   ]
+  },
+  "Decianus": {
+   "kind": "surname",
+   "with": [
+    "Plautius"
+   ]
+  },
+  "Decius": {
+   "kind": "family name",
+   "with": [
+    "Mus"
+   ]
+  },
+  "Dentatus": {
+   "kind": "surname",
+   "with": [
+    "Curius"
+   ]
+  },
+  "Denter": {
+   "kind": "surname",
+   "with": [
+    "Caecilius",
+    "Livius"
+   ]
+  },
+  "Dolabella": {
+   "kind": "surname",
+   "with": [
+    "Cornelius"
+   ]
+  },
+  "Domitius": {
+   "kind": "family name",
+   "with": [
+    "Calvinus",
+    "Maximus"
+   ]
+  },
+  "Dorsuo": {
+   "kind": "surname",
+   "with": [
+    "Fabius"
+   ]
+  },
+  "Duilius": {
+   "kind": "family name",
+   "with": []
+  },
+  "Duillius": {
+   "kind": "family name",
+   "with": [
+    "Longus"
+   ]
+  },
+  "Erenucius": {
+   "kind": "family name",
+   "with": []
+  },
+  "Esquilinus": {
+   "kind": "surname",
+   "with": [
+    "Licinius",
+    "Minucius",
+    "Sergius",
+    "Verginius"
+   ]
+  },
+  "Fabius": {
+   "kind": "family name",
+   "with": [
+    "Ambustus",
+    "Dorsuo",
+    "Gurges",
+    "Licinus",
+    "Maximus",
+    "Rullianus",
+    "Vibulanus"
+   ]
+  },
+  "Fabricius": {
+   "kind": "family name",
+   "with": [
+    "Luscinus"
+   ]
+  },
+  "Fidenas": {
+   "kind": "surname",
+   "with": [
+    "Sergius",
+    "Servilius",
+    "Servillius"
+   ]
+  },
+  "Fistus": {
+   "kind": "surname",
+   "with": [
+    "Curiatius"
+   ]
+  },
+  "Flaccinator": {
+   "kind": "surname",
+   "with": [
+    "Folius",
+    "Foslius"
+   ]
+  },
+  "Flamma": {
+   "kind": "surname",
+   "with": [
+    "Volumnius"
+   ]
+  },
+  "Flavus": {
+   "kind": "surname",
+   "with": [
+    "Lucretius"
+   ]
+  },
+  "Folius": {
+   "kind": "family name",
+   "with": [
+    "Flaccinator"
+   ]
+  },
+  "Fontinalis": {
+   "kind": "surname",
+   "with": [
+    "Aternius"
+   ]
+  },
+  "Foslius": {
+   "kind": "family name",
+   "with": [
+    "Flaccinator"
+   ]
+  },
+  "Fulvius": {
+   "kind": "family name",
+   "with": [
+    "Centumalus",
+    "Curvus",
+    "Maximus",
+    "Paetinus"
+   ]
+  },
+  "Furius": {
+   "kind": "family name",
+   "with": [
+    "Camillus",
+    "Fusus",
+    "Medullinus",
+    "Pacilus"
+   ]
+  },
+  "Fusus": {
+   "kind": "surname",
+   "with": [
+    "Furius"
+   ]
+  },
+  "Gallus": {
+   "kind": "surname",
+   "with": [
+    "Volumnius"
+   ]
+  },
+  "Geganius": {
+   "kind": "family name",
+   "with": [
+    "Macerinus"
+   ]
+  },
+  "Geminus": {
+   "kind": "surname",
+   "with": [
+    "Veturius"
+   ]
+  },
+  "Genucius": {
+   "kind": "family name",
+   "with": [
+    "Augurinus",
+    "Aventinensis",
+    "Clepsina"
+   ]
+  },
+  "Gurges": {
+   "kind": "surname",
+   "with": [
+    "Fabius"
+   ]
+  },
+  "Helva": {
+   "kind": "surname",
+   "with": [
+    "Aebutius"
+   ]
+  },
+  "Herminius": {
+   "kind": "family name",
+   "with": [
+    "Aquilinus",
+    "Coritinesanus"
+   ]
+  },
+  "Horatius": {
+   "kind": "family name",
+   "with": [
+    "Barbatus",
+    "Pulvillus",
+    "Turrinus"
+   ]
+  },
+  "Imperiosus": {
+   "kind": "surname",
+   "with": [
+    "Manlius"
+   ]
+  },
+  "Inregillensis": {
+   "kind": "surname",
+   "with": [
+    "Claudius"
+   ]
+  },
+  "Iullus": {
+   "kind": "surname",
+   "with": [
+    "Julius"
+   ]
+  },
+  "Julius": {
+   "kind": "family name",
+   "with": [
+    "Iullus",
+    "Mento"
+   ]
+  },
+  "Junius": {
+   "kind": "family name",
+   "with": [
+    "Brutus",
+    "Bubulcus",
+    "Scaeva"
+   ]
+  },
+  "Lactuca": {
+   "kind": "surname",
+   "with": [
+    "Valerius"
+   ]
+  },
+  "Lactucinus": {
+   "kind": "surname",
+   "with": [
+    "Valerius"
+   ]
+  },
+  "Laenas": {
+   "kind": "surname",
+   "with": [
+    "Popillius"
+   ]
+  },
+  "Laevinus": {
+   "kind": "surname",
+   "with": [
+    "Valerius"
+   ]
+  },
+  "Lanatus": {
+   "kind": "surname",
+   "with": [
+    "Menenius"
+   ]
+  },
+  "Larcius": {
+   "kind": "family name",
+   "with": []
+  },
+  "Lateranus": {
+   "kind": "surname",
+   "with": [
+    "Sextius"
+   ]
+  },
+  "Lentulus": {
+   "kind": "surname",
+   "with": [
+    "Cornelius"
+   ]
+  },
+  "Lepidus": {
+   "kind": "surname",
+   "with": [
+    "Aemilius"
+   ]
+  },
+  "Libo": {
+   "kind": "surname",
+   "with": [
+    "Poetelius"
+   ]
+  },
+  "Licinius": {
+   "kind": "family name",
+   "with": [
+    "Calvus",
+    "Esquilinus",
+    "Stolo"
+   ]
+  },
+  "Licinus": {
+   "kind": "surname",
+   "with": [
+    "Fabius"
+   ]
+  },
+  "Livius": {
+   "kind": "family name",
+   "with": [
+    "Denter"
+   ]
+  },
+  "Longus": {
+   "kind": "surname",
+   "with": [
+    "Duillius",
+    "Sulpicius",
+    "Tullius"
+   ]
+  },
+  "Lucretius": {
+   "kind": "family name",
+   "with": [
+    "Flavus",
+    "Tricipitinus"
+   ]
+  },
+  "Luscinus": {
+   "kind": "surname",
+   "with": [
+    "Fabricius"
+   ]
+  },
+  "Luscus": {
+   "kind": "surname",
+   "with": [
+    "Atilius"
+   ]
+  },
+  "Macerinus": {
+   "kind": "surname",
+   "with": [
+    "Geganius"
+   ]
+  },
+  "Maelius": {
+   "kind": "family name",
+   "with": [
+    "Capitolinus"
+   ]
+  },
+  "Maenius": {
+   "kind": "family name",
+   "with": []
+  },
+  "Maluginensis": {
+   "kind": "surname",
+   "with": [
+    "Cornelius"
+   ]
+  },
+  "Mamercinus": {
+   "kind": "surname",
+   "with": [
+    "Aemilius",
+    "Pinarius"
+   ]
+  },
+  "Mamercus": {
+   "kind": "surname",
+   "with": [
+    "Aemilius"
+   ]
+  },
+  "Manlius": {
+   "kind": "family name",
+   "with": [
+    "Capitolinus",
+    "Cincinnatus",
+    "Imperiosus",
+    "Torquatus",
+    "Vulso"
+   ]
+  },
+  "Marcellus": {
+   "kind": "surname",
+   "with": [
+    "Claudius"
+   ]
+  },
+  "Marcius": {
+   "kind": "family name",
+   "with": [
+    "Philippus",
+    "Rutilus",
+    "Tremulus"
+   ]
+  },
+  "Maximus": {
+   "kind": "surname",
+   "with": [
+    "Carvilius",
+    "Domitius",
+    "Fabius",
+    "Fulvius",
+    "Valerius"
+   ]
+  },
+  "Medullinus": {
+   "kind": "surname",
+   "with": [
+    "Furius"
+   ]
+  },
+  "Megellus": {
+   "kind": "surname",
+   "with": [
+    "Postumius"
+   ]
+  },
+  "Menenius": {
+   "kind": "family name",
+   "with": [
+    "Lanatus",
+    "Menenius"
+   ]
+  },
+  "Mento": {
+   "kind": "surname",
+   "with": [
+    "Julius"
+   ]
+  },
+  "Merenda": {
+   "kind": "surname",
+   "with": [
+    "Antonius",
+    "Cornelius"
+   ]
+  },
+  "Metellus": {
+   "kind": "surname",
+   "with": [
+    "Caecilius"
+   ]
+  },
+  "Minucius": {
+   "kind": "family name",
+   "with": [
+    "Augurinus",
+    "Esquilinus"
+   ]
+  },
+  "Montanus": {
+   "kind": "surname",
+   "with": [
+    "Tarpeius"
+   ]
+  },
+  "Mugillanus": {
+   "kind": "surname",
+   "with": [
+    "Papirius"
+   ]
+  },
+  "Mus": {
+   "kind": "surname",
+   "with": [
+    "Decius"
+   ]
+  },
+  "Nautius": {
+   "kind": "family name",
+   "with": [
+    "Rutilus"
+   ]
+  },
+  "Noctua": {
+   "kind": "surname",
+   "with": [
+    "Caedicius"
+   ]
+  },
+  "Numicius": {
+   "kind": "family name",
+   "with": [
+    "Priscus"
+   ]
+  },
+  "Oppius": {
+   "kind": "family name",
+   "with": [
+    "Cornicen"
+   ]
+  },
+  "Pacilus": {
+   "kind": "surname",
+   "with": [
+    "Furius"
+   ]
+  },
+  "Paetinus": {
+   "kind": "surname",
+   "with": [
+    "Fulvius"
+   ]
+  },
+  "Paetus": {
+   "kind": "surname",
+   "with": [
+    "Aelius"
+   ]
+  },
+  "Pansa": {
+   "kind": "surname",
+   "with": [
+    "Appuleius",
+    "Titinius"
+   ]
+  },
+  "Papirius": {
+   "kind": "family name",
+   "with": [
+    "Crassus",
+    "Cursor",
+    "Mugillanus"
+   ]
+  },
+  "Papus": {
+   "kind": "surname",
+   "with": [
+    "Aemilius"
+   ]
+  },
+  "Paullus": {
+   "kind": "surname",
+   "with": [
+    "Aemilius"
+   ]
+  },
+  "Peticus": {
+   "kind": "surname",
+   "with": [
+    "Sulpicius"
+   ]
+  },
+  "Philippus": {
+   "kind": "surname",
+   "with": [
+    "Marcius"
+   ]
+  },
+  "Philo": {
+   "kind": "surname",
+   "with": [
+    "Curiatius",
+    "Publilius"
+   ]
+  },
+  "Pinarius": {
+   "kind": "family name",
+   "with": [
+    "Mamercinus",
+    "Rufus"
+   ]
+  },
+  "Plautius": {
+   "kind": "family name",
+   "with": [
+    "Decianus",
+    "Proculus",
+    "Venno"
+   ]
+  },
+  "Poenus": {
+   "kind": "surname",
+   "with": [
+    "Quinctius"
+   ]
+  },
+  "Poetelius": {
+   "kind": "family name",
+   "with": [
+    "Libo",
+    "Visolus"
+   ]
+  },
+  "Pomponius": {
+   "kind": "family name",
+   "with": [
+    "Rufus"
+   ]
+  },
+  "Popillius": {
+   "kind": "family name",
+   "with": [
+    "Laenas"
+   ]
+  },
+  "Poplicola": {
+   "kind": "surname",
+   "with": [
+    "Valerius"
+   ]
+  },
+  "Postumius": {
+   "kind": "family name",
+   "with": [
+    "Albinus",
+    "Albus",
+    "Caudinus",
+    "Megellus",
+    "Regillensis",
+    "Tubertus"
+   ]
+  },
+  "Potitus": {
+   "kind": "surname",
+   "with": [
+    "Valerius"
+   ]
+  },
+  "Praetextatus": {
+   "kind": "surname",
+   "with": [
+    "Sulpicius"
+   ]
+  },
+  "Priscus": {
+   "kind": "surname",
+   "with": [
+    "Atilius",
+    "Numicius",
+    "Servilius"
+   ]
+  },
+  "Privernas": {
+   "kind": "surname",
+   "with": [
+    "Aemilius"
+   ]
+  },
+  "Proculus": {
+   "kind": "surname",
+   "with": [
+    "Plautius"
+   ]
+  },
+  "Publilius": {
+   "kind": "family name",
+   "with": [
+    "Philo",
+    "Vulscus"
+   ]
+  },
+  "Pulvillus": {
+   "kind": "surname",
+   "with": [
+    "Horatius"
+   ]
+  },
+  "Quinctilius": {
+   "kind": "family name",
+   "with": [
+    "Varus"
+   ]
+  },
+  "Quinctius": {
+   "kind": "family name",
+   "with": [
+    "Barbatus",
+    "Capitolinus",
+    "Cincinnatus",
+    "Crispinus",
+    "Poenus"
+   ]
+  },
+  "Rabuleius": {
+   "kind": "family name",
+   "with": []
+  },
+  "Regillensis": {
+   "kind": "surname",
+   "with": [
+    "Postumius"
+   ]
+  },
+  "Regulus": {
+   "kind": "surname",
+   "with": [
+    "Atilius"
+   ]
+  },
+  "Rocus": {
+   "kind": "surname",
+   "with": [
+    "Romilius"
+   ]
+  },
+  "Romilius": {
+   "kind": "family name",
+   "with": [
+    "Rocus",
+    "Vaticanus"
+   ]
+  },
+  "Rufinus": {
+   "kind": "surname",
+   "with": [
+    "Cornelius"
+   ]
+  },
+  "Rufus": {
+   "kind": "surname",
+   "with": [
+    "Pinarius",
+    "Pomponius",
+    "Sulpicius"
+   ]
+  },
+  "Rullianus": {
+   "kind": "surname",
+   "with": [
+    "Fabius"
+   ]
+  },
+  "Rutilus": {
+   "kind": "surname",
+   "with": [
+    "Cornelius",
+    "Marcius",
+    "Nautius",
+    "Verginius"
+   ]
+  },
+  "Sabinus": {
+   "kind": "surname",
+   "with": [
+    "Claudius",
+    "Sicinius"
+   ]
+  },
+  "Saccus": {
+   "kind": "surname",
+   "with": [
+    "Titinius"
+   ]
+  },
+  "Saverrio": {
+   "kind": "surname",
+   "with": [
+    "Sulpicius"
+   ]
+  },
+  "Saverrius": {
+   "kind": "surname",
+   "with": [
+    "Sulpicius"
+   ]
+  },
+  "Scaeva": {
+   "kind": "surname",
+   "with": [
+    "Junius"
+   ]
+  },
+  "Scipio": {
+   "kind": "surname",
+   "with": [
+    "Cornelius"
+   ]
+  },
+  "Sempronius": {
+   "kind": "family name",
+   "with": [
+    "Atratinus",
+    "Sophus"
+   ]
+  },
+  "Sergius": {
+   "kind": "family name",
+   "with": [
+    "Coxo",
+    "Esquilinus",
+    "Fidenas"
+   ]
+  },
+  "Servilius": {
+   "kind": "family name",
+   "with": [
+    "Ahala",
+    "Axilla",
+    "Fidenas",
+    "Priscus",
+    "Structus",
+    "Tucca"
+   ]
+  },
+  "Servillius": {
+   "kind": "family name",
+   "with": [
+    "Fidenas"
+   ]
+  },
+  "Sestius": {
+   "kind": "family name",
+   "with": [
+    "Capitolinus",
+    "Vaticanus"
+   ]
+  },
+  "Sextilius": {
+   "kind": "family name",
+   "with": []
+  },
+  "Sextinus": {
+   "kind": "surname",
+   "with": [
+    "Sextius"
+   ]
+  },
+  "Sextius": {
+   "kind": "family name",
+   "with": [
+    "Lateranus",
+    "Sextinus"
+   ]
+  },
+  "Sicinius": {
+   "kind": "family name",
+   "with": [
+    "Sabinus"
+   ]
+  },
+  "Siculus": {
+   "kind": "surname",
+   "with": [
+    "Cloelius"
+   ]
+  },
+  "Sophus": {
+   "kind": "surname",
+   "with": [
+    "Sempronius"
+   ]
+  },
+  "Stolo": {
+   "kind": "surname",
+   "with": [
+    "Licinius"
+   ]
+  },
+  "Structus": {
+   "kind": "surname",
+   "with": [
+    "Servilius"
+   ]
+  },
+  "Sulpicius": {
+   "kind": "family name",
+   "with": [
+    "Camerinus",
+    "Cornutus",
+    "Longus",
+    "Peticus",
+    "Praetextatus",
+    "Rufus",
+    "Saverrio",
+    "Saverrius"
+   ]
+  },
+  "Tarpeius": {
+   "kind": "family name",
+   "with": [
+    "Capitolinus",
+    "Montanus"
+   ]
+  },
+  "Tarquinius": {
+   "kind": "family name",
+   "with": [
+    "Collatinus"
+   ]
+  },
+  "Titinius": {
+   "kind": "family name",
+   "with": [
+    "Pansa",
+    "Saccus"
+   ]
+  },
+  "Torquatus": {
+   "kind": "surname",
+   "with": [
+    "Manlius"
+   ]
+  },
+  "Trebonius": {
+   "kind": "family name",
+   "with": []
+  },
+  "Tremulus": {
+   "kind": "surname",
+   "with": [
+    "Marcius"
+   ]
+  },
+  "Tricipitinus": {
+   "kind": "surname",
+   "with": [
+    "Lucretius"
+   ]
+  },
+  "Tricostus": {
+   "kind": "surname",
+   "with": [
+    "Verginius"
+   ]
+  },
+  "Trigeminus": {
+   "kind": "surname",
+   "with": [
+    "Curiatius"
+   ]
+  },
+  "Tubertus": {
+   "kind": "surname",
+   "with": [
+    "Postumius"
+   ]
+  },
+  "Tucca": {
+   "kind": "surname",
+   "with": [
+    "Servilius"
+   ]
+  },
+  "Tullius": {
+   "kind": "family name",
+   "with": [
+    "Longus"
+   ]
+  },
+  "Turrinus": {
+   "kind": "surname",
+   "with": [
+    "Horatius"
+   ]
+  },
+  "Tuscus": {
+   "kind": "surname",
+   "with": [
+    "Aquillius"
+   ]
+  },
+  "Uritinus": {
+   "kind": "surname",
+   "with": [
+    "Cornelius"
+   ]
+  },
+  "Valerius": {
+   "kind": "family name",
+   "with": [
+    "Corvinus",
+    "Corvus",
+    "Lactuca",
+    "Lactucinus",
+    "Laevinus",
+    "Maximus",
+    "Poplicola",
+    "Potitus",
+    "Volusus"
+   ]
+  },
+  "Varus": {
+   "kind": "surname",
+   "with": [
+    "Aternius",
+    "Quinctilius"
+   ]
+  },
+  "Vaticanus": {
+   "kind": "surname",
+   "with": [
+    "Romilius",
+    "Sestius"
+   ]
+  },
+  "Vecellinus": {
+   "kind": "surname",
+   "with": [
+    "Cassius"
+   ]
+  },
+  "Venno": {
+   "kind": "surname",
+   "with": [
+    "Plautius"
+   ]
+  },
+  "Verginius": {
+   "kind": "family name",
+   "with": [
+    "Caeliomontanus",
+    "Esquilinus",
+    "Rutilus",
+    "Tricostus"
+   ]
+  },
+  "Veturius": {
+   "kind": "family name",
+   "with": [
+    "Calvinus",
+    "Cicurinus",
+    "Crassus",
+    "Geminus"
+   ]
+  },
+  "Vibulanus": {
+   "kind": "surname",
+   "with": [
+    "Fabius"
+   ]
+  },
+  "Violens": {
+   "kind": "surname",
+   "with": [
+    "Volumnius"
+   ]
+  },
+  "Visolus": {
+   "kind": "surname",
+   "with": [
+    "Poetelius"
+   ]
+  },
+  "Volumnius": {
+   "kind": "family name",
+   "with": [
+    "Amintinus",
+    "Flamma",
+    "Gallus",
+    "Violens"
+   ]
+  },
+  "Volusus": {
+   "kind": "surname",
+   "with": [
+    "Valerius"
+   ]
+  },
+  "Vulscus": {
+   "kind": "surname",
+   "with": [
+    "Publilius"
+   ]
+  },
+  "Vulso": {
+   "kind": "surname",
+   "with": [
+    "Manlius"
+   ]
+  }
+ }
+}

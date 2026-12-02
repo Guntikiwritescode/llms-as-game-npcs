@@ -1,0 +1,5 @@
+ORDERS v2 turn=20 load=1 rulers=4
+t20 rom_rome hold #20.rom_rome.1.7195394d
+t20 rom_carthage hold #20.rom_carthage.1.32c37e8d
+t20 rom_macedon hold #20.rom_macedon.1.937704cc
+END 3

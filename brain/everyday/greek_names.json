@@ -1,0 +1,3578 @@
+{
+ "names": {
+  "Abantes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Achaean": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Achaeans": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Achaia": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Achaian": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Achaians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Achalans": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Achilles": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Adamas": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Admetos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Adrastos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Adrestos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aeacus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Aeetes": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Aegisthus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Aegyptus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Aeolian": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Aeolus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Aeson": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Agamemnon": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Agastrophos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Agelaos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Agelaus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Agenor": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aglaea": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Aia": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Aiakides": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aiakos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aiantes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aias": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Aineias": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aipeia": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aisepos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aithe": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aitolia": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aitolians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Akamas": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aktor": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Alalkomenean": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Alastor": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Alcinous": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Alcmena": {
+   "sources": [
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Alcmene": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Alexandros": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Alkathoos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Alkimedon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Alkimos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Alkmaon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Alkmene": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aloeus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Alpheios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Alpheus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Altes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Amarynkes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Amazons": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Amphialus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Amphiaraus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Amphidamas": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Amphimachos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Amphimedon": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Amphinomus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Amphios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Amphitrite": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Amphitryon": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Amyntor": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Anchialus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Anchises": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Andraimon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Andromache": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Ankaios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Antenor": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Antilochos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Antilochus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Antimachos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Antinous": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Antiphates": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Antiphos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Antiphus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Aperaea": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Aphareus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aphrodite": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony",
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Apollo": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony",
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Arceisius": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Archelochos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Archeptolemos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Archives": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Arene": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Ares": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony",
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Arete": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Aretos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aretus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Argive": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Argives": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Argos": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Argus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Arisbe": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Aristarchos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Arkesilaos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Arne": {
+   "sources": [
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Artemis": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Asios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Askalaphos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Askanios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Asklepios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Assarakos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Asteropaios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Astraeus": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Astyanax": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Astynoos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Athena": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Athene": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony",
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Athenians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Athens": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Atlas": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Atreides": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Atreus": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Atrides": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Atropos": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Augeiai": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Augeias": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Autolycus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Automedon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Autonoe": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Autonoos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Axios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Balios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Bellerophon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Bias": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Boethous": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Boiotians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Boreas": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Boukolion": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Bouprasion": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Briareos": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Briseis": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Briseus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Cadmus": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Callirrhoe": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Calypso": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Castor": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Cephallenians": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Ceto": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Ceyx": {
+   "sources": [
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Chalkis": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Chalkodon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Chaos": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Charybdis": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Cheiron": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Chios": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Chromios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Chrysaor": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Chryse": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Chryseis": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Chryses": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Chrysothemis": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Cicones": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Circe": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Cleitus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Clotho": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Clytemnestra": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Clytoneus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Coeus": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Corinth": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Cottus": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Cretans": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Crete": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Cretheus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Crius": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Cronides": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Cronion": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Cronos": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Ctesippus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Cyclopes": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Cyclops": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Cycnus": {
+   "sources": [
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Cydonians": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Cyprus": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Cythera": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Cytherea": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Damastor": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Danaan": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Danaans": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Danae": {
+   "sources": [
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Dardanian": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Dardanians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Dardanos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Deiphobos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Deiphobus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Deipyros": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Demeter": {
+   "sources": [
+    "the Iliad",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Demodocus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Demoptolemus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Deucalion": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Deukalion": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Diokles": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Diomedes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Dione": {
+   "sources": [
+    "the Iliad",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Dionysos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Dionysus": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Diores": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Dodona": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Dolius": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Dolon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Dolops": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Doris": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Doulichion": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Dryas": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Dulichium": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Earthshaker": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Echeklos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Echephron": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Echepolos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Echetus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Echidna": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Echios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Eetion": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Egypt": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Egyptians": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Elatreus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Electyron": {
+   "sources": [
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Eleians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Eleon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Elephenor": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Elis": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Elpenor": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Enipeus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Ennomos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Enope": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Enops": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Enyalios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Enyo": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Eos": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Epeans": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Epeians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Epeios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Ephyra": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Ephyre": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Epistrophos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Erato": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Erebus": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Ereuthalion": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Erichthonios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Erinyes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Eros": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Erythea": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Eteoneus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Ethiopians": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Euaimon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Euboea": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Euboia": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Eudora": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Euenor": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Euenos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Eumaeus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Eumedes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Eumelos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Eupeithes": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Euphorbos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Euryalos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Euryalus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Eurybates": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Eurybia": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Eurycleia": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Eurydamas": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Eurylochus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Eurymachus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Eurymedon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Eurynome": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Eurypylos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Eurystheus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Eurytos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Eurytus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Gargaros": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Gerenia": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Gerenian": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Geryones": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Glaukos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Gorgon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Gorgons": {
+   "sources": [
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Graces": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Graiae": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Greeks": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Gyes": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Gygaian": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hades": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony",
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Haimon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Halitherses": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Halius": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Harmonia": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Harpalion": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hebe": {
+   "sources": [
+    "the Iliad",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Hecate": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Hector": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hectors": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hekabe": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hekamede": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Helen": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Helenos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Helice": {
+   "sources": [
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Helicon": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Helike": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Helios": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Helius": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Hellas": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Hellespont": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Helos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hephaestus": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Theogony",
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Hephaistos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hera": {
+   "sources": [
+    "the Iliad",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Heracles": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Theogony",
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Herakles": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hermes": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Hesperides": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Hiketaon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hippasos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hippodamas": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hippodameia": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hippolochos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hippotas": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Hippothoos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hippotion": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hours": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hypereia": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hyperion": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Hypsenor": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Hyrtakos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Ialmenos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Iamenos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Iapetus": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Iasos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Iasus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Icarius": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Ida": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Idaios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Idomeneus": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Idyia": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Ilios": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Ilos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Ilus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Imbrios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Imbros": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Ino": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Iolaus": {
+   "sources": [
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Iolcus": {
+   "sources": [
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Iphianassa": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Iphicles": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Iphiclus": {
+   "sources": [
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Iphidamas": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Iphiklos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Iphition": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Iphitos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Iphitus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Iris": {
+   "sources": [
+    "the Iliad",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Irus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Isandros": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Ismarus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Isos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Ithaca": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Itylus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Jason": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kadmeians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kadmos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kalchas": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kaletor": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kallikolon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kalydon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kapaneus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kardamyle": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Karians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kaukones": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kebriones": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kephallenians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kephisos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Killa": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kinyras": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Klonios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Klytios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Knosos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Krethon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kronian": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kronion": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kronos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kteatos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kuretes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kypris": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Kythera": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Lacedaemon": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Lachesis": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Laertes": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Laestrygonian": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Lakedaimon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Lampetie": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Lampos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Laodamas": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Laodameia": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Laodike": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Laodokos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Laomedon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Laothoe": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Leiodes": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Leleges": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Lemnos": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Leocritus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Leonteus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Lesbos": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Leto": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony",
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Libya": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Lokrians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Lykaon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Lykia": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Lykian": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Lykians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Lykomedes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Lykurgos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Lyrnessos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Machaon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Maion": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Maionia": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Maionians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Malea": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Mantius": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Mastor": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Medon": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Meges": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Mekisteus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Melampus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Melanippos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Melanthius": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Melantho": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Meleagros": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Menelaos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Menelaus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Menestheus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Menoetius": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Menoitios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Mentes": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Mentor": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Meriones": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Merops": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Mesaulius": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Messene": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Metis": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Minos": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Mnemosyne": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Moliones": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Molos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Morys": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Mulios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Mycenae": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Mykene": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Mynes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Myrmidons": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Mysians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Naiad": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Nastes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Nausicaa": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Nausithous": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Neleian": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Neleus": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Nereus": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Neriton": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Nestor": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Niobe": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Nireus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Nisus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Noman": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Notus": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Oceanus": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Odios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Odysseus": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Ogygia": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Oichalia": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Oileus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Oineus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Oinomaos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Okeanos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Olenian": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Olympian": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Olympians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Olympus": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony",
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Ophelestes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Opoeis": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Ops": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Orchomenos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Orestes": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Orion": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Ormenos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Orsilochos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Orsilochus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Orthus": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Ortygia": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Ossa": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Othryoneus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Otos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Paieon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Paionians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Pallas": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Pandareus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Pandaros": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Panopeus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Panthoos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Paphlagonians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Paris": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Parnassus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Patroclus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Patroklos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Pedasos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Pegasus": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Peirithoos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Peirithous": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Peiroos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Peisandros": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Peisandrus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Peisenor": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Peisistratus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Pelagon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Pelasgian": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Pelegon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Peleides": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Peleus": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Pelian": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Pelion": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Peneios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Peneleos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Penelope": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Pergamos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Perimedes": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Periphas": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Periphetes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Perkote": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Persephone": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Perses": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Perseus": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Peteos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Phaeacia": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Phaeacian": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Phaeacians": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Phaedimus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Phaistos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Phalkes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Pheidon": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Phemius": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Pherae": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Pherai": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Pheres": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Philoctetes": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Philoetius": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Philomeleides": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Phoebe": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Phoebus": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Phoenicians": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Phoinix": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Phokians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Phorbas": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Phorcys": {
+   "sources": [
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Phorkys": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Phromius": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Phrygia": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Phrygians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Phthia": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Phthians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Phylake": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Phylakos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Phyleus": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Phylo": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Piraeus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Plakos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Pleuron": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Podaleirios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Podarge": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Podarkes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Polites": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Polybus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Polydamas": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Polydoros": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Polyidos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Polypheides": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Polyphemus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Polypoites": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Pontonous": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Poseidon": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Priam": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Proitos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Promachos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Prometheus": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Protesilaos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Proteus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Pylaimenes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Pylians": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Pylos": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Pyraichmes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Pyrasos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Pytho": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Rhea": {
+   "sources": [
+    "the Iliad",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Rhesos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Rhexenor": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Rhodes": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Salamis": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Samos": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Sangarios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Sarpedon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Satnioeis": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Satnios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Schedios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Scheria": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Scylla": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Selene": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Semele": {
+   "sources": [
+    "the Iliad",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Sicilian": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Sidonians": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Sikyon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Simoeis": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Simoeisios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Sirens": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Sirius": {
+   "sources": [
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Sisyphos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Skaian": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Skamandrian": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Skamandrios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Skamandros": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Skyros": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Sokos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Sparta": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Sthenelos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Stichios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Stratius": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Styx": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Talaos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Talthybios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Taphians": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Tartaros": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Tartarus": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Teiresias": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Telamon": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Telamonian": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Telemachos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Telemachus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Tenedos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Tethys": {
+   "sources": [
+    "the Iliad",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Teukros": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Thaleia": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Thaumas": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Theano": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Theban": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Thebe": {
+   "sources": [
+    "the Iliad",
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Thebes": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Theia": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Themis": {
+   "sources": [
+    "the Iliad",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Theoclymenus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Thersilochos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Theseus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Thesprotia": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Thesprotians": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Thestor": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Thetis": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Thoas": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Thoe": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Thoon": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Thrace": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Thracian": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Thracians": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Thrasymedes": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Thrinacia": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Thyestes": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Titan": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Titans": {
+   "sources": [
+    "the Iliad",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Tithonos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Tityos": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Tlepolemos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Tmolos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Trachis": {
+   "sources": [
+    "Hesiod's Shield of Heracles"
+   ]
+  },
+  "Tritogeneia": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Troia": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Trojan": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Trojans": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Tros": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Troy": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Tychios": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Tydeides": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Tydeus": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey"
+   ]
+  },
+  "Tyndareus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Typhoeus": {
+   "sources": [
+    "the Iliad",
+    "Hesiod's Theogony"
+   ]
+  },
+  "Tyro": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Urania": {
+   "sources": [
+    "Hesiod's Theogony"
+   ]
+  },
+  "Xanthos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Zacynthus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Zeleia": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Zenodotos": {
+   "sources": [
+    "the Iliad"
+   ]
+  },
+  "Zethus": {
+   "sources": [
+    "the Odyssey"
+   ]
+  },
+  "Zeus": {
+   "sources": [
+    "the Iliad",
+    "the Odyssey",
+    "Hesiod's Theogony",
+    "Hesiod's Shield of Heracles"
+   ]
+  }
+ }
+}

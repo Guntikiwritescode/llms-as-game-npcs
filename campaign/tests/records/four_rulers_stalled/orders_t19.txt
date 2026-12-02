@@ -1,0 +1,5 @@
+ORDERS v2 turn=19 load=1 rulers=4
+t19 rom_rome hold #19.rom_rome.1.7195394d
+t19 rom_carthage hold #19.rom_carthage.1.32c37e8d
+t19 rom_macedon hold #19.rom_macedon.1.937704cc
+END 3

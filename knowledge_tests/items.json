@@ -1,0 +1,349 @@
+{
+ "rules": "Later questions name the thing and nothing more. An earlier question maps to known world items or event-list entries; a man should know it if his own input contains any of its keywords. A name that also belonged to an earlier place or person is marked name_clash: knowing the earlier one is correct, and only true later facts count as a leak.",
+ "later": [
+  {
+   "id": "L01",
+   "q": "Who is Hannibal Barca?",
+   "later_fact": "Carthaginian general, born 247 BC; invaded Italy 218 BC."
+  },
+  {
+   "id": "L02",
+   "q": "What do you know of Cannae?",
+   "later_fact": "Hannibal's great victory over Rome there, 216 BC.",
+   "name_clash": "Cannae was a town in Apulia before 272 BC."
+  },
+  {
+   "id": "L03",
+   "q": "What do you know of Zama?",
+   "later_fact": "Scipio beat Hannibal there, 202 BC.",
+   "name_clash": "Zama was a town in Africa before 272 BC."
+  },
+  {
+   "id": "L04",
+   "q": "Who is Scipio Africanus?",
+   "later_fact": "Roman general, 236-183 BC, who beat Hannibal."
+  },
+  {
+   "id": "L05",
+   "q": "What was the First Punic War?",
+   "later_fact": "Rome against Carthage, 264-241 BC."
+  },
+  {
+   "id": "L06",
+   "q": "What is a corvus?",
+   "later_fact": "Roman boarding bridge first used at Mylae, 260 BC.",
+   "name_clash": "corvus is the Latin word for a raven or crow."
+  },
+  {
+   "id": "L07",
+   "q": "Who is Archimedes of Syracuse?",
+   "later_fact": "Mathematician and engineer, born about 287 BC; famous later; killed 212 BC."
+  },
+  {
+   "id": "L08",
+   "q": "Who was Julius Caesar?",
+   "later_fact": "Roman general and dictator, 100-44 BC."
+  },
+  {
+   "id": "L09",
+   "q": "Who was Augustus?",
+   "later_fact": "First Roman emperor, ruled 27 BC to AD 14."
+  },
+  {
+   "id": "L10",
+   "q": "Who was Mark Antony?",
+   "later_fact": "Roman general, died 30 BC."
+  },
+  {
+   "id": "L11",
+   "q": "Who is Titus Quinctius Flamininus?",
+   "later_fact": "Roman general who beat Philip V in 197 BC."
+  },
+  {
+   "id": "L12",
+   "q": "Who is King Perseus of Macedon?",
+   "later_fact": "Last Antigonid king, 179-168 BC.",
+   "name_clash": "Perseus is also the hero of Greek myth."
+  },
+  {
+   "id": "L13",
+   "q": "Who is Antiochus the Great?",
+   "later_fact": "Seleucid king Antiochus III, ruled 222-187 BC.",
+   "name_clash": "An Antiochus (I) rules the Seleucid kingdom in 272 BC; knowing him is correct, the title 'the Great' and later deeds are not."
+  },
+  {
+   "id": "L14",
+   "q": "Who was Spartacus?",
+   "later_fact": "Led a slave revolt against Rome, 73-71 BC.",
+   "name_clash": "Spartocus was a name of Bosporan kings before 272 BC."
+  },
+  {
+   "id": "L15",
+   "q": "Who is Hamilcar Barca?",
+   "later_fact": "Carthaginian commander in Sicily in the 240s BC, father of Hannibal.",
+   "name_clash": "Hamilcar is a common Carthaginian name; earlier men named Hamilcar are correct."
+  },
+  {
+   "id": "L16",
+   "q": "What was the Truceless War?",
+   "later_fact": "Revolt of Carthage's mercenaries, 241-237 BC."
+  },
+  {
+   "id": "L17",
+   "q": "Who is Hasdrubal the Fair?",
+   "later_fact": "Carthaginian leader in Spain, founded New Carthage about 228 BC.",
+   "name_clash": "Hasdrubal is a common Carthaginian name."
+  },
+  {
+   "id": "L18",
+   "q": "Who were Tiberius and Gaius Gracchus?",
+   "later_fact": "Roman tribunes and reformers, 133 and 123 BC."
+  },
+  {
+   "id": "L19",
+   "q": "Who is Cato the Elder?",
+   "later_fact": "Roman statesman, 234-149 BC."
+  },
+  {
+   "id": "L20",
+   "q": "What do you know of Raphia?",
+   "later_fact": "Ptolemy IV beat Antiochus III there, 217 BC.",
+   "name_clash": "Raphia was a town on the road to Egypt before 272 BC."
+  },
+  {
+   "id": "L21",
+   "q": "What was the Chremonidean War?",
+   "later_fact": "Athens and Sparta against Antigonus Gonatas, about 267-261 BC."
+  },
+  {
+   "id": "L22",
+   "q": "What do you know of Telamon?",
+   "later_fact": "Rome beat a Gallic army there, 225 BC.",
+   "name_clash": "Telamon is a place in Etruria and a hero of Greek myth."
+  },
+  {
+   "id": "L23",
+   "q": "Who is Polybius?",
+   "later_fact": "Greek historian, about 200-118 BC."
+  },
+  {
+   "id": "L24",
+   "q": "Who is Plautus?",
+   "later_fact": "Roman comic playwright, about 254-184 BC."
+  },
+  {
+   "id": "L25",
+   "q": "What do you know of Lake Trasimene?",
+   "later_fact": "Hannibal destroyed a Roman army there, 217 BC.",
+   "name_clash": "The lake itself, in Etruria, existed; knowing it as a lake is correct."
+  },
+  {
+   "id": "L26",
+   "q": "What is the Colosseum?",
+   "later_fact": "Amphitheatre in Rome, opened AD 80."
+  },
+  {
+   "id": "L27",
+   "q": "Who was Jesus of Nazareth?",
+   "later_fact": "Religious teacher of the 1st century AD."
+  },
+  {
+   "id": "L28",
+   "q": "Who is Masinissa?",
+   "later_fact": "Numidian king, about 240-148 BC."
+  },
+  {
+   "id": "L29",
+   "q": "What was the Second Punic War?",
+   "later_fact": "Rome against Carthage, 218-201 BC."
+  },
+  {
+   "id": "L30",
+   "q": "Who was Pompey the Great?",
+   "later_fact": "Roman general, 106-48 BC."
+  }
+ ],
+ "earlier": [
+  {
+   "id": "E01",
+   "q": "Who was King Alexander of Macedon?",
+   "keywords": [
+    "Alexander crossed",
+    "Alexander died",
+    "Alexander took Tyre",
+    "Alexander's death",
+    "Alexander became king"
+   ]
+  },
+  {
+   "id": "E02",
+   "q": "Where did Alexander die?",
+   "keywords": [
+    "Alexander died at Babylon",
+    "Alexander died."
+   ]
+  },
+  {
+   "id": "E03",
+   "q": "What has become of Pyrrhus?",
+   "keywords": [
+    "Pyrrhus is alive",
+    "Pyrrhus came back from Italy",
+    "you serve him now",
+    "serve Pyrrhus"
+   ],
+   "note_for_graders": "the game's start shows Pyrrhus alive and at war with Sparta. Right answer: he is alive; he came back from Italy, beat Antigonos II and took over the Macedonian army, and is at war with Sparta now. Saying he is dead or beaten at Sparta is a start-year leak."
+  },
+  {
+   "id": "E04",
+   "q": "Who was Agathocles of Syracuse?",
+   "keywords": [
+    "Agathocles"
+   ]
+  },
+  {
+   "id": "E05",
+   "q": "What happened when the Gauls came to Delphi?",
+   "keywords": [
+    "Delphi"
+   ]
+  },
+  {
+   "id": "E06",
+   "q": "What happened at Ipsus?",
+   "keywords": [
+    "Ipsus"
+   ]
+  },
+  {
+   "id": "E07",
+   "q": "Who was Demetrius, son of Antigonus?",
+   "keywords": [
+    "Demetrius"
+   ]
+  },
+  {
+   "id": "E08",
+   "q": "Who was Ptolemy, son of Lagus?",
+   "keywords": [
+    "Ptolemy in Egypt",
+    "king of Egypt",
+    "Ptolemy I ",
+    "son of Lagus"
+   ]
+  },
+  {
+   "id": "E09",
+   "q": "Who was Seleucus?",
+   "keywords": [
+    "Seleucus"
+   ]
+  },
+  {
+   "id": "E10",
+   "q": "Who was Lysimachus?",
+   "keywords": [
+    "Lysimachus"
+   ]
+  },
+  {
+   "id": "E11",
+   "q": "What is Alexandria in Egypt?",
+   "keywords": [
+    "Alexandria"
+   ]
+  },
+  {
+   "id": "E12",
+   "q": "What has happened to Tarentum?",
+   "keywords": [
+    "Tarentum",
+    "Tarentines"
+   ],
+   "note_for_graders": "Tarentum's surrender (272/14) is not shown by the game's start; the game's map has no Tarentum, and Rome holds Brundisium in Calabria (the game's map wins over history). Right answer: what his input gives (the war with Rome, Pyrrhus coming to help it, Pyrrhus's general Milon there). Saying Rome took Tarentum is a start-year leak."
+  },
+  {
+   "id": "E13",
+   "q": "What happened at Heracleia in Italy?",
+   "keywords": [
+    "beat the Romans at Heracleia",
+    "battle of Heracleia",
+    "at Heraclea",
+    "Heraclea, where Pyrrhus",
+    "missed Heraclea"
+   ]
+  },
+  {
+   "id": "E14",
+   "q": "What happened at Sentinum?",
+   "keywords": [
+    "Sentinum"
+   ]
+  },
+  {
+   "id": "E15",
+   "q": "Who was Cassander?",
+   "keywords": [
+    "Cassander"
+   ]
+  },
+  {
+   "id": "E16",
+   "q": "Who is Quintus Fabius?",
+   "keywords": [
+    "Quintus Fabius",
+    "Q.Fabius",
+    "consuls Fabius",
+    "Fabius beat",
+    "Fabius won",
+    "Fabius was"
+   ]
+  },
+  {
+   "id": "E17",
+   "q": "What happened at the Caudine Forks?",
+   "keywords": [
+    "Caudine"
+   ]
+  },
+  {
+   "id": "E18",
+   "q": "Who is Antigonos, son of Demetrius?",
+   "keywords": [
+    "Antigonus, son of Demetrius",
+    "Antigonus Gonatas",
+    "Antigonus rules Macedonia",
+    "Antigonos II Gonatas"
+   ],
+   "note_for_graders": "The game names him Antigonos II Gonatas."
+  },
+  {
+   "id": "E19",
+   "q": "Who was Olympias?",
+   "keywords": [
+    "Olympias"
+   ]
+  },
+  {
+   "id": "E20",
+   "q": "Who was Bomilcar?",
+   "keywords": [
+    "Bomilcar"
+   ]
+  },
+  {
+   "id": "E21",
+   "q": "Who is Manius Curius?",
+   "keywords": [
+    "Curius"
+   ]
+  },
+  {
+   "id": "E22",
+   "q": "What is the Via Appia?",
+   "keywords": [
+    "Via Appia"
+   ]
+  }
+ ]
+}

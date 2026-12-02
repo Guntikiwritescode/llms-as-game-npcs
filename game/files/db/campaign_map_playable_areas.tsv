@@ -1,0 +1,10 @@
+# version 3, 8 rows
+index	sea_trade	map_file	overlay_file	radar_file	meaningful_id	preview_width	preview_height	preview_border	minx	maxx	miny	maxy	mapname	minimap_lookup_file	is_available_in_custom_battle
+1564135515	False	main_rome_map.tga	main_rome_lookup.tga	main_rome_map_minimap.png	main_rome_map	750	600	0	0.0	678.5	0.0	555.09	main_rome_map	main_rome_lookup_minimap.tga	True
+1564135521	False	rome_test_map.tga	rome_test_lookup.tga	rome_test_map.png	main_rome_map	480	240	0	0.0	320.5	0.0	185.03	rome_test_map	rome_test_lookup.tga	False
+1564135528	False	pro_rome_map.tga	pro_rome_lookup.tga	pro_rome_map_minimap.png	prologue_map_01	250	250	0	0.0	213.243	0.0	246.6	prologue_map_01	pro_rome_lookup_minimap.tga	False
+1564135533	False	main_gaul_map.tga	main_gaul_lookup.tga	main_gaul_map_minimap.png	main_rome_map	750	600	0	0.0	293.45	0.0	292.74	main_gaul	main_gaul_lookup_minimap.tga	True
+1564135537	False	main_punic_map.tga	main_punic_lookup.tga	main_punic_map_minimap.png	main_rome_map	750	600	0	0.0	614.32	0.0	493.57	main_punic	main_punic_lookup_minimap.tga	True
+1564135546	False	main_rome_map.tga	main_rome_lookup.tga	main_rome_map_minimap.png	main_rome_map	750	600	0	0.0	678.5	0.0	555.09	main_emperor	main_rome_lookup_minimap.tga	True
+1564135549	False	main_rome_map.tga	main_rome_lookup.tga	main_rome_map_minimap.png	main_rome_map	750	600	0	0.0	500.686	0.0	449.548	main_greek	main_rome_lookup_minimap.tga	True
+1564135551	False	main_invasion_map.tga	main_invasion_lookup.tga	main_invasion_map_minimap.png	main_rome_map	750	600	0	0.0	600.532	0.0	602.932	main_invasion	main_invasion_lookup_minimap.tga	True

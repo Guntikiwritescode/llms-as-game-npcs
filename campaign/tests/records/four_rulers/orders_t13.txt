@@ -1,0 +1,6 @@
+ORDERS v2 turn=13 load=1 rulers=4
+t13 rom_rome guard rom_italia_latium #13.rom_rome.1.2a4648c1
+t13 rom_carthage hold #13.rom_carthage.1.32c37e8d
+t13 rom_macedon guard rom_thracia_thracia #13.rom_macedon.1.20832ea0
+t13 rom_epirus hold #13.rom_epirus.1.221e1ca2
+END 4

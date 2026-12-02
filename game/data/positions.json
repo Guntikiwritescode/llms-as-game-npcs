@@ -1,0 +1,1830 @@
+{
+ "regions": {
+  "rom_aegyptos_ta_abt": {
+   "settlement_logical": [
+    583,
+    163
+   ],
+   "settlement_display": [
+    389.7196960449219,
+    126.203369140625
+   ]
+  },
+  "rom_aegyptos_ta_ament": {
+   "settlement_logical": [
+    542,
+    184
+   ],
+   "settlement_display": [
+    362.31231689453125,
+    142.02703857421875
+   ]
+  },
+  "rom_aegyptos_ta_mehu": {
+   "settlement_logical": [
+    534,
+    204
+   ],
+   "settlement_display": [
+    356.9645080566406,
+    157.46475219726562
+   ]
+  },
+  "rom_aegyptos_ta_shemau": {
+   "settlement_logical": [
+    578,
+    138
+   ],
+   "settlement_display": [
+    386.3773193359375,
+    106.52027130126953
+   ]
+  },
+  "rom_africa_byzacium": {
+   "settlement_logical": [
+    290,
+    251
+   ],
+   "settlement_display": [
+    193.8571319580078,
+    193.74339294433594
+   ]
+  },
+  "rom_africa_syrtis": {
+   "settlement_logical": [
+    373,
+    203
+   ],
+   "settlement_display": [
+    249.34039306640625,
+    157.0788116455078
+   ]
+  },
+  "rom_africa_tripolis": {
+   "settlement_logical": [
+    335,
+    216
+   ],
+   "settlement_display": [
+    223.93841552734375,
+    167.1133270263672
+   ]
+  },
+  "rom_africa_zeugitana": {
+   "settlement_logical": [
+    277,
+    275
+   ],
+   "settlement_display": [
+    185.1669921875,
+    212.65460205078125
+   ]
+  },
+  "rom_aithiops_ityopya": {
+   "settlement_logical": [
+    652,
+    39
+   ],
+   "settlement_display": [
+    435.8443298339844,
+    30.10355567932129
+   ]
+  },
+  "rom_aithiops_kush": {
+   "settlement_logical": [
+    598,
+    57
+   ],
+   "settlement_display": [
+    399.7467956542969,
+    43.99750518798828
+   ]
+  },
+  "rom_aithiops_medjay": {
+   "settlement_logical": [
+    629,
+    89
+   ],
+   "settlement_display": [
+    420.4694519042969,
+    69.08380126953125
+   ]
+  },
+  "rom_aquitania_aquitania": {
+   "settlement_logical": [
+    148,
+    429
+   ],
+   "settlement_display": [
+    98.93399047851562,
+    331.1391296386719
+   ]
+  },
+  "rom_aquitania_gergovia": {
+   "settlement_logical": [
+    193,
+    444
+   ],
+   "settlement_display": [
+    129.01527404785156,
+    343.1033630371094
+   ]
+  },
+  "rom_aquitania_pictavis": {
+   "settlement_logical": [
+    159,
+    461
+   ],
+   "settlement_display": [
+    106.28718566894531,
+    356.2254333496094
+   ]
+  },
+  "rom_arabia_felix_himyar": {
+   "settlement_logical": [
+    721,
+    47
+   ],
+   "settlement_display": [
+    481.9689636230469,
+    36.664588928222656
+   ]
+  },
+  "rom_arabia_felix_maka": {
+   "settlement_logical": [
+    844,
+    135
+   ],
+   "settlement_display": [
+    564.1911010742188,
+    104.20462036132812
+   ]
+  },
+  "rom_arabia_felix_saba": {
+   "settlement_logical": [
+    736,
+    96
+   ],
+   "settlement_display": [
+    491.99603271484375,
+    74.10105895996094
+   ]
+  },
+  "rom_arabia_magna_dilmun": {
+   "settlement_logical": [
+    771,
+    161
+   ],
+   "settlement_display": [
+    515.392578125,
+    124.65959167480469
+   ]
+  },
+  "rom_arabia_magna_kedar": {
+   "settlement_logical": [
+    668,
+    210
+   ],
+   "settlement_display": [
+    446.5398864746094,
+    162.0960693359375
+   ]
+  },
+  "rom_arabia_magna_lathrippa": {
+   "settlement_logical": [
+    684,
+    161
+   ],
+   "settlement_display": [
+    457.2354431152344,
+    124.27365112304688
+   ]
+  },
+  "rom_arachosia_arachosia": {
+   "settlement_logical": [
+    946,
+    232
+   ],
+   "settlement_display": [
+    632.3753662109375,
+    179.0775604248047
+   ]
+  },
+  "rom_arachosia_paropamisadae": {
+   "settlement_logical": [
+    988,
+    274
+   ],
+   "settlement_display": [
+    660.4512329101562,
+    211.4967803955078
+   ]
+  },
+  "rom_aria_aria": {
+   "settlement_logical": [
+    918,
+    271
+   ],
+   "settlement_display": [
+    613.6580810546875,
+    209.18112182617188
+   ]
+  },
+  "rom_aria_drangiana": {
+   "settlement_logical": [
+    913,
+    240
+   ],
+   "settlement_display": [
+    610.3157348632812,
+    185.6385955810547
+   ]
+  },
+  "rom_aria_margiana": {
+   "settlement_logical": [
+    915,
+    317
+   ],
+   "settlement_display": [
+    611.6527099609375,
+    245.07382202148438
+   ]
+  },
+  "rom_armenia_armenia": {
+   "settlement_logical": [
+    721,
+    361
+   ],
+   "settlement_display": [
+    481.9689636230469,
+    279.0368347167969
+   ]
+  },
+  "rom_armenia_corduene": {
+   "settlement_logical": [
+    721,
+    331
+   ],
+   "settlement_display": [
+    481.9689636230469,
+    255.88021850585938
+   ]
+  },
+  "rom_armenia_sophene": {
+   "settlement_logical": [
+    667,
+    342
+   ],
+   "settlement_display": [
+    445.8714294433594,
+    264.3709716796875
+   ]
+  },
+  "rom_asia_lydia": {
+   "settlement_logical": [
+    511,
+    317
+   ],
+   "settlement_display": [
+    341.5896301269531,
+    245.07382202148438
+   ]
+  },
+  "rom_asia_mysia": {
+   "settlement_logical": [
+    513,
+    343
+   ],
+   "settlement_display": [
+    342.9266052246094,
+    265.14288330078125
+   ]
+  },
+  "rom_asia_phrygia": {
+   "settlement_logical": [
+    551,
+    340
+   ],
+   "settlement_display": [
+    368.32855224609375,
+    262.82720947265625
+   ]
+  },
+  "rom_asia_rhodes": {
+   "settlement_logical": [
+    522,
+    298
+   ],
+   "settlement_display": [
+    348.9428405761719,
+    230.0220489501953
+   ]
+  },
+  "rom_bactria_baktria": {
+   "settlement_logical": [
+    965,
+    308
+   ],
+   "settlement_display": [
+    645.0763549804688,
+    238.12684631347656
+   ]
+  },
+  "rom_bactria_tocharia": {
+   "settlement_logical": [
+    996,
+    314
+   ],
+   "settlement_display": [
+    665.7990112304688,
+    242.37222290039062
+   ]
+  },
+  "rom_baetica_baeturia": {
+   "settlement_logical": [
+    85,
+    304
+   ],
+   "settlement_display": [
+    56.820194244384766,
+    235.039306640625
+   ]
+  },
+  "rom_baetica_turdetania": {
+   "settlement_logical": [
+    70,
+    276
+   ],
+   "settlement_display": [
+    46.7931022644043,
+    213.04054260253906
+   ]
+  },
+  "rom_belgica_arduenna_silva": {
+   "settlement_logical": [
+    242,
+    519
+   ],
+   "settlement_display": [
+    161.7704315185547,
+    400.6088562011719
+   ]
+  },
+  "rom_belgica_silva_carbonaria": {
+   "settlement_logical": [
+    202,
+    540
+   ],
+   "settlement_display": [
+    135.03152465820312,
+    416.8184814453125
+   ]
+  },
+  "rom_bithynia_et_pontus_bythynia": {
+   "settlement_logical": [
+    546,
+    368
+   ],
+   "settlement_display": [
+    364.9862060546875,
+    284.0540771484375
+   ]
+  },
+  "rom_bithynia_et_pontus_paphlagonia": {
+   "settlement_logical": [
+    606,
+    388
+   ],
+   "settlement_display": [
+    405.0945739746094,
+    299.4917907714844
+   ]
+  },
+  "rom_bithynia_et_pontus_pontos": {
+   "settlement_logical": [
+    636,
+    362
+   ],
+   "settlement_display": [
+    425.14874267578125,
+    279.4227600097656
+   ]
+  },
+  "rom_bithynia_et_pontus_riza": {
+   "settlement_logical": [
+    669,
+    370
+   ],
+   "settlement_display": [
+    447.2083740234375,
+    285.9837951660156
+   ]
+  },
+  "rom_bosporus_maeotia": {
+   "settlement_logical": [
+    658,
+    471
+   ],
+   "settlement_display": [
+    439.85516357421875,
+    363.5583190917969
+   ]
+  },
+  "rom_bosporus_sindica": {
+   "settlement_logical": [
+    638,
+    436
+   ],
+   "settlement_display": [
+    426.4856872558594,
+    336.5423278808594
+   ]
+  },
+  "rom_bosporus_taurica": {
+   "settlement_logical": [
+    618,
+    441
+   ],
+   "settlement_display": [
+    413.1162414550781,
+    340.4017333984375
+   ]
+  },
+  "rom_britannia_brigantia": {
+   "settlement_logical": [
+    137,
+    605
+   ],
+   "settlement_display": [
+    91.5807876586914,
+    467.37701416015625
+   ]
+  },
+  "rom_britannia_britannia": {
+   "settlement_logical": [
+    167,
+    566
+   ],
+   "settlement_display": [
+    111.63497161865234,
+    437.2734680175781
+   ]
+  },
+  "rom_britannia_demetia": {
+   "settlement_logical": [
+    102,
+    564
+   ],
+   "settlement_display": [
+    68.18423461914062,
+    435.3437194824219
+   ]
+  },
+  "rom_britannia_dumnonia": {
+   "settlement_logical": [
+    119,
+    545
+   ],
+   "settlement_display": [
+    79.54827117919922,
+    421.0638427734375
+   ]
+  },
+  "rom_caledonia_et_hibernia_caledonia": {
+   "settlement_logical": [
+    124,
+    635
+   ],
+   "settlement_display": [
+    82.89064025878906,
+    490.14764404296875
+   ]
+  },
+  "rom_caledonia_et_hibernia_hibernia": {
+   "settlement_logical": [
+    78,
+    592
+   ],
+   "settlement_display": [
+    52.14088439941406,
+    456.95654296875
+   ]
+  },
+  "rom_carmania_eremos_karmania": {
+   "settlement_logical": [
+    866,
+    219
+   ],
+   "settlement_display": [
+    578.8975219726562,
+    169.0430450439453
+   ]
+  },
+  "rom_carmania_karmania": {
+   "settlement_logical": [
+    852,
+    181
+   ],
+   "settlement_display": [
+    569.5388793945312,
+    139.7113800048828
+   ]
+  },
+  "rom_cartaginensis_baleareis": {
+   "settlement_logical": [
+    167,
+    298
+   ],
+   "settlement_display": [
+    111.63497161865234,
+    230.40798950195312
+   ]
+  },
+  "rom_cartaginensis_bastetania": {
+   "settlement_logical": [
+    137,
+    292
+   ],
+   "settlement_display": [
+    91.5807876586914,
+    225.77667236328125
+   ]
+  },
+  "rom_cartaginensis_celtiberia": {
+   "settlement_logical": [
+    115,
+    358
+   ],
+   "settlement_display": [
+    76.87438201904297,
+    276.7211608886719
+   ]
+  },
+  "rom_cartaginensis_edetania": {
+   "settlement_logical": [
+    147,
+    324
+   ],
+   "settlement_display": [
+    98.26551055908203,
+    250.47702026367188
+   ]
+  },
+  "rom_caucasia_albania": {
+   "settlement_logical": [
+    773,
+    371
+   ],
+   "settlement_display": [
+    516.7295532226562,
+    286.75567626953125
+   ]
+  },
+  "rom_caucasia_colchis": {
+   "settlement_logical": [
+    690,
+    401
+   ],
+   "settlement_display": [
+    461.24627685546875,
+    309.52630615234375
+   ]
+  },
+  "rom_caucasia_iberia": {
+   "settlement_logical": [
+    735,
+    386
+   ],
+   "settlement_display": [
+    491.32757568359375,
+    298.333984375
+   ]
+  },
+  "rom_celtica_aremorica": {
+   "settlement_logical": [
+    123,
+    483
+   ],
+   "settlement_display": [
+    82.22216796875,
+    373.2069091796875
+   ]
+  },
+  "rom_celtica_lugdunensis": {
+   "settlement_logical": [
+    214,
+    470
+   ],
+   "settlement_display": [
+    143.05319213867188,
+    362.78643798828125
+   ]
+  },
+  "rom_celtica_lutetia": {
+   "settlement_logical": [
+    182,
+    492
+   ],
+   "settlement_display": [
+    121.66206359863281,
+    379.7679443359375
+   ]
+  },
+  "rom_chorasmia_korasmia": {
+   "settlement_logical": [
+    900,
+    391
+   ],
+   "settlement_display": [
+    601.6256103515625,
+    301.80743408203125
+   ]
+  },
+  "rom_chorasmia_transcaspia": {
+   "settlement_logical": [
+    925,
+    347
+   ],
+   "settlement_display": [
+    618.33740234375,
+    268.23040771484375
+   ]
+  },
+  "rom_cilicia_cilicia": {
+   "settlement_logical": [
+    606,
+    314
+   ],
+   "settlement_display": [
+    405.0945739746094,
+    242.37222290039062
+   ]
+  },
+  "rom_cilicia_cyprus": {
+   "settlement_logical": [
+    596,
+    281
+   ],
+   "settlement_display": [
+    398.40985107421875,
+    216.8999786376953
+   ]
+  },
+  "rom_cilicia_pamphylia": {
+   "settlement_logical": [
+    563,
+    310
+   ],
+   "settlement_display": [
+    376.3502197265625,
+    239.67062377929688
+   ]
+  },
+  "rom_cisalpina_insubria": {
+   "settlement_logical": [
+    277,
+    443
+   ],
+   "settlement_display": [
+    185.1669921875,
+    342.33148193359375
+   ]
+  },
+  "rom_cisalpina_liguria": {
+   "settlement_logical": [
+    264,
+    425
+   ],
+   "settlement_display": [
+    176.47683715820312,
+    328.05157470703125
+   ]
+  },
+  "rom_cisalpina_venetia": {
+   "settlement_logical": [
+    310,
+    440
+   ],
+   "settlement_display": [
+    207.22659301757812,
+    339.6298522949219
+   ]
+  },
+  "rom_corsica_et_sardinia_corsica": {
+   "settlement_logical": [
+    267,
+    373
+   ],
+   "settlement_display": [
+    178.4822540283203,
+    288.2994384765625
+   ]
+  },
+  "rom_corsica_et_sardinia_sardinia": {
+   "settlement_logical": [
+    259,
+    322
+   ],
+   "settlement_display": [
+    173.1344757080078,
+    248.93324279785156
+   ]
+  },
+  "rom_dacia_bastarnia": {
+   "settlement_logical": [
+    502,
+    476
+   ],
+   "settlement_display": [
+    335.5733947753906,
+    367.4177551269531
+   ]
+  },
+  "rom_dacia_dacia_inferior": {
+   "settlement_logical": [
+    473,
+    428
+   ],
+   "settlement_display": [
+    316.18768310546875,
+    330.753173828125
+   ]
+  },
+  "rom_dacia_dacia_superior": {
+   "settlement_logical": [
+    454,
+    458
+   ],
+   "settlement_display": [
+    303.4866943359375,
+    353.5238037109375
+   ]
+  },
+  "rom_galatia_et_cappadocia_cappadocia": {
+   "settlement_logical": [
+    608,
+    331
+   ],
+   "settlement_display": [
+    406.4315185546875,
+    255.49427795410156
+   ]
+  },
+  "rom_galatia_et_cappadocia_commagene": {
+   "settlement_logical": [
+    642,
+    329
+   ],
+   "settlement_display": [
+    429.15960693359375,
+    253.9505157470703
+   ]
+  },
+  "rom_galatia_et_cappadocia_galatia": {
+   "settlement_logical": [
+    584,
+    351
+   ],
+   "settlement_display": [
+    390.3881530761719,
+    270.9320068359375
+   ]
+  },
+  "rom_galatia_et_cappadocia_lycaonia": {
+   "settlement_logical": [
+    581,
+    323
+   ],
+   "settlement_display": [
+    388.38275146484375,
+    249.70513916015625
+   ]
+  },
+  "rom_gedrosia_gedrosia": {
+   "settlement_logical": [
+    895,
+    188
+   ],
+   "settlement_display": [
+    598.283203125,
+    145.50051879882812
+   ]
+  },
+  "rom_gedrosia_rhambacia": {
+   "settlement_logical": [
+    934,
+    170
+   ],
+   "settlement_display": [
+    624.3536987304688,
+    131.2206268310547
+   ]
+  },
+  "rom_germania_minor_germania_inferior": {
+   "settlement_logical": [
+    233,
+    553
+   ],
+   "settlement_display": [
+    155.75418090820312,
+    427.23895263671875
+   ]
+  },
+  "rom_germania_minor_germania_superior": {
+   "settlement_logical": [
+    245,
+    493
+   ],
+   "settlement_display": [
+    163.77586364746094,
+    380.92578125
+   ]
+  },
+  "rom_hellas_attiki": {
+   "settlement_logical": [
+    457,
+    324
+   ],
+   "settlement_display": [
+    305.4920959472656,
+    250.47702026367188
+   ]
+  },
+  "rom_hellas_creta": {
+   "settlement_logical": [
+    487,
+    271
+   ],
+   "settlement_display": [
+    325.5462951660156,
+    209.5670623779297
+   ]
+  },
+  "rom_hellas_peloponnesos": {
+   "settlement_logical": [
+    435,
+    309
+   ],
+   "settlement_display": [
+    290.78570556640625,
+    238.8987274169922
+   ]
+  },
+  "rom_hercynia_hercynia_silva": {
+   "settlement_logical": [
+    351,
+    532
+   ],
+   "settlement_display": [
+    234.6339874267578,
+    411.0293273925781
+   ]
+  },
+  "rom_hercynia_luna_silva": {
+   "settlement_logical": [
+    390,
+    503
+   ],
+   "settlement_display": [
+    260.7044372558594,
+    388.2586975097656
+   ]
+  },
+  "rom_illyria_dalmatia": {
+   "settlement_logical": [
+    395,
+    408
+   ],
+   "settlement_display": [
+    264.0467834472656,
+    315.3154602050781
+   ]
+  },
+  "rom_illyria_illyria": {
+   "settlement_logical": [
+    405,
+    387
+   ],
+   "settlement_display": [
+    270.73150634765625,
+    299.1058654785156
+   ]
+  },
+  "rom_illyria_liburnia": {
+   "settlement_logical": [
+    363,
+    421
+   ],
+   "settlement_display": [
+    242.65565490722656,
+    325.3499755859375
+   ]
+  },
+  "rom_italia_etruria": {
+   "settlement_logical": [
+    300,
+    406
+   ],
+   "settlement_display": [
+    200.5418701171875,
+    313.3857421875
+   ]
+  },
+  "rom_italia_latium": {
+   "settlement_logical": [
+    313,
+    379
+   ],
+   "settlement_display": [
+    209.2320098876953,
+    292.9307556152344
+   ]
+  },
+  "rom_italia_picenum": {
+   "settlement_logical": [
+    325,
+    412
+   ],
+   "settlement_display": [
+    217.25369262695312,
+    318.40301513671875
+   ]
+  },
+  "rom_italia_samnium": {
+   "settlement_logical": [
+    325,
+    366
+   ],
+   "settlement_display": [
+    217.25369262695312,
+    282.896240234375
+   ]
+  },
+  "rom_libue_cyrenaica": {
+   "settlement_logical": [
+    422,
+    220
+   ],
+   "settlement_display": [
+    282.0955505371094,
+    169.81492614746094
+   ]
+  },
+  "rom_libue_marmarica": {
+   "settlement_logical": [
+    496,
+    209
+   ],
+   "settlement_display": [
+    331.56256103515625,
+    161.32418823242188
+   ]
+  },
+  "rom_libue_oases": {
+   "settlement_logical": [
+    416,
+    172
+   ],
+   "settlement_display": [
+    278.084716796875,
+    132.764404296875
+   ]
+  },
+  "rom_libue_siwa": {
+   "settlement_logical": [
+    477,
+    182
+   ],
+   "settlement_display": [
+    318.861572265625,
+    140.86920166015625
+   ]
+  },
+  "rom_lusitania_celtica": {
+   "settlement_logical": [
+    47,
+    317
+   ],
+   "settlement_display": [
+    31.41822624206543,
+    245.07382202148438
+   ]
+  },
+  "rom_lusitania_lusitania": {
+   "settlement_logical": [
+    27,
+    326
+   ],
+   "settlement_display": [
+    18.04876708984375,
+    252.0207977294922
+   ]
+  },
+  "rom_macedonia_epeiros": {
+   "settlement_logical": [
+    400,
+    357
+   ],
+   "settlement_display": [
+    267.38916015625,
+    275.5633239746094
+   ]
+  },
+  "rom_macedonia_makedonia": {
+   "settlement_logical": [
+    451,
+    367
+   ],
+   "settlement_display": [
+    301.48126220703125,
+    283.6681213378906
+   ]
+  },
+  "rom_macedonia_thessalia": {
+   "settlement_logical": [
+    436,
+    343
+   ],
+   "settlement_display": [
+    291.4541931152344,
+    264.7569274902344
+   ]
+  },
+  "rom_magna_germania_frisia": {
+   "settlement_logical": [
+    231,
+    591
+   ],
+   "settlement_display": [
+    154.417236328125,
+    456.57061767578125
+   ]
+  },
+  "rom_magna_germania_silva_bacenis": {
+   "settlement_logical": [
+    284,
+    567
+   ],
+   "settlement_display": [
+    189.84629821777344,
+    437.6593933105469
+   ]
+  },
+  "rom_magna_germania_silva_nigra": {
+   "settlement_logical": [
+    292,
+    525
+   ],
+   "settlement_display": [
+    195.19407653808594,
+    405.24017333984375
+   ]
+  },
+  "rom_magna_graecia_bruttium": {
+   "settlement_logical": [
+    349,
+    331
+   ],
+   "settlement_display": [
+    233.2970428466797,
+    255.88021850585938
+   ]
+  },
+  "rom_magna_graecia_calabria": {
+   "settlement_logical": [
+    370,
+    355
+   ],
+   "settlement_display": [
+    247.3349609375,
+    274.0195617675781
+   ]
+  },
+  "rom_magna_graecia_lilybaion": {
+   "settlement_logical": [
+    299,
+    303
+   ],
+   "settlement_display": [
+    199.87339782714844,
+    234.2674102783203
+   ]
+  },
+  "rom_magna_graecia_sirako": {
+   "settlement_logical": [
+    336,
+    287
+   ],
+   "settlement_display": [
+    224.6068878173828,
+    221.5312957763672
+   ]
+  },
+  "rom_mauretania_atlas": {
+   "settlement_logical": [
+    24,
+    217
+   ],
+   "settlement_display": [
+    16.043350219726562,
+    167.499267578125
+   ]
+  },
+  "rom_mauretania_gaetulia": {
+   "settlement_logical": [
+    194,
+    237
+   ],
+   "settlement_display": [
+    129.68374633789062,
+    182.93699645996094
+   ]
+  },
+  "rom_mauretania_numidia": {
+   "settlement_logical": [
+    184,
+    266
+   ],
+   "settlement_display": [
+    122.99900817871094,
+    205.32168579101562
+   ]
+  },
+  "rom_mauretania_tingitana": {
+   "settlement_logical": [
+    72,
+    261
+   ],
+   "settlement_display": [
+    48.13004684448242,
+    201.46226501464844
+   ]
+  },
+  "rom_media_magna_atropatene": {
+   "settlement_logical": [
+    753,
+    315
+   ],
+   "settlement_display": [
+    503.3600769042969,
+    243.53004455566406
+   ]
+  },
+  "rom_media_magna_media": {
+   "settlement_logical": [
+    771,
+    286
+   ],
+   "settlement_display": [
+    515.392578125,
+    221.14535522460938
+   ]
+  },
+  "rom_media_magna_rhagau": {
+   "settlement_logical": [
+    806,
+    283
+   ],
+   "settlement_display": [
+    538.7891235351562,
+    218.44375610351562
+   ]
+  },
+  "rom_mesopotamia_athura": {
+   "settlement_logical": [
+    702,
+    286
+   ],
+   "settlement_display": [
+    469.2679748535156,
+    220.75941467285156
+   ]
+  },
+  "rom_mesopotamia_babylonia": {
+   "settlement_logical": [
+    733,
+    250
+   ],
+   "settlement_display": [
+    489.9906311035156,
+    193.35745239257812
+   ]
+  },
+  "rom_mesopotamia_mesene": {
+   "settlement_logical": [
+    775,
+    210
+   ],
+   "settlement_display": [
+    518.0664672851562,
+    162.4820098876953
+   ]
+  },
+  "rom_mesopotamia_osroene": {
+   "settlement_logical": [
+    665,
+    307
+   ],
+   "settlement_display": [
+    444.5344543457031,
+    237.35496520996094
+   ]
+  },
+  "rom_nabataea_havilah": {
+   "settlement_logical": [
+    636,
+    148
+   ],
+   "settlement_display": [
+    425.14874267578125,
+    114.2391357421875
+   ]
+  },
+  "rom_nabataea_iudaea": {
+   "settlement_logical": [
+    607,
+    221
+   ],
+   "settlement_display": [
+    405.7630310058594,
+    170.97276306152344
+   ]
+  },
+  "rom_nabataea_jordan": {
+   "settlement_logical": [
+    623,
+    201
+   ],
+   "settlement_display": [
+    416.4586181640625,
+    155.5350341796875
+   ]
+  },
+  "rom_nabataea_lihyan": {
+   "settlement_logical": [
+    632,
+    178
+   ],
+   "settlement_display": [
+    422.474853515625,
+    137.39572143554688
+   ]
+  },
+  "rom_pannonia_pannonia_inferior": {
+   "settlement_logical": [
+    426,
+    432
+   ],
+   "settlement_display": [
+    284.7694396972656,
+    333.45477294921875
+   ]
+  },
+  "rom_pannonia_pannonia_superior": {
+   "settlement_logical": [
+    383,
+    449
+   ],
+   "settlement_display": [
+    256.0251159667969,
+    346.9627990722656
+   ]
+  },
+  "rom_pannonia_transdanubia": {
+   "settlement_logical": [
+    410,
+    476
+   ],
+   "settlement_display": [
+    274.0738830566406,
+    367.4177551269531
+   ]
+  },
+  "rom_parthia_astauene": {
+   "settlement_logical": [
+    880,
+    322
+   ],
+   "settlement_display": [
+    588.2561645507812,
+    248.54730224609375
+   ]
+  },
+  "rom_parthia_hyrcania": {
+   "settlement_logical": [
+    837,
+    298
+   ],
+   "settlement_display": [
+    559.5117797851562,
+    230.40798950195312
+   ]
+  },
+  "rom_parthia_parthia": {
+   "settlement_logical": [
+    835,
+    280
+   ],
+   "settlement_display": [
+    558.1748657226562,
+    216.5140380859375
+   ]
+  },
+  "rom_parthia_traxiane": {
+   "settlement_logical": [
+    883,
+    291
+   ],
+   "settlement_display": [
+    590.2615356445312,
+    225.00477600097656
+   ]
+  },
+  "rom_persis_elam": {
+   "settlement_logical": [
+    789,
+    238
+   ],
+   "settlement_display": [
+    527.4251098632812,
+    184.09481811523438
+   ]
+  },
+  "rom_persis_lyan": {
+   "settlement_logical": [
+    811,
+    195
+   ],
+   "settlement_display": [
+    542.1315307617188,
+    150.90371704101562
+   ]
+  },
+  "rom_persis_parsa": {
+   "settlement_logical": [
+    822,
+    220
+   ],
+   "settlement_display": [
+    549.4847412109375,
+    169.81492614746094
+   ]
+  },
+  "rom_phazania_tidamensi": {
+   "settlement_logical": [
+    276,
+    197
+   ],
+   "settlement_display": [
+    184.49851989746094,
+    152.06155395507812
+   ]
+  },
+  "rom_phazania_zinchecra": {
+   "settlement_logical": [
+    320,
+    168
+   ],
+   "settlement_display": [
+    213.91131591796875,
+    129.67684936523438
+   ]
+  },
+  "rom_ponto_caspia_cimmeria": {
+   "settlement_logical": [
+    604,
+    472
+   ],
+   "settlement_display": [
+    403.75762939453125,
+    364.3302307128906
+   ]
+  },
+  "rom_ponto_caspia_didoya": {
+   "settlement_logical": [
+    754,
+    418
+   ],
+   "settlement_display": [
+    504.028564453125,
+    322.64837646484375
+   ]
+  },
+  "rom_ponto_caspia_oium": {
+   "settlement_logical": [
+    559,
+    468
+   ],
+   "settlement_display": [
+    373.67633056640625,
+    361.6286315917969
+   ]
+  },
+  "rom_ponto_caspia_zyx": {
+   "settlement_logical": [
+    702,
+    443
+   ],
+   "settlement_display": [
+    469.2679748535156,
+    341.9455261230469
+   ]
+  },
+  "rom_provincia_narbonensis": {
+   "settlement_logical": [
+    181,
+    407
+   ],
+   "settlement_display": [
+    120.99359130859375,
+    314.5435791015625
+   ]
+  },
+  "rom_provincia_transalpina": {
+   "settlement_logical": [
+    225,
+    397
+   ],
+   "settlement_display": [
+    150.40640258789062,
+    306.82470703125
+   ]
+  },
+  "rom_raetia_et_noricum_helvetia": {
+   "settlement_logical": [
+    251,
+    457
+   ],
+   "settlement_display": [
+    167.7866973876953,
+    353.13787841796875
+   ]
+  },
+  "rom_raetia_et_noricum_noricum": {
+   "settlement_logical": [
+    351,
+    471
+   ],
+   "settlement_display": [
+    234.6339874267578,
+    363.94427490234375
+   ]
+  },
+  "rom_raetia_et_noricum_raetia": {
+   "settlement_logical": [
+    290,
+    473
+   ],
+   "settlement_display": [
+    193.8571319580078,
+    365.10211181640625
+   ]
+  },
+  "rom_sarmatia_aestia": {
+   "settlement_logical": [
+    418,
+    627
+   ],
+   "settlement_display": [
+    279.4216613769531,
+    483.9725646972656
+   ]
+  },
+  "rom_sarmatia_galicia": {
+   "settlement_logical": [
+    476,
+    512
+   ],
+   "settlement_display": [
+    318.1930847167969,
+    395.2056579589844
+   ]
+  },
+  "rom_sarmatia_pripet": {
+   "settlement_logical": [
+    521,
+    555
+   ],
+   "settlement_display": [
+    348.2743835449219,
+    428.78271484375
+   ]
+  },
+  "rom_scythia_scythia": {
+   "settlement_logical": [
+    760,
+    552
+   ],
+   "settlement_display": [
+    508.0393981933594,
+    426.0810852050781
+   ]
+  },
+  "rom_scythia_turan": {
+   "settlement_logical": [
+    821,
+    486
+   ],
+   "settlement_display": [
+    548.8162231445312,
+    375.5225830078125
+   ]
+  },
+  "rom_scythia_usturt": {
+   "settlement_logical": [
+    826,
+    414
+   ],
+   "settlement_display": [
+    552.1586303710938,
+    319.5608215332031
+   ]
+  },
+  "rom_silesia_leda": {
+   "settlement_logical": [
+    441,
+    542
+   ],
+   "settlement_display": [
+    294.7965393066406,
+    418.7481994628906
+   ]
+  },
+  "rom_silesia_silesia": {
+   "settlement_logical": [
+    383,
+    551
+   ],
+   "settlement_display": [
+    256.0251159667969,
+    425.6951599121094
+   ]
+  },
+  "rom_suebia_bomeranorum": {
+   "settlement_logical": [
+    382,
+    591
+   ],
+   "settlement_display": [
+    255.3566436767578,
+    456.1846618652344
+   ]
+  },
+  "rom_suebia_cimbria": {
+   "settlement_logical": [
+    286,
+    662
+   ],
+   "settlement_display": [
+    191.18324279785156,
+    510.9885559082031
+   ]
+  },
+  "rom_suebia_lusatia": {
+   "settlement_logical": [
+    341,
+    559
+   ],
+   "settlement_display": [
+    227.94924926757812,
+    431.8702697753906
+   ]
+  },
+  "rom_suebia_rugia": {
+   "settlement_logical": [
+    332,
+    608
+   ],
+   "settlement_display": [
+    221.93299865722656,
+    469.3067321777344
+   ]
+  },
+  "rom_syria_aram": {
+   "settlement_logical": [
+    647,
+    264
+   ],
+   "settlement_display": [
+    432.501953125,
+    204.1638641357422
+   ]
+  },
+  "rom_syria_eremos_syria": {
+   "settlement_logical": [
+    681,
+    265
+   ],
+   "settlement_display": [
+    455.23004150390625,
+    204.9357452392578
+   ]
+  },
+  "rom_syria_phonecia": {
+   "settlement_logical": [
+    613,
+    259
+   ],
+   "settlement_display": [
+    409.77386474609375,
+    200.30442810058594
+   ]
+  },
+  "rom_syria_syria": {
+   "settlement_logical": [
+    621,
+    299
+   ],
+   "settlement_display": [
+    415.1216735839844,
+    231.17987060546875
+   ]
+  },
+  "rom_tarraconensis_callaecia": {
+   "settlement_logical": [
+    48,
+    397
+   ],
+   "settlement_display": [
+    32.086700439453125,
+    306.4387512207031
+   ]
+  },
+  "rom_tarraconensis_cantabria": {
+   "settlement_logical": [
+    108,
+    387
+   ],
+   "settlement_display": [
+    72.195068359375,
+    298.71990966796875
+   ]
+  },
+  "rom_tarraconensis_tarraconensis": {
+   "settlement_logical": [
+    171,
+    344
+   ],
+   "settlement_display": [
+    114.3088607788086,
+    265.9147644042969
+   ]
+  },
+  "rom_terra_incognita": {
+   "settlement_logical": null
+  },
+  "rom_thracia_byzantion": {
+   "settlement_logical": [
+    517,
+    386
+   ],
+   "settlement_display": [
+    345.6004943847656,
+    298.333984375
+   ]
+  },
+  "rom_thracia_dardania": {
+   "settlement_logical": [
+    445,
+    400
+   ],
+   "settlement_display": [
+    297.4704284667969,
+    309.140380859375
+   ]
+  },
+  "rom_thracia_moesia": {
+   "settlement_logical": [
+    516,
+    410
+   ],
+   "settlement_display": [
+    344.9320068359375,
+    316.4732666015625
+   ]
+  },
+  "rom_thracia_thracia": {
+   "settlement_logical": [
+    481,
+    390
+   ],
+   "settlement_display": [
+    321.53546142578125,
+    301.4215087890625
+   ]
+  },
+  "rom_transoxania_kangju": {
+   "settlement_logical": [
+    953,
+    359
+   ],
+   "settlement_display": [
+    637.0546875,
+    277.4930419921875
+   ]
+  },
+  "rom_transoxania_sodgiana": {
+   "settlement_logical": [
+    981,
+    346
+   ],
+   "settlement_display": [
+    655.7719116210938,
+    267.4585266113281
+   ]
+  },
+  "rom_riv_danuvius": {
+   "settlement_logical": null
+  },
+  "rom_riv_nilos": {
+   "settlement_logical": null
+  },
+  "rom_riv_rhenus": {
+   "settlement_logical": null
+  },
+  "rom_sea_lake": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_adriaticum": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_aegaeum": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_aegyptum": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_africum": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_carpathium": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_caspium": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_hibernicum": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_hispanum": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_ibericum": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_indicum": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_internum": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_ionium": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_phoenicum": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_suevicum": {
+   "settlement_logical": null
+  },
+  "rom_sea_mare_tyrrhenum": {
+   "settlement_logical": null
+  },
+  "rom_sea_oceanus_atlanticus": {
+   "settlement_logical": null
+  },
+  "rom_sea_oceanus_britannicus": {
+   "settlement_logical": null
+  },
+  "rom_sea_oceanus_gallicus": {
+   "settlement_logical": null
+  },
+  "rom_sea_oceanus_germanicus": {
+   "settlement_logical": null
+  },
+  "rom_sea_pontus_cimmerius": {
+   "settlement_logical": null
+  },
+  "rom_sea_pontus_euxinus": {
+   "settlement_logical": null
+  },
+  "rom_sea_pontus_thracius": {
+   "settlement_logical": null
+  },
+  "rom_sea_sinus_aquitanus": {
+   "settlement_logical": null
+  },
+  "rom_sea_sinus_arabicus": {
+   "settlement_logical": null
+  },
+  "rom_sea_sinus_gallicus": {
+   "settlement_logical": null
+  },
+  "rom_sea_sinus_persicus": {
+   "settlement_logical": null
+  },
+  "rom_sea_syrtis": {
+   "settlement_logical": null
+  }
+ }
+}

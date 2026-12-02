@@ -1,0 +1,8 @@
+ORDERS v2 turn=7 load=1 rulers=4
+t7 rom_rome take rom_corsica_et_sardinia_corsica army=3 turns=6 #7.rom_rome.1.c1d827e3
+t7 rom_carthage hold #7.rom_carthage.1.32c37e8d
+t7 rom_epirus allow_peace rom_sparta #7.rom_epirus.1.16a4b07e
+t7 rom_epirus make_peace rom_sparta #7.rom_epirus.2.4c8e24fd
+t7 rom_epirus block_war rom_sparta #7.rom_epirus.3.a68b30bd
+t7 rom_epirus hold #7.rom_epirus.4.221e1ca2
+END 6

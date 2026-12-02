@@ -1,0 +1,4 @@
+ORDERS v2 turn=7 load=1 rulers=4
+t7 rom_carthage hold #7.rom_carthage.1.32c37e8d
+t7 rom_epirus hold #7.rom_epirus.1.221e1ca2
+END 2

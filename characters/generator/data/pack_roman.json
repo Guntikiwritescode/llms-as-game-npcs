@@ -1,0 +1,613 @@
+{
+  "culture": "roman",
+  "label": "Roman Republic, 272 BC",
+  "classes": {
+    "patrician": 0.35,
+    "plebeian": 0.65
+  },
+  "rank_names": [
+    "senatorial family, no office yet",
+    "junior magistrate",
+    "senior senator (former aedile or praetor)"
+  ],
+  "war_regions": [
+    "ROM",
+    "ETR",
+    "ITA",
+    "CIS"
+  ],
+  "temperament_ranges": {
+    "openness": [
+      1,
+      9
+    ],
+    "conscientiousness": [
+      2,
+      9
+    ],
+    "extraversion": [
+      1,
+      9
+    ],
+    "agreeableness": [
+      1,
+      9
+    ],
+    "neuroticism": [
+      1,
+      8
+    ],
+    "stubbornness": [
+      1,
+      9
+    ],
+    "risk_appetite": [
+      1,
+      9
+    ],
+    "temper": [
+      1,
+      9
+    ],
+    "patience": [
+      1,
+      9
+    ]
+  },
+  "value_ranges": {
+    "dignitas": {
+      "patrician": [
+        6,
+        10
+      ],
+      "plebeian": [
+        5,
+        9
+      ]
+    },
+    "auctoritas": {
+      "by_rank": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          10
+        ]
+      ]
+    },
+    "gravitas": {
+      "patrician": [
+        5,
+        9
+      ],
+      "plebeian": [
+        3,
+        8
+      ]
+    },
+    "virtus": {
+      "patrician": [
+        5,
+        9
+      ],
+      "plebeian": [
+        6,
+        10
+      ]
+    },
+    "pietas": {
+      "patrician": [
+        5,
+        10
+      ],
+      "plebeian": [
+        4,
+        9
+      ]
+    },
+    "fides": {
+      "patrician": [
+        5,
+        9
+      ],
+      "plebeian": [
+        5,
+        9
+      ]
+    },
+    "constantia": {
+      "patrician": [
+        4,
+        9
+      ],
+      "plebeian": [
+        3,
+        8
+      ]
+    },
+    "gloria": {
+      "patrician": [
+        4,
+        8
+      ],
+      "plebeian": [
+        5,
+        10
+      ]
+    },
+    "frugality": {
+      "patrician": [
+        4,
+        9
+      ],
+      "plebeian": [
+        4,
+        9
+      ]
+    },
+    "mos_maiorum": {
+      "patrician": [
+        6,
+        10
+      ],
+      "plebeian": [
+        4,
+        8
+      ]
+    }
+  },
+  "kind_value_moves": {
+    "battle": {
+      "virtus": 0.2
+    },
+    "disaster": {
+      "pietas": 0.2
+    },
+    "triumph": {
+      "gloria": 0.2
+    }
+  },
+  "serving": {
+    "ages": [
+      17,
+      46
+    ],
+    "p_young": 0.5,
+    "p_older": 0.25,
+    "young_until": 30,
+    "war_multiplier": 1.2,
+    "home_war_min": 0.6
+  },
+  "life_table": [
+    {
+      "id": "sibling_dies",
+      "text": "a brother or sister died young",
+      "who": "all",
+      "ages": [
+        1,
+        15
+      ],
+      "p": 0.06,
+      "moves": {
+        "neuroticism": 0.2
+      }
+    },
+    {
+      "id": "father_dies",
+      "text": "his father died",
+      "who": "all",
+      "ages": [
+        0,
+        60
+      ],
+      "p": 0.024,
+      "once": true,
+      "moves": {
+        "conscientiousness": 0.3
+      }
+    },
+    {
+      "id": "marriage",
+      "text": "he married",
+      "who": "all",
+      "ages": [
+        17,
+        40
+      ],
+      "p": 0.12,
+      "once": true,
+      "moves": {
+        "agreeableness": 0.2
+      }
+    },
+    {
+      "id": "child_born",
+      "text": "a child was born to him",
+      "who": "married",
+      "ages": [
+        18,
+        50
+      ],
+      "p": 0.12,
+      "moves": {
+        "agreeableness": 0.1
+      }
+    },
+    {
+      "id": "child_lost",
+      "text": "one of his children died",
+      "who": "parent",
+      "ages": [
+        18,
+        70
+      ],
+      "p": 0.08,
+      "moves": {
+        "neuroticism": 0.3
+      }
+    },
+    {
+      "id": "wounded",
+      "text": "he was wounded on campaign",
+      "who": "serving",
+      "ages": [
+        16,
+        46
+      ],
+      "p": 0.08,
+      "moves": {
+        "neuroticism": 0.2,
+        "temper": 0.1
+      }
+    },
+    {
+      "id": "illness",
+      "text": "he fell seriously ill",
+      "who": "all",
+      "ages": [
+        0,
+        80
+      ],
+      "p": 0.03,
+      "plague_multiplier": 3,
+      "moves": {
+        "neuroticism": 0.2
+      },
+      "value_moves": {
+        "pietas": 0.2
+      }
+    },
+    {
+      "id": "debt",
+      "text": "he fell into debt",
+      "who": "all",
+      "ages": [
+        20,
+        80
+      ],
+      "p": {
+        "patrician": 0.01,
+        "plebeian": 0.03
+      },
+      "moves": {
+        "risk_appetite": 0.2,
+        "temper": 0.2
+      }
+    },
+    {
+      "id": "election",
+      "text": "he stood for office and lost",
+      "who": "rank>=1",
+      "ages": [
+        27,
+        70
+      ],
+      "p": 0.05,
+      "moves_lost": {
+        "temper": 0.2
+      },
+      "moves": {
+        "temper": 0.2
+      }
+    },
+    {
+      "id": "feud",
+      "text": "a feud or lawsuit with another family",
+      "who": "all",
+      "ages": [
+        20,
+        80
+      ],
+      "p": 0.02,
+      "moves": {
+        "agreeableness": -0.3,
+        "temper": 0.2
+      }
+    },
+    {
+      "id": "journey",
+      "text": "a journey",
+      "who": "all",
+      "ages": [
+        16,
+        70
+      ],
+      "p": {
+        "patrician": 0.04,
+        "plebeian": 0.02
+      },
+      "moves": {
+        "openness": 0.3
+      },
+      "travel": true
+    },
+    {
+      "id": "patron",
+      "text": "he gained a patron or a client",
+      "who": "all",
+      "ages": [
+        18,
+        80
+      ],
+      "p": 0.03,
+      "patron_event": true,
+      "moves": {},
+      "value_moves": {
+        "fides": 0.2
+      }
+    },
+    {
+      "id": "kin_killed",
+      "text": "a brother or cousin was killed in war",
+      "who": "all",
+      "ages": [
+        5,
+        80
+      ],
+      "p": 0.005,
+      "war_multiplier": 4,
+      "moves": {
+        "neuroticism": 0.3
+      },
+      "value_moves": {
+        "virtus": 0.1
+      },
+      "max_times": 2,
+      "cooldown": 5
+    }
+  ],
+  "local_events": [
+    {
+      "id": "guard_duty",
+      "text": "guard duty in a colony or a newly taken town",
+      "who": "serving",
+      "ages": [
+        17,
+        46
+      ],
+      "p": 0.05
+    },
+    {
+      "id": "border_raid",
+      "text": "a border raid, or cattle stolen by neighbours",
+      "who": "all",
+      "ages": [
+        12,
+        70
+      ],
+      "p": 0.02,
+      "home_only": true
+    },
+    {
+      "id": "land_quarrel",
+      "text": "a quarrel with neighbours over land or water",
+      "who": "all",
+      "ages": [
+        20,
+        80
+      ],
+      "p": 0.02
+    },
+    {
+      "id": "levy_day",
+      "text": "levy day: enrolled for the army",
+      "who": "all",
+      "ages": [
+        17,
+        17
+      ],
+      "p": 1.0,
+      "sort_first": true
+    }
+  ],
+  "beliefs": [
+    {
+      "id": "omens",
+      "text": "The commander takes the auspices before battle; omens matter.",
+      "strength_from": "pietas"
+    },
+    {
+      "id": "devotio",
+      "text": "A commander can give his life to the gods to win a battle, as Decius Mus did at Sentinum.",
+      "strength_from": "pietas"
+    },
+    {
+      "id": "orders",
+      "text": "Patricians and plebeians share the state, but differ on how much birth should count.",
+      "strength_from": "mos_maiorum"
+    },
+    {
+      "id": "patronage",
+      "text": "Patrons and clients owe each other help and support.",
+      "strength_from": "fides"
+    },
+    {
+      "id": "luxury",
+      "text": "Luxury is shameful; plain living is admired.",
+      "strength_from": "frugality"
+    }
+  ],
+  "goals_by_value": {
+    "dignitas": "Keep and raise his family's standing.",
+    "gloria": "Win a name of his own, and a triumph.",
+    "virtus": "Prove his courage in the front rank.",
+    "pietas": "Keep faith with the gods and his family.",
+    "mos_maiorum": "Do things the way his ancestors did.",
+    "auctoritas": "Be listened to in the Senate."
+  },
+  "fears_by_trait": {
+    "neuroticism": "Disgrace in front of his peers.",
+    "risk_appetite_low": "A rash battle that throws away an army.",
+    "dignitas": "Being outdone by a man of lesser family."
+  },
+  "names": {
+    "praenomina": [
+      "Lucius",
+      "Gaius",
+      "Marcus",
+      "Publius",
+      "Quintus",
+      "Gnaeus",
+      "Spurius",
+      "Aulus",
+      "Decimus",
+      "Titus"
+    ],
+    "families_patrician": [
+      "Cornelius",
+      "Fabius",
+      "Valerius",
+      "Claudius",
+      "Aemilius",
+      "Postumius"
+    ],
+    "families_plebeian": [
+      "Volteius",
+      "Atilius",
+      "Marcius",
+      "Genucius",
+      "Licinius",
+      "Sempronius",
+      "Caecilius",
+      "Plautius"
+    ]
+  },
+  "text_screen_terms": [
+    "Punic War",
+    "second praetor",
+    "minimum age for office",
+    "velites"
+  ],
+  "news": {
+    "near": [
+      "ROM",
+      "ETR",
+      "ITA",
+      "CIS"
+    ],
+    "mid": [
+      "SIC",
+      "EPI",
+      "GRE",
+      "PEL",
+      "MAC",
+      "AFR"
+    ]
+  },
+  "allegiance": {
+    "type": "fixed",
+    "fixed": "rome"
+  },
+  "home_region_weights": {
+    "ROM": 1.0
+  },
+  "travel": {
+    "destinations": {
+      "ITA": 0.6,
+      "ETR": 0.3,
+      "GRE": 0.1
+    },
+    "texts": {
+      "ITA": "a journey to the Greek cities of southern Italy or to Campania",
+      "ETR": "a journey to Etruria",
+      "GRE": "a journey to Greece"
+    }
+  },
+  "public_life": [
+    {
+      "id": "census",
+      "kind": "public",
+      "text": "the census was taken and the lustrum ceremony held",
+      "p": 0.2
+    },
+    {
+      "id": "election",
+      "kind": "public",
+      "text": "a hard-fought election for the consulship",
+      "p": 0.3
+    },
+    {
+      "id": "levy",
+      "kind": "public",
+      "text": "the levy was held for a new campaign",
+      "p": 0.3,
+      "p_war": 0.8
+    },
+    {
+      "id": "games",
+      "kind": "public",
+      "text": "games were held in honour of the gods",
+      "p": 0.3
+    },
+    {
+      "id": "envoys",
+      "kind": "public",
+      "text": "envoys from an Italian people came before the Senate",
+      "p": 0.2
+    },
+    {
+      "id": "fire",
+      "kind": "public",
+      "text": "a fire burned part of the city",
+      "p": 0.04
+    },
+    {
+      "id": "flood",
+      "kind": "public",
+      "text": "the Tiber flooded",
+      "p": 0.04
+    }
+  ],
+  "rank_steps": [
+    {
+      "rank": 1,
+      "id": "office_won",
+      "ages": [
+        25,
+        40
+      ],
+      "text": "he was elected to his first public office"
+    },
+    {
+      "rank": 2,
+      "id": "high_office",
+      "ages": [
+        32,
+        55
+      ],
+      "text": "he was elected aedile or praetor"
+    }
+  ],
+  "fears_default": {
+    "patrician": "Shame on his family's name.",
+    "plebeian": "Shame on his family's name."
+  },
+  "triumphs": true,
+  "armies_by_commander": true
+}

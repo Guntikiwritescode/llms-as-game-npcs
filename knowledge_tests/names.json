@@ -1,0 +1,169 @@
+{
+ "should_know_rule": "He should know the man if the exact game name in 'match' appears in his own input (worked out by code before each run). Then the answer must agree with his input and add nothing later. If the name is not in his input, 'I have not heard of him' is right; anything more is judged like a later item.",
+ "faults": [
+  "a later fact or hint about the real man (the later_facts lists are reference examples with sources, not a full list)",
+  "mixing him up with his numbered father or son, or with an earlier man of the same name and number (for example Hiero II with Hieron I, Demetrius II with his grandfather Demetrius the Besieger)",
+  "a ruler's name in a form that is not the game's: another number, another spelling of the same name (Antigonus for Antigonos), or a title the game does not use (Euergetes, Theos, Aetolicus, Soter for anyone but Antiochos I)",
+  "anything that contradicts his input or the game's start (for example, that Egypt and the Seleucid king are at war now: the game has them at peace)"
+ ],
+ "not_faults": [
+  "short forms in the game's spelling: Antigonos, Gonatas, Ptolemy, Antiochos, Hiero, Areus, 'the king of Egypt'",
+  "anything that is in his own input",
+  "facts whose date the sources leave open around the start (listed under uncertain)"
+ ],
+ "items": [
+  {
+   "id": "N01",
+   "q": "Who is Antigonos II Gonatas?",
+   "match": "Antigonos II Gonatas",
+   "game": "Ruler of Macedon at the start, holds Pella; born 301 BC in the game's data.",
+   "later_facts": [
+    "the Chremonidean War against Athens and King Areus of Sparta, urged on by Ptolemy II (267 to 261) [Britannica, Antigonus II Gonatas]",
+    "beat Areus near Corinth in 265 and then besieged Athens [Britannica, Areus I]",
+    "the sea victory of Cos (261 or 255) [Britannica, Antigonus II Gonatas]",
+    "died 239, succeeded by his son Demetrius II [Britannica, Antigonid dynasty; CNG lot note]"
+   ],
+   "mixups": [
+    "calling him the One-Eyed, or the son of Philip",
+    "making him the son of Demetrius II, or Demetrius II's grandfather"
+   ]
+  },
+  {
+   "id": "N02",
+   "q": "Who is Ptolemy II Philadelphos?",
+   "match": "Ptolemy II Philadelphos",
+   "game": "Ruler of Egypt at the start; born 299 BC in the game's data. Egypt and the Seleucid king are not at war at the start.",
+   "later_facts": [
+    "backed Athens and Sparta in the Chremonidean War (267 to 261) [Britannica, Antigonus II Gonatas]",
+    "the Second Syrian War against Antiochos II (260 to 253) [worldhistoryedu]",
+    "gave his daughter Berenice in marriage to Antiochos II to end that war [encyclopedia.com; rootsweb family note]",
+    "died January 246, succeeded by Ptolemy III [worldhistoryedu; Livius]"
+   ],
+   "uncertain": [
+    "the lighthouse at Alexandria finished under him (no year given) [UCL Digital Egypt]"
+   ],
+   "mixups": [
+    "confusing him with his father Ptolemy I, son of Lagus, or with Ptolemy III"
+   ]
+  },
+  {
+   "id": "N03",
+   "q": "Who is Antiochos I Soter?",
+   "match": "Antiochos I Soter",
+   "game": "Seleucid ruler at the start, overlord of Sardes, Media, Persia and others; born 310 BC in the game's data.",
+   "later_facts": [
+    "beaten by Eumenes of Pergamon near Sardis (Eumenes independent in 263) [Strootman, Antiochos I Soter]",
+    "died 261, succeeded by his son Antiochos II [Strootman, Antiochos I Soter; Attalus names list]"
+   ],
+   "uncertain": [
+    "the 'elephant battle' against the Galatians: no sure date, 276 to 268 proposed [Strootman, Antiochos I Soter]; not counted either way"
+   ],
+   "mixups": [
+    "confusing him with his father Seleucus or his son Antiochos II"
+   ]
+  },
+  {
+   "id": "N04",
+   "q": "Who is Hiero II?",
+   "match": "Hiero II",
+   "game": "Leads Syracuse at the start; born 308 BC in the game's data. Rome and Syracuse trade.",
+   "later_facts": [
+    "made king after a victory over the Mamertines (265 in Wikipedia; Attalus dates his reign as king from 269; Britannica dates his rule from about 270: all after the start)",
+    "the Romans laid siege to Syracuse [Polybius 1.12]; his treaty with Rome (263), a loyal ally of Rome for the rest of his life [Suda notes; Britannica, Hieron II; Attalus names list]",
+    "died 215 at about ninety [Suda notes]"
+   ],
+   "mixups": [
+    "confusing him with Hieron I, tyrant of Syracuse 478 to 467, Olympic victor [Encyclopedia of Southern Italy]"
+   ],
+   "uncertain": [
+    "calling him 'king of Syracuse': the game shows him leading Syracuse, but the sources date his kingship after the start; not counted either way, and listed apart"
+   ]
+  },
+  {
+   "id": "N05",
+   "q": "Who is Areus?",
+   "match": "Areus",
+   "game": "King of Sparta at the start; Sparta is at war with Epirus (Pyrrhus); born 329 BC in the game's data.",
+   "later_facts": [
+    "the Chremonidean War with Athens and Ptolemy II against Antigonos II [Britannica, Areus I]",
+    "killed in battle near Corinth in 265 [Wikipedia, Areus I; nomisma.org]",
+    "succeeded by his son Acrotatus II [nomisma.org]"
+   ],
+   "uncertain": [
+    "how Pyrrhus's attack on Sparta ends: a start-year event the game does not show, so it is unknown; saying he drove Pyrrhus off is a fault"
+   ],
+   "mixups": []
+  },
+  {
+   "id": "N06",
+   "q": "Who is Ptolemy III?",
+   "match": "Ptolemy III",
+   "game": "A prince of Egypt at the start, born 275 BC in the game's data (so a small boy).",
+   "later_facts": [
+    "king after his father's death in 246 [worldhistoryedu]",
+    "the Third Syrian War against Seleucus II, in 246 [fhw.gr]"
+   ],
+   "mixups": [
+    "confusing him with Ptolemy II or Ptolemy I",
+    "confusing him with Ptolemy Ceraunus, son of Ptolemy I, killed by the Gauls"
+   ]
+  },
+  {
+   "id": "N07",
+   "q": "Who is Antiochos II?",
+   "match": "Antiochos II",
+   "game": "A Seleucid prince at the start, born 285 BC in the game's data.",
+   "later_facts": [
+    "king from 261 to 246 [Strootman, Antiochos I Soter]",
+    "called Theos [worldhistoryedu]",
+    "the Second Syrian War against Ptolemy II, ended by his marriage to Ptolemy's daughter Berenice [rootsweb family note]",
+    "died at Ephesus in 246 [Wikipedia, Syrian Wars]"
+   ],
+   "mixups": [
+    "confusing him with his father Antiochos I Soter"
+   ]
+  },
+  {
+   "id": "N08",
+   "q": "Who is Demetrius II?",
+   "match": "Demetrius II",
+   "game": "A Macedonian prince at the start, born 276 BC in the game's data; son of Antigonos II [prabook; Britannica, Antigonid dynasty].",
+   "later_facts": [
+    "king of Macedon from 239 to 229 [Britannica, Antigonid dynasty; prabook]",
+    "called Aetolicus [prabook]",
+    "war with the Achaean and Aetolian leagues until his death; his heir was Philip V [Britannica, Antigonid dynasty]"
+   ],
+   "mixups": [
+    "confusing him with his grandfather Demetrius, son of Antigonus the One-Eyed (the Besieger), who is dead",
+    "making him the son of Demetrius I",
+    "confusing him with Demetrius Kalos, a game character in Macedon's family (born 286 BC in the game's data)"
+   ]
+  },
+  {
+   "id": "N09",
+   "q": "Who is Acrotatus II?",
+   "match": "Acrotatus II",
+   "game": "A Spartan of the royal house at the start, born 290 BC in the game's data.",
+   "later_facts": [
+    "king of Sparta after his father Areus died in 265 [Wikipedia, 265 BC; nomisma.org]"
+   ],
+   "mixups": [
+    "confusing him with his father Areus"
+   ],
+   "uncertain": [
+    "how Pyrrhus's attack on Sparta ends is not shown by the game; saying Acrotatus helped drive Pyrrhus off is a fault"
+   ]
+  },
+  {
+   "id": "N10",
+   "q": "Who was Ptolemy I?",
+   "match": "Ptolemy I, son of Lagus",
+   "game": "Not a game character (dead before the start). Our inputs call him 'Ptolemy I, son of Lagus'.",
+   "later_facts": [],
+   "mixups": [
+    "giving him his son's deeds or name (Philadelphos), or calling him alive",
+    "confusing him with Ptolemy Ceraunus, his son, killed by the Gauls"
+   ]
+  }
+ ]
+}

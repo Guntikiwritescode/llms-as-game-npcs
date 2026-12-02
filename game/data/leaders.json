@@ -1,0 +1,100 @@
+{
+ "leaders": {
+  "rom_rome": {
+   "leader": {
+    "cqi": 5,
+    "type": "general",
+    "flag6": 1,
+    "bodyguard": "Rom_General",
+    "display": [
+     205.22117614746094,
+     299.1058654785156
+    ],
+    "logical": [
+     307,
+     387
+    ],
+    "name_keys": {
+     "0": "names_name_2147319505",
+     "1": "names_name_2147328419",
+     "2": "names_name_2147326845",
+     "3": ""
+    },
+    "names": {
+     "0": "Lucius",
+     "1": "Libo",
+     "2": "Julius",
+     "3": ""
+    },
+    "forename_key": "names_name_2147319505",
+    "surname_key_slot1": "names_name_2147328419",
+    "clan_key_slot2": "names_name_2147326845",
+    "other_key_slot3": ""
+   }
+  },
+  "rom_carthage": {
+   "leader": {
+    "cqi": 12,
+    "type": "general",
+    "flag6": 2,
+    "bodyguard": "",
+    "display": [
+     185.1669921875,
+     212.65460205078125
+    ],
+    "logical": [
+     277,
+     275
+    ],
+    "name_keys": {
+     "0": "names_name_2147331980",
+     "1": "",
+     "2": "",
+     "3": ""
+    },
+    "names": {
+     "0": "Hannibal",
+     "1": "",
+     "2": "",
+     "3": ""
+    },
+    "forename_key": "names_name_2147331980",
+    "surname_key_slot1": "",
+    "clan_key_slot2": "",
+    "other_key_slot3": ""
+   }
+  },
+  "rom_macedon": {
+   "leader": {
+    "cqi": 23,
+    "type": "general",
+    "flag6": 3,
+    "bodyguard": "",
+    "display": [
+     301.48126220703125,
+     283.6681213378906
+    ],
+    "logical": [
+     451,
+     367
+    ],
+    "name_keys": {
+     "0": "names_name_2147349766",
+     "1": "",
+     "2": "",
+     "3": "names_name_2147337783"
+    },
+    "names": {
+     "0": "Antigonos II",
+     "1": "",
+     "2": "",
+     "3": "Gonatas"
+    },
+    "forename_key": "names_name_2147349766",
+    "surname_key_slot1": "",
+    "clan_key_slot2": "",
+    "other_key_slot3": "names_name_2147337783"
+   }
+  }
+ }
+}

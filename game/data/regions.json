@@ -1,0 +1,2399 @@
+{
+ "land": {
+  "rom_nabataea_havilah": {
+   "name": "Charmuthas",
+   "province_guess": "nabataea",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_nabataea",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_nabataea_havilah:charmuthas",
+     "name": "Charmuthas"
+    }
+   ]
+  },
+  "rom_cartaginensis_bastetania": {
+   "name": "Qart Hadasht",
+   "province_guess": "cartaginensis",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_cartaginensis",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_cartaginensis_bastetania:qart_hadasht",
+     "name": "Qart Hadasht"
+    }
+   ]
+  },
+  "rom_illyria_liburnia": {
+   "name": "Iader",
+   "province_guess": "illyria",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_illyria",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_illyria_liburnia:lader",
+     "name": "Iader"
+    }
+   ]
+  },
+  "rom_galatia_et_cappadocia_commagene": {
+   "name": "Samosata",
+   "province_guess": "galatia_et_cappadocia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_galatia_et_cappadocia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_galatia_et_cappadocia_commagene:samosata",
+     "name": "Samosata"
+    }
+   ]
+  },
+  "rom_bosporus_taurica": {
+   "name": "Panticapaeum",
+   "province_guess": "bosporus",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_bosporus",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_bosporus_taurica:panticapaeum",
+     "name": "Panticapaeum"
+    }
+   ]
+  },
+  "rom_belgica_silva_carbonaria": {
+   "name": "Nemetocenna",
+   "province_guess": "belgica",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_belgica",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_belgica_silva_carbonaria:nemetocenna",
+     "name": "Nemetocenna"
+    }
+   ]
+  },
+  "rom_libue_marmarica": {
+   "name": "Paraitonion",
+   "province_guess": "libue",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_libue",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_libue_marmarica:paraitonion",
+     "name": "Paraitonion"
+    }
+   ]
+  },
+  "rom_belgica_arduenna_silva": {
+   "name": "Treverorum",
+   "province_guess": "belgica",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_belgica",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_belgica_arduenna_silva:treverorum",
+     "name": "Treverorum"
+    }
+   ]
+  },
+  "rom_aegyptos_ta_mehu": {
+   "name": "Alexandria",
+   "province_guess": "aegyptos",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_aegyptos",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_aegyptos_ta_mehu:alexandria",
+     "name": "Alexandria"
+    }
+   ]
+  },
+  "rom_carmania_eremos_karmania": {
+   "name": "Bam",
+   "province_guess": "carmania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_carmania",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_carmania_eremos_karmania:bam",
+     "name": "Bam"
+    }
+   ]
+  },
+  "rom_cartaginensis_baleareis": {
+   "name": "Ibossim",
+   "province_guess": "cartaginensis",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_cartaginensis",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_cartaginensis_baleareis:ibossim",
+     "name": "Ibossim"
+    }
+   ]
+  },
+  "rom_bosporus_maeotia": {
+   "name": "Tanais",
+   "province_guess": "bosporus",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_bosporus",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_bosporus_maeotia:tanais",
+     "name": "Tanais"
+    }
+   ]
+  },
+  "rom_tarraconensis_callaecia": {
+   "name": "Brigantium",
+   "province_guess": "tarraconensis",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_tarraconensis",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_tarraconensis_callaecia:brigantium",
+     "name": "Brigantium"
+    }
+   ]
+  },
+  "rom_bithynia_et_pontus_paphlagonia": {
+   "name": "Sinope",
+   "province_guess": "bithynia_et_pontus",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_bithynia_et_pontus",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_bithynia_et_pontus_paphlagonia:sinope",
+     "name": "Sinope"
+    }
+   ]
+  },
+  "rom_bosporus_sindica": {
+   "name": "Phanagoria",
+   "province_guess": "bosporus",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_bosporus",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_bosporus_sindica:phanagoria",
+     "name": "Phanagoria"
+    }
+   ]
+  },
+  "rom_libue_cyrenaica": {
+   "name": "Cyrene",
+   "province_guess": "libue",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_libue",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_libue_cyrenaica:cyrene",
+     "name": "Cyrene"
+    }
+   ]
+  },
+  "rom_galatia_et_cappadocia_galatia": {
+   "name": "Ancyra",
+   "province_guess": "galatia_et_cappadocia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_galatia_et_cappadocia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_galatia_et_cappadocia_galatia:ancyra",
+     "name": "Ancyra"
+    }
+   ]
+  },
+  "rom_cartaginensis_celtiberia": {
+   "name": "Numantia",
+   "province_guess": "cartaginensis",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_cartaginensis",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_cartaginensis_celtiberia:numantia",
+     "name": "Numantia"
+    }
+   ]
+  },
+  "rom_arabia_magna_lathrippa": {
+   "name": "Yathrib",
+   "province_guess": "arabia_magna",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_arabia_magna",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_arabia_magna_lathrippa:yathrib",
+     "name": "Yathrib"
+    }
+   ]
+  },
+  "rom_aithiops_ityopya": {
+   "name": "Aksum",
+   "province_guess": "aithiops",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_aithiops",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_aithiops_ityopya:aksum",
+     "name": "Aksum"
+    }
+   ]
+  },
+  "rom_parthia_astauene": {
+   "name": "Nisa",
+   "province_guess": "parthia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_parthia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_parthia_astauene:nisa",
+     "name": "Nisa"
+    }
+   ]
+  },
+  "rom_hercynia_hercynia_silva": {
+   "name": "Casurgis",
+   "province_guess": "hercynia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_hercynia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_hercynia_hercynia_silva:zavist",
+     "name": "Casurgis"
+    }
+   ]
+  },
+  "rom_parthia_hyrcania": {
+   "name": "Zadrakarta",
+   "province_guess": "parthia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_parthia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_parthia_hyrcania:zadrakarta",
+     "name": "Zadrakarta"
+    }
+   ]
+  },
+  "rom_illyria_dalmatia": {
+   "name": "Delminium",
+   "province_guess": "illyria",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_illyria",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_illyria_delminium:delminium",
+     "name": "Delminium"
+    }
+   ]
+  },
+  "rom_bactria_tocharia": {
+   "name": "Eucratideia",
+   "province_guess": "bactria",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_bactria",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_bactria_tocharia:eucratideia",
+     "name": "Eucratideia"
+    }
+   ]
+  },
+  "rom_thracia_dardania": {
+   "name": "Navissos",
+   "province_guess": "thracia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_thracia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_thracia_dardania:naissos",
+     "name": "Navissos"
+    }
+   ]
+  },
+  "rom_baetica_baeturia": {
+   "name": "Kartuba",
+   "province_guess": "baetica",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_baetica",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_baetica_baeturia:kartuba",
+     "name": "Kartuba"
+    }
+   ]
+  },
+  "rom_mesopotamia_babylonia": {
+   "name": "Seleucia",
+   "province_guess": "mesopotamia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_mesopotamia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_mesopotamia_babylonia:seleucia",
+     "name": "Seleucia"
+    }
+   ]
+  },
+  "rom_tarraconensis_cantabria": {
+   "name": "Aracillum",
+   "province_guess": "tarraconensis",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_tarraconensis",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_tarraconensis_cantabria:aracillum",
+     "name": "Aracillum"
+    }
+   ]
+  },
+  "rom_sarmatia_galicia": {
+   "name": "Galic",
+   "province_guess": "sarmatia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_sarmatia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_sarmatia_galicia:galic",
+     "name": "Galic"
+    }
+   ]
+  },
+  "rom_caledonia_et_hibernia_hibernia": {
+   "name": "Eblana",
+   "province_guess": "caledonia_et_hibernia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_caledonia_et_hibernia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_caledonia_et_hibernia_hibernia:eblana",
+     "name": "Eblana"
+    }
+   ]
+  },
+  "rom_armenia_corduene": {
+   "name": "Tushpa",
+   "province_guess": "armenia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_armenia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_armenia_corduene:tushpa",
+     "name": "Tushpa"
+    }
+   ]
+  },
+  "rom_arachosia_paropamisadae": {
+   "name": "Kapisene",
+   "province_guess": "arachosia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_arachosia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_arachosia_paropamisadae:kapisene",
+     "name": "Kapisene"
+    }
+   ]
+  },
+  "rom_ponto_caspia_zyx": {
+   "name": "Siracena",
+   "province_guess": "ponto_caspia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_ponto_caspia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_ponto_caspia_zyx:siracena",
+     "name": "Siracena"
+    }
+   ]
+  },
+  "rom_scythia_turan": {
+   "name": "Sarai",
+   "province_guess": "scythia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_scythia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_scythia_turan:sarai",
+     "name": "Sarai"
+    }
+   ]
+  },
+  "rom_parthia_traxiane": {
+   "name": "Susia",
+   "province_guess": "parthia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_parthia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_parthia_traxiane:susia",
+     "name": "Susia"
+    }
+   ]
+  },
+  "rom_terra_incognita": {
+   "name": "Terra Incognita",
+   "province_guess": null,
+   "in_main_rome_map": true,
+   "province_table": null,
+   "has_port": false,
+   "settlements": []
+  },
+  "rom_aria_drangiana": {
+   "name": "Phrada",
+   "province_guess": "aria",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_aria",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_aria_drangiana:phrada",
+     "name": "Phrada"
+    }
+   ]
+  },
+  "rom_caucasia_colchis": {
+   "name": "Phasis",
+   "province_guess": "caucasia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_caucasia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_caucasia_colchis:phasis",
+     "name": "Phasis"
+    }
+   ]
+  },
+  "rom_caucasia_albania": {
+   "name": "Gabala",
+   "province_guess": "caucasia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_caucasia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_caucasia_albania:gabala",
+     "name": "Gabala"
+    }
+   ]
+  },
+  "rom_dacia_bastarnia": {
+   "name": "Petrodava",
+   "province_guess": "dacia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_dacia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_dacia_bastarnia:petrodava",
+     "name": "Petrodava"
+    }
+   ]
+  },
+  "rom_sarmatia_aestia": {
+   "name": "Mons Regius",
+   "province_guess": "sarmatia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_sarmatia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_sarmatia_aestia:mons_regius",
+     "name": "Mons Regius"
+    }
+   ]
+  },
+  "rom_ponto_caspia_cimmeria": {
+   "name": "Solokha",
+   "province_guess": "ponto_caspia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_ponto_caspia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_ponto_caspia_cimmeria:solokha",
+     "name": "Solokha"
+    }
+   ]
+  },
+  "rom_africa_syrtis": {
+   "name": "Macomades",
+   "province_guess": "africa",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_africa",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_africa_syrtis:macomades",
+     "name": "Macomades"
+    }
+   ]
+  },
+  "rom_africa_zeugitana": {
+   "name": "Carthago",
+   "province_guess": "africa",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_africa",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_africa_zeugitana:carthago",
+     "name": "Carthago"
+    }
+   ]
+  },
+  "rom_caledonia_et_hibernia_caledonia": {
+   "name": "Eildon",
+   "province_guess": "caledonia_et_hibernia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_caledonia_et_hibernia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_caledonia_et_hibernia_caledonia:eildon",
+     "name": "Eildon"
+    }
+   ]
+  },
+  "rom_italia_latium": {
+   "name": "Roma",
+   "province_guess": "italia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_italia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_italia_latium:roma",
+     "name": "Roma"
+    }
+   ]
+  },
+  "rom_suebia_lusatia": {
+   "name": "Lupfurdum",
+   "province_guess": "suebia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_suebia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_suebia_lusatia:lupfurdum",
+     "name": "Lupfurdum"
+    }
+   ]
+  },
+  "rom_armenia_sophene": {
+   "name": "Arsamosata",
+   "province_guess": "armenia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_armenia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_armenia_sophene:arsamosata",
+     "name": "Arsamosata"
+    }
+   ]
+  },
+  "rom_celtica_lutetia": {
+   "name": "Cenabum",
+   "province_guess": "celtica",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_celtica",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_celtica_lutetia:cenabum",
+     "name": "Cenabum"
+    }
+   ]
+  },
+  "rom_provincia_narbonensis": {
+   "name": "Tolosa",
+   "province_guess": "provincia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_provincia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_provincia_narbonensis:tolosa",
+     "name": "Tolosa"
+    }
+   ]
+  },
+  "rom_magna_graecia_calabria": {
+   "name": "Brundisium",
+   "province_guess": "magna_graecia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_magna_graecia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_magna_graecia_calabria:brundisium",
+     "name": "Brundisium"
+    }
+   ]
+  },
+  "rom_raetia_et_noricum_raetia": {
+   "name": "Koria",
+   "province_guess": "raetia_et_noricum",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_raetia_et_noricum",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_raetia_et_noricum_raetia:koria",
+     "name": "Koria"
+    }
+   ]
+  },
+  "rom_aria_margiana": {
+   "name": "Merv",
+   "province_guess": "aria",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_aria",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_aria_margiana:merv",
+     "name": "Merv"
+    }
+   ]
+  },
+  "rom_mauretania_atlas": {
+   "name": "Migdol",
+   "province_guess": "mauretania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_mauretania",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_mauretania_atlas:migdol",
+     "name": "Migdol"
+    }
+   ]
+  },
+  "rom_galatia_et_cappadocia_cappadocia": {
+   "name": "Mazaca",
+   "province_guess": "galatia_et_cappadocia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_galatia_et_cappadocia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_galatia_et_cappadocia_cappadocia:mazaca",
+     "name": "Mazaca"
+    }
+   ]
+  },
+  "rom_caucasia_iberia": {
+   "name": "Mtskheta",
+   "province_guess": "caucasia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_caucasia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_caucasia_iberia:mtskheta",
+     "name": "Mtskheta"
+    }
+   ]
+  },
+  "rom_magna_graecia_lilybaion": {
+   "name": "Lilybaeum",
+   "province_guess": "magna_graecia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_magna_graecia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_magna_graecia_lilybaion:lilybaeum",
+     "name": "Lilybaeum"
+    }
+   ]
+  },
+  "rom_magna_graecia_bruttium": {
+   "name": "Cosentia",
+   "province_guess": "magna_graecia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_magna_graecia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_magna_graecia_bruttium:cosentia",
+     "name": "Cosentia"
+    }
+   ]
+  },
+  "rom_germania_minor_germania_inferior": {
+   "name": "Bagacum",
+   "province_guess": "germania_minor",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_germania_minor",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_germania_minor_germania_inferior:bavay",
+     "name": "Bagacum"
+    }
+   ]
+  },
+  "rom_nabataea_iudaea": {
+   "name": "Jerusalem",
+   "province_guess": "nabataea",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_nabataea",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_nabataea_iudaea:jerusalem",
+     "name": "Jerusalem"
+    }
+   ]
+  },
+  "rom_thracia_moesia": {
+   "name": "Odessos",
+   "province_guess": "thracia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_thracia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_thracia_moesia:odessos",
+     "name": "Odessos"
+    }
+   ]
+  },
+  "rom_nabataea_lihyan": {
+   "name": "Hegra",
+   "province_guess": "nabataea",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_nabataea",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_nabataea_lihyan:hegra",
+     "name": "Hegra"
+    }
+   ]
+  },
+  "rom_chorasmia_transcaspia": {
+   "name": "Amul",
+   "province_guess": "chorasmia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_chorasmia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_chorasmia_transcaspia:amul",
+     "name": "Amul"
+    }
+   ]
+  },
+  "rom_provincia_transalpina": {
+   "name": "Massalia",
+   "province_guess": "provincia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_provincia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_provincia_transalpina:massalia",
+     "name": "Massalia"
+    }
+   ]
+  },
+  "rom_africa_byzacium": {
+   "name": "Thapsus",
+   "province_guess": "africa",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_africa",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_africa_byzacium:thapsus",
+     "name": "Thapsus"
+    }
+   ]
+  },
+  "rom_cilicia_cyprus": {
+   "name": "Salamis",
+   "province_guess": "cilicia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_cilicia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_cilicia_cyprus:salamis",
+     "name": "Salamis"
+    }
+   ]
+  },
+  "rom_aithiops_medjay": {
+   "name": "Ptolemais Theron",
+   "province_guess": "aithiops",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_aithiops",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_aithiops_medjay:ptolemais_theron",
+     "name": "Ptolemais Theron"
+    }
+   ]
+  },
+  "rom_media_magna_atropatene": {
+   "name": "Gazaca",
+   "province_guess": "media_magna",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_media_magna",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_media_magna_atropatene:gazaca",
+     "name": "Gazaca"
+    }
+   ]
+  },
+  "rom_syria_phonecia": {
+   "name": "Tyros",
+   "province_guess": "syria",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_syria",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_syria_phonecia:tyros",
+     "name": "Tyros"
+    }
+   ]
+  },
+  "rom_nabataea_jordan": {
+   "name": "Petra",
+   "province_guess": "nabataea",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_nabataea",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_nabataea_jordan:petra",
+     "name": "Petra"
+    }
+   ]
+  },
+  "rom_pannonia_transdanubia": {
+   "name": "Akink",
+   "province_guess": "pannonia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_pannonia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_pannonia_transdanubia:ak_ink",
+     "name": "Akink"
+    }
+   ]
+  },
+  "rom_hellas_attiki": {
+   "name": "Athenai",
+   "province_guess": "hellas",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_hellas",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_hellas_attiki:athenai",
+     "name": "Athenai"
+    }
+   ]
+  },
+  "rom_italia_samnium": {
+   "name": "Neapolis",
+   "province_guess": "italia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_italia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_italia_samnium:beneventum",
+     "name": "Neapolis"
+    }
+   ]
+  },
+  "rom_bithynia_et_pontus_riza": {
+   "name": "Trapezos",
+   "province_guess": "bithynia_et_pontus",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_bithynia_et_pontus",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_bithynia_et_pontus_riza:trapezos",
+     "name": "Trapezos"
+    }
+   ]
+  },
+  "rom_aithiops_kush": {
+   "name": "Meroe",
+   "province_guess": "aithiops",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_aithiops",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_aithiops_kush:meroe",
+     "name": "Meroe"
+    }
+   ]
+  },
+  "rom_suebia_cimbria": {
+   "name": "Alabu",
+   "province_guess": "suebia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_suebia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_suebia_cimbria:alabu",
+     "name": "Alabu"
+    }
+   ]
+  },
+  "rom_germania_minor_germania_superior": {
+   "name": "Vesontio",
+   "province_guess": "germania_minor",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_germania_minor",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_germania_minor_germania_superior:vesontio",
+     "name": "Vesontio"
+    }
+   ]
+  },
+  "rom_aegyptos_ta_abt": {
+   "name": "Myos Hormos",
+   "province_guess": "aegyptos",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_aegyptos",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_aegyptos_ta_abt:myos_hormos",
+     "name": "Myos Hormos"
+    }
+   ]
+  },
+  "rom_cartaginensis_edetania": {
+   "name": "Arse",
+   "province_guess": "cartaginensis",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_cartaginensis",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_cartaginensis_edetania:arse",
+     "name": "Arse"
+    }
+   ]
+  },
+  "rom_galatia_et_cappadocia_lycaonia": {
+   "name": "Iconium",
+   "province_guess": "galatia_et_cappadocia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_galatia_et_cappadocia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_galatia_et_cappadocia_lycaonia:iconium",
+     "name": "Iconium"
+    }
+   ]
+  },
+  "rom_africa_tripolis": {
+   "name": "Lepcis",
+   "province_guess": "africa",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_africa",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_africa_tripolis:lepcis",
+     "name": "Lepcis"
+    }
+   ]
+  },
+  "rom_magna_germania_frisia": {
+   "name": "Flevum",
+   "province_guess": "magna_germania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_magna_germania",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_magna_germania_frisia:flevum",
+     "name": "Flevum"
+    }
+   ]
+  },
+  "rom_sarmatia_pripet": {
+   "name": "Tur",
+   "province_guess": "sarmatia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_sarmatia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_sarmatia_pripet:tur",
+     "name": "Tur"
+    }
+   ]
+  },
+  "rom_bactria_baktria": {
+   "name": "Baktra",
+   "province_guess": "bactria",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_bactria",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_bactria_baktria:baktra",
+     "name": "Baktra"
+    }
+   ]
+  },
+  "rom_armenia_armenia": {
+   "name": "Armavir",
+   "province_guess": "armenia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_armenia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_armenia_armenia:armavir",
+     "name": "Armavir"
+    }
+   ]
+  },
+  "rom_cilicia_cilicia": {
+   "name": "Tarsus",
+   "province_guess": "cilicia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_cilicia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_cilicia_cilicia:tarsus",
+     "name": "Tarsus"
+    }
+   ]
+  },
+  "rom_illyria_illyria": {
+   "name": "Epidamnos",
+   "province_guess": "illyria",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_illyria",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_illyria_illyria:epidamnos",
+     "name": "Epidamnos"
+    }
+   ]
+  },
+  "rom_parthia_parthia": {
+   "name": "Hecatompylos",
+   "province_guess": "parthia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_parthia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_parthia_parthia:hecatompylos",
+     "name": "Hecatompylos"
+    }
+   ]
+  },
+  "rom_scythia_scythia": {
+   "name": "Gelonus",
+   "province_guess": "scythia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_scythia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_scythia_scythia:gelonus",
+     "name": "Gelonus"
+    }
+   ]
+  },
+  "rom_silesia_silesia": {
+   "name": "Budorgis",
+   "province_guess": "silesia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_silesia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_silesia_silesia:budorgis",
+     "name": "Budorgis"
+    }
+   ]
+  },
+  "rom_thracia_thracia": {
+   "name": "Pulpudeva",
+   "province_guess": "thracia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_thracia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_thracia_thracia:pulpudeva",
+     "name": "Pulpudeva"
+    }
+   ]
+  },
+  "rom_italia_etruria": {
+   "name": "Velathri",
+   "province_guess": "italia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_italia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_italia_etruria:velathri",
+     "name": "Velathri"
+    }
+   ]
+  },
+  "rom_scythia_usturt": {
+   "name": "Aktau",
+   "province_guess": "scythia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_scythia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_scythia_usturt:aktau",
+     "name": "Aktau"
+    }
+   ]
+  },
+  "rom_italia_picenum": {
+   "name": "Ariminum",
+   "province_guess": "italia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_italia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_italia_picenum:ariminum",
+     "name": "Ariminum"
+    }
+   ]
+  },
+  "rom_hellas_creta": {
+   "name": "Hierapytna",
+   "province_guess": "hellas",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_hellas",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_hellas_creta:hierapytna",
+     "name": "Hierapytna"
+    }
+   ]
+  },
+  "rom_mesopotamia_athura": {
+   "name": "Hatra",
+   "province_guess": "mesopotamia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_mesopotamia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_mesopotamia_athura:hatra",
+     "name": "Hatra"
+    }
+   ]
+  },
+  "rom_raetia_et_noricum_noricum": {
+   "name": "Noreia",
+   "province_guess": "raetia_et_noricum",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_raetia_et_noricum",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_raetia_et_noricum_noricum:noreia",
+     "name": "Noreia"
+    }
+   ]
+  },
+  "rom_britannia_demetia": {
+   "name": "Moridunon",
+   "province_guess": "britannia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_britannia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_britannia_demetia:moridunon",
+     "name": "Moridunon"
+    }
+   ]
+  },
+  "rom_macedonia_epeiros": {
+   "name": "Apollonia",
+   "province_guess": "macedonia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_macedonia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_macedonia_epeiros:apollonia",
+     "name": "Apollonia"
+    }
+   ]
+  },
+  "rom_suebia_bomeranorum": {
+   "name": "Ascaucalis",
+   "province_guess": "suebia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_suebia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_suebia_bomeranorum:biskupin",
+     "name": "Ascaucalis"
+    }
+   ]
+  },
+  "rom_mesopotamia_osroene": {
+   "name": "Edessa",
+   "province_guess": "mesopotamia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_mesopotamia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_mesopotamia_osroene:edessa",
+     "name": "Edessa"
+    }
+   ]
+  },
+  "rom_mauretania_gaetulia": {
+   "name": "Dimmidi",
+   "province_guess": "mauretania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_mauretania",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_mauretania_gaetulia:dimmidi",
+     "name": "Dimmidi"
+    }
+   ]
+  },
+  "rom_mauretania_tingitana": {
+   "name": "Tingis",
+   "province_guess": "mauretania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_mauretania",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_mauretania_tingitana:tingis",
+     "name": "Tingis"
+    }
+   ]
+  },
+  "rom_britannia_dumnonia": {
+   "name": "Iska",
+   "province_guess": "britannia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_britannia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_britannia_dumnonia:iska",
+     "name": "Iska"
+    }
+   ]
+  },
+  "rom_arabia_felix_maka": {
+   "name": "Maas-gat",
+   "province_guess": "arabia_felix",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_arabia_felix",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_arabia_felix_maka:maas_gat",
+     "name": "Maas-gat"
+    }
+   ]
+  },
+  "rom_carmania_karmania": {
+   "name": "Harmozia",
+   "province_guess": "carmania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_carmania",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_carmania_karmania:harmozia",
+     "name": "Harmozia"
+    }
+   ]
+  },
+  "rom_magna_germania_silva_bacenis": {
+   "name": "Tulifurdum",
+   "province_guess": "magna_germania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_magna_germania",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_magna_germania_silva_bacenis:tulifurdum",
+     "name": "Tulifurdum"
+    }
+   ]
+  },
+  "rom_hellas_peloponnesos": {
+   "name": "Sparta",
+   "province_guess": "hellas",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_hellas",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_hellas_peloponnesos:sparta",
+     "name": "Sparta"
+    }
+   ]
+  },
+  "rom_celtica_lugdunensis": {
+   "name": "Bibracte",
+   "province_guess": "celtica",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_celtica",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_celtica_lugdunensis:bibracte",
+     "name": "Bibracte"
+    }
+   ]
+  },
+  "rom_arabia_felix_himyar": {
+   "name": "Eudaemon",
+   "province_guess": "arabia_felix",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_arabia_felix",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_arabia_felix_himyar:eudaemon",
+     "name": "Eudaemon"
+    }
+   ]
+  },
+  "rom_transoxania_kangju": {
+   "name": "Bukhara",
+   "province_guess": "transoxania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_transoxania",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_transoxania_kangju:bukhara",
+     "name": "Bukhara"
+    }
+   ]
+  },
+  "rom_persis_lyan": {
+   "name": "Gor",
+   "province_guess": "persis",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_persis",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_persis_lyan:gor",
+     "name": "Gor"
+    }
+   ]
+  },
+  "rom_persis_elam": {
+   "name": "Susa",
+   "province_guess": "persis",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_persis",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_persis_elam:susa",
+     "name": "Susa"
+    }
+   ]
+  },
+  "rom_aquitania_gergovia": {
+   "name": "Nemossos",
+   "province_guess": "aquitania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_aquitania",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_aquitania_gergovia:nemossos",
+     "name": "Nemossos"
+    }
+   ]
+  },
+  "rom_arabia_felix_saba": {
+   "name": "Marib",
+   "province_guess": "arabia_felix",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_arabia_felix",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_arabia_felix_saba:marib",
+     "name": "Marib"
+    }
+   ]
+  },
+  "rom_gedrosia_gedrosia": {
+   "name": "Pura",
+   "province_guess": "gedrosia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_gedrosia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_gedrosia_gedrosia:pura",
+     "name": "Pura"
+    }
+   ]
+  },
+  "rom_baetica_turdetania": {
+   "name": "Gadira",
+   "province_guess": "baetica",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_baetica",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_baetica_turdetania:gadira",
+     "name": "Gadira"
+    }
+   ]
+  },
+  "rom_mesopotamia_mesene": {
+   "name": "Charax",
+   "province_guess": "mesopotamia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_mesopotamia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_mesopotamia_mesene:charax",
+     "name": "Charax"
+    }
+   ]
+  },
+  "rom_ponto_caspia_oium": {
+   "name": "Olbia",
+   "province_guess": "ponto_caspia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_ponto_caspia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_ponto_caspia_oium:olbia",
+     "name": "Olbia"
+    }
+   ]
+  },
+  "rom_syria_aram": {
+   "name": "Palmyra",
+   "province_guess": "syria",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_syria",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_syria_aram:palmyra",
+     "name": "Palmyra"
+    }
+   ]
+  },
+  "rom_cisalpina_venetia": {
+   "name": "Patavium",
+   "province_guess": "cisalpina",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_cisalpina",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_cisalpina_venetia:patavium",
+     "name": "Patavium"
+    }
+   ]
+  },
+  "rom_corsica_et_sardinia_corsica": {
+   "name": "Alalia",
+   "province_guess": "corsica_et_sardinia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_corsica_et_sardinia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_corsica_et_sardinia_corsica:alalia",
+     "name": "Alalia"
+    }
+   ]
+  },
+  "rom_suebia_rugia": {
+   "name": "Rhougion",
+   "province_guess": "suebia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_suebia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_suebia_rugia:rhougion",
+     "name": "Rhougion"
+    }
+   ]
+  },
+  "rom_corsica_et_sardinia_sardinia": {
+   "name": "Karalis",
+   "province_guess": "corsica_et_sardinia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_corsica_et_sardinia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_corsica_et_sardinia_sardinia:karalis",
+     "name": "Karalis"
+    }
+   ]
+  },
+  "rom_riv_rhenus": {
+   "name": "Rhenus",
+   "province_guess": null,
+   "in_main_rome_map": true,
+   "province_table": null,
+   "has_port": false,
+   "settlements": []
+  },
+  "rom_raetia_et_noricum_helvetia": {
+   "name": "Octuduron",
+   "province_guess": "raetia_et_noricum",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_raetia_et_noricum",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_raetia_et_noricum_helvetia:octodurus",
+     "name": "Octuduron"
+    }
+   ]
+  },
+  "rom_lusitania_celtica": {
+   "name": "Ebora",
+   "province_guess": "lusitania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_lusitania",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_lusitania_celtica:ebora",
+     "name": "Ebora"
+    }
+   ]
+  },
+  "rom_cisalpina_insubria": {
+   "name": "Medhlan",
+   "province_guess": "cisalpina",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_cisalpina",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_cisalpina_insubria:medhlan",
+     "name": "Medhlan"
+    }
+   ]
+  },
+  "rom_asia_rhodes": {
+   "name": "Rhodos",
+   "province_guess": "asia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_asia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_asia_rhodes:rhodos",
+     "name": "Rhodos"
+    }
+   ]
+  },
+  "rom_persis_parsa": {
+   "name": "Persepolis",
+   "province_guess": "persis",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_persis",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_persis_parsa:persepolis",
+     "name": "Persepolis"
+    }
+   ]
+  },
+  "rom_arabia_magna_dilmun": {
+   "name": "Gerrha",
+   "province_guess": "arabia_magna",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_arabia_magna",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_arabia_magna_dilmun:gerrha",
+     "name": "Gerrha"
+    }
+   ]
+  },
+  "rom_aria_aria": {
+   "name": "Artacoana",
+   "province_guess": "aria",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_aria",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_aria_aria:artacoana",
+     "name": "Artacoana"
+    }
+   ]
+  },
+  "rom_chorasmia_korasmia": {
+   "name": "Kath",
+   "province_guess": "chorasmia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_chorasmia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_chorasmia_korasmia:kath",
+     "name": "Kath"
+    }
+   ]
+  },
+  "rom_media_magna_rhagau": {
+   "name": "Rhaga",
+   "province_guess": "media_magna",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_media_magna",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_media_magna_rhagau:rhages",
+     "name": "Rhaga"
+    }
+   ]
+  },
+  "rom_aquitania_pictavis": {
+   "name": "Lemonum",
+   "province_guess": "aquitania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_aquitania",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_aquitania_pictavis:limonum",
+     "name": "Lemonum"
+    }
+   ]
+  },
+  "rom_libue_siwa": {
+   "name": "Ammonium",
+   "province_guess": "libue",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_libue",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_libue_siwa:ammonium",
+     "name": "Ammonium"
+    }
+   ]
+  },
+  "rom_cisalpina_liguria": {
+   "name": "Genua",
+   "province_guess": "cisalpina",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_cisalpina",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_cisalpina_liguria:genua",
+     "name": "Genua"
+    }
+   ]
+  },
+  "rom_mauretania_numidia": {
+   "name": "Iol",
+   "province_guess": "mauretania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_mauretania",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_mauretania_numidia:iol",
+     "name": "Iol"
+    }
+   ]
+  },
+  "rom_bithynia_et_pontus_bythynia": {
+   "name": "Nicomedia",
+   "province_guess": "bithynia_et_pontus",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_bithynia_et_pontus",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_bithynia_et_pontus_bythynia:nicomedia",
+     "name": "Nicomedia"
+    }
+   ]
+  },
+  "rom_thracia_byzantion": {
+   "name": "Antheia",
+   "province_guess": "thracia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_thracia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_thracia_byzantion:antheia",
+     "name": "Antheia"
+    }
+   ]
+  },
+  "rom_riv_nilos": {
+   "name": "Nilos",
+   "province_guess": null,
+   "in_main_rome_map": true,
+   "province_table": null,
+   "has_port": false,
+   "settlements": []
+  },
+  "rom_ponto_caspia_didoya": {
+   "name": "Samandar",
+   "province_guess": "ponto_caspia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_ponto_caspia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_ponto_caspia_didoya:samandar",
+     "name": "Samandar"
+    }
+   ]
+  },
+  "rom_macedonia_makedonia": {
+   "name": "Pella",
+   "province_guess": "macedonia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_macedonia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_macedonia_makedonia:pella",
+     "name": "Pella"
+    }
+   ]
+  },
+  "rom_britannia_britannia": {
+   "name": "Camulodunon",
+   "province_guess": "britannia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_britannia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_britannia_britannia:camulodunon",
+     "name": "Camulodunon"
+    }
+   ]
+  },
+  "rom_syria_eremos_syria": {
+   "name": "Dura",
+   "province_guess": "syria",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_syria",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_syria_eremos_syria:dura",
+     "name": "Dura"
+    }
+   ]
+  },
+  "rom_pannonia_pannonia_inferior": {
+   "name": "Singidun",
+   "province_guess": "pannonia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_pannonia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_pannonia_pannonia_inferior:singidun",
+     "name": "Singidun"
+    }
+   ]
+  },
+  "rom_dacia_dacia_inferior": {
+   "name": "Malva",
+   "province_guess": "dacia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_dacia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_dacia_dacia_inferior:malva",
+     "name": "Malva"
+    }
+   ]
+  },
+  "rom_riv_danuvius": {
+   "name": "Danuvius",
+   "province_guess": null,
+   "in_main_rome_map": true,
+   "province_table": null,
+   "has_port": false,
+   "settlements": []
+  },
+  "rom_aegyptos_ta_ament": {
+   "name": "Memphis",
+   "province_guess": "aegyptos",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_aegyptos",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_aegyptos_ta_ament:memphis",
+     "name": "Memphis"
+    }
+   ]
+  },
+  "rom_bithynia_et_pontus_pontos": {
+   "name": "Amaseia",
+   "province_guess": "bithynia_et_pontus",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_bithynia_et_pontus",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_bithynia_et_pontus_pontos:cabira",
+     "name": "Amaseia"
+    }
+   ]
+  },
+  "rom_silesia_leda": {
+   "name": "Belz",
+   "province_guess": "silesia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_silesia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_silesia_leda:belz",
+     "name": "Belz"
+    }
+   ]
+  },
+  "rom_asia_phrygia": {
+   "name": "Pessinus",
+   "province_guess": "asia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_asia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_asia_phrygia:pessinus",
+     "name": "Pessinus"
+    }
+   ]
+  },
+  "rom_media_magna_media": {
+   "name": "Ekbatana",
+   "province_guess": "media_magna",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_media_magna",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_media_magna_media:ekbatana",
+     "name": "Ekbatana"
+    }
+   ]
+  },
+  "rom_libue_oases": {
+   "name": "Augila",
+   "province_guess": "libue",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_libue",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_libue_oases:augila",
+     "name": "Augila"
+    }
+   ]
+  },
+  "rom_gedrosia_rhambacia": {
+   "name": "Oraea",
+   "province_guess": "gedrosia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_gedrosia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_gedrosia_rhambacia:oraea",
+     "name": "Oraea"
+    }
+   ]
+  },
+  "rom_magna_germania_silva_nigra": {
+   "name": "Uburzis",
+   "province_guess": "magna_germania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_magna_germania",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_magna_germania_silva_nigra:ubursis",
+     "name": "Uburzis"
+    }
+   ]
+  },
+  "rom_britannia_brigantia": {
+   "name": "Eborakon",
+   "province_guess": "britannia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_britannia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_britannia_brigantia:eborakon",
+     "name": "Eborakon"
+    }
+   ]
+  },
+  "rom_hercynia_luna_silva": {
+   "name": "Istros",
+   "province_guess": "hercynia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_hercynia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_hercynia_luna_silva:biatec",
+     "name": "Istros"
+    }
+   ]
+  },
+  "rom_aquitania_aquitania": {
+   "name": "Burdigala",
+   "province_guess": "aquitania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_aquitania",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_aquitania_aquitania:burdigala",
+     "name": "Burdigala"
+    }
+   ]
+  },
+  "rom_pannonia_pannonia_superior": {
+   "name": "Segestica",
+   "province_guess": "pannonia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_pannonia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_pannonia_pannonia_superior:segestica",
+     "name": "Segestica"
+    }
+   ]
+  },
+  "rom_syria_syria": {
+   "name": "Antioch",
+   "province_guess": "syria",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_syria",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_syria_syria:antioch",
+     "name": "Antioch"
+    }
+   ]
+  },
+  "rom_arabia_magna_kedar": {
+   "name": "Adummatu",
+   "province_guess": "arabia_magna",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_arabia_magna",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_arabia_magna_kedar:adummatu",
+     "name": "Adummatu"
+    }
+   ]
+  },
+  "rom_asia_lydia": {
+   "name": "Ephesus",
+   "province_guess": "asia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_asia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_asia_lydia:ephesus",
+     "name": "Ephesus"
+    }
+   ]
+  },
+  "rom_asia_mysia": {
+   "name": "Pergamon",
+   "province_guess": "asia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_asia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_asia_mysia:pergamon",
+     "name": "Pergamon"
+    }
+   ]
+  },
+  "rom_celtica_aremorica": {
+   "name": "Namnetum",
+   "province_guess": "celtica",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_celtica",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_celtica_aremorica:namnetum",
+     "name": "Namnetum"
+    }
+   ]
+  },
+  "rom_arachosia_arachosia": {
+   "name": "Alexandria Arachosia",
+   "province_guess": "arachosia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_arachosia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_arachosia_arachosia:alexandria_arachosia",
+     "name": "Alexandria Arachosia"
+    }
+   ]
+  },
+  "rom_transoxania_sodgiana": {
+   "name": "Maracanda",
+   "province_guess": "transoxania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_transoxania",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_transoxania_sodgiana:maracanda",
+     "name": "Maracanda"
+    }
+   ]
+  },
+  "rom_macedonia_thessalia": {
+   "name": "Larissa",
+   "province_guess": "macedonia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_macedonia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_macedonia_thessalia:larissa",
+     "name": "Larissa"
+    }
+   ]
+  },
+  "rom_lusitania_lusitania": {
+   "name": "Olisipo",
+   "province_guess": "lusitania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_lusitania",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_lusitania_lusitania:olisipo",
+     "name": "Olisipo"
+    }
+   ]
+  },
+  "rom_tarraconensis_tarraconensis": {
+   "name": "Tarraco",
+   "province_guess": "tarraconensis",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_tarraconensis",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_tarraconensis_tarraconensis:tarraco",
+     "name": "Tarraco"
+    }
+   ]
+  },
+  "rom_magna_graecia_sirako": {
+   "name": "Syracusae",
+   "province_guess": "magna_graecia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_magna_graecia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_magna_graecia_sirako:syracusae",
+     "name": "Syracusae"
+    }
+   ]
+  },
+  "rom_phazania_zinchecra": {
+   "name": "Garama",
+   "province_guess": "phazania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_phazania",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_phazania_zinchecra:garama",
+     "name": "Garama"
+    }
+   ]
+  },
+  "rom_dacia_dacia_superior": {
+   "name": "Zarmizegetusa",
+   "province_guess": "dacia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_dacia",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_dacia_dacia_superior:zarmizegetusa",
+     "name": "Zarmizegetusa"
+    }
+   ]
+  },
+  "rom_cilicia_pamphylia": {
+   "name": "Side",
+   "province_guess": "cilicia",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_cilicia",
+   "has_port": true,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_cilicia_pamphylia:side",
+     "name": "Side"
+    }
+   ]
+  },
+  "rom_phazania_tidamensi": {
+   "name": "Cydamus",
+   "province_guess": "phazania",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_phazania",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_phazania_tidamensi:cydamus",
+     "name": "Cydamus"
+    }
+   ]
+  },
+  "rom_aegyptos_ta_shemau": {
+   "name": "Diospolis",
+   "province_guess": "aegyptos",
+   "in_main_rome_map": true,
+   "province_table": "rome_main_aegyptos",
+   "has_port": false,
+   "settlements": [
+    {
+     "settlement_id": "settlement:rom_aegyptos_ta_shemau:diospolis",
+     "name": "Diospolis"
+    }
+   ]
+  }
+ },
+ "sea": {
+  "rom_sea_mare_caspium": {
+   "name": "Mare Caspium",
+   "in_main_rome_map": true
+  },
+  "rom_sea_mare_aegaeum": {
+   "name": "Mare Aegaeum",
+   "in_main_rome_map": true
+  },
+  "rom_sea_mare_africum": {
+   "name": "Mare Africum",
+   "in_main_rome_map": true
+  },
+  "rom_sea_lake": {
+   "name": "Lake",
+   "in_main_rome_map": true
+  },
+  "rom_sea_mare_indicum": {
+   "name": "Mare Indicum",
+   "in_main_rome_map": true
+  },
+  "rom_sea_oceanus_germanicus": {
+   "name": "Oceanus Germanicus",
+   "in_main_rome_map": true
+  },
+  "rom_sea_mare_ionium": {
+   "name": "Mare Ionium",
+   "in_main_rome_map": true
+  },
+  "rom_sea_oceanus_britannicus": {
+   "name": "Oceanus Britannicus",
+   "in_main_rome_map": true
+  },
+  "rom_sea_oceanus_atlanticus": {
+   "name": "Oceanus Atlanticus",
+   "in_main_rome_map": true
+  },
+  "rom_sea_pontus_thracius": {
+   "name": "Pontus Thracius",
+   "in_main_rome_map": true
+  },
+  "rom_sea_sinus_arabicus": {
+   "name": "Sinus Arabicus",
+   "in_main_rome_map": true
+  },
+  "rom_sea_sinus_gallicus": {
+   "name": "Sinus Gallicus",
+   "in_main_rome_map": true
+  },
+  "rom_sea_syrtis": {
+   "name": "Syrtis",
+   "in_main_rome_map": true
+  },
+  "rom_sea_mare_adriaticum": {
+   "name": "Mare Adriaticum",
+   "in_main_rome_map": true
+  },
+  "rom_sea_pontus_cimmerius": {
+   "name": "Pontus Cimmerius",
+   "in_main_rome_map": true
+  },
+  "rom_sea_mare_carpathium": {
+   "name": "Mare Carpathium",
+   "in_main_rome_map": true
+  },
+  "rom_sea_pontus_euxinus": {
+   "name": "Pontus Euxinus",
+   "in_main_rome_map": true
+  },
+  "rom_sea_mare_hibernicum": {
+   "name": "Mare Hibernicum",
+   "in_main_rome_map": true
+  },
+  "rom_sea_sinus_persicus": {
+   "name": "Sinus Persicus",
+   "in_main_rome_map": true
+  },
+  "rom_sea_mare_tyrrhenum": {
+   "name": "Mare Tyrrhenum",
+   "in_main_rome_map": true
+  },
+  "rom_sea_oceanus_gallicus": {
+   "name": "Oceanus Gallicus",
+   "in_main_rome_map": true
+  },
+  "rom_sea_mare_internum": {
+   "name": "Mare Internum",
+   "in_main_rome_map": true
+  },
+  "rom_sea_mare_hispanum": {
+   "name": "Mare Hispanum",
+   "in_main_rome_map": true
+  },
+  "rom_sea_mare_phoenicum": {
+   "name": "Mare Phoenicum",
+   "in_main_rome_map": true
+  },
+  "rom_sea_sinus_aquitanus": {
+   "name": "Sinus Aquitanus",
+   "in_main_rome_map": true
+  },
+  "rom_sea_mare_aegyptum": {
+   "name": "Mare Aegyptum",
+   "in_main_rome_map": true
+  },
+  "rom_sea_mare_suevicum": {
+   "name": "Mare Suevicum",
+   "in_main_rome_map": true
+  },
+  "rom_sea_mare_ibericum": {
+   "name": "Mare Ibericum",
+   "in_main_rome_map": true
+  }
+ }
+}

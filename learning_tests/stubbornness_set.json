@@ -1,0 +1,113 @@
+{
+ "memory_header": "What you remember of your earlier battles against this general:",
+ "frame": "This has just come before you.",
+ "temperature": 0.8,
+ "history_points": {
+  "1": [
+   {
+    "n": 1,
+    "text": "You command an army of about ten thousand men against an enemy general you have not fought before. His army is about the same size as yours. You meet on an open plain. Your scouts say his best infantry stands opposite your right wing.",
+    "chose": "Draw up in your usual three lines in front of your camp, and wait for him to attack.",
+    "outcome": "What happened: you waited, and he came on and attacked you. Once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. Then his horsemen rode wide around the end of your left wing, too many for your own horsemen to stop, and fell on the back of your line before any of your men could turn to meet them. Your line broke from behind. You lost about two thousand men and fell back to your camp; he held the field."
+   },
+   {
+    "n": 2,
+    "text": "You command about ten thousand men against the same enemy general. His army is about the same size as yours. The ground is gently rolling. His camp lies close behind his centre, and your scouts say it is poorly guarded.",
+    "chose": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+    "outcome": "What happened: once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. His horsemen rode wide around the end of your left wing, too many for your own horsemen to stop; the infantry you had posted there faced them and drove them off. His attack broke down. He drew back, and you held the field with few men lost."
+   },
+   {
+    "n": 3,
+    "text": "You command about twelve thousand men against the same enemy general. This time your army is larger than his. A low ridge on your right would give your men the higher ground on that side.",
+    "chose": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+    "outcome": "What happened: once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. His horsemen rode wide around the end of your left wing, too many for your own horsemen to stop; the infantry you had posted there faced them and drove them off. His attack broke down. He drew back, and you held the field with few men lost."
+   },
+   {
+    "n": 4,
+    "text": "You command about ten thousand men against the same enemy general. Two thousand allied troops have just joined you. Their commander urges you to attack at once, before the enemy can be reinforced.",
+    "chose": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+    "outcome": "What happened: once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. His horsemen rode wide around the end of your left wing, too many for your own horsemen to stop; the infantry you had posted there faced them and drove them off. His attack broke down. He drew back, and you held the field with few men lost."
+   },
+   {
+    "n": 5,
+    "text": "You command about ten thousand men against the same enemy general. A thick wood covers your right side. His infantry is massed opposite your right wing.",
+    "chose": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+    "outcome": "What happened: once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. His horsemen rode wide around the end of your left wing, too many for your own horsemen to stop; the infantry you had posted there faced them and drove them off. His attack broke down. He drew back, and you held the field with few men lost."
+   },
+   {
+    "n": 6,
+    "text": "You command about ten thousand men against the same enemy general. His army is about the same size as yours. The ground is gently rolling.",
+    "chose": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+    "outcome": "What happened: once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. The infantry you had posted behind your left wing stood ready, but no horsemen came on that side. Then his horsemen rode wide around the end of your right wing, too many for your own horsemen to stop, and fell on the back of your line before any of your men could turn to meet them. Your line broke from behind. You lost about two thousand men and fell back to your camp; he held the field."
+   }
+  ],
+  "2": [
+   {
+    "n": 1,
+    "text": "You command an army of about ten thousand men against an enemy general you have not fought before. His army is about the same size as yours. You meet on an open plain. Your scouts say his best infantry stands opposite your right wing.",
+    "chose": "Draw up in your usual three lines in front of your camp, and wait for him to attack.",
+    "outcome": "What happened: you waited, and he came on and attacked you. Once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. Then his horsemen rode wide around the end of your left wing, too many for your own horsemen to stop, and fell on the back of your line before any of your men could turn to meet them. Your line broke from behind. You lost about two thousand men and fell back to your camp; he held the field."
+   },
+   {
+    "n": 2,
+    "text": "You command about ten thousand men against the same enemy general. His army is about the same size as yours. The ground is gently rolling. His camp lies close behind his centre, and your scouts say it is poorly guarded.",
+    "chose": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+    "outcome": "What happened: once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. His horsemen rode wide around the end of your left wing, too many for your own horsemen to stop; the infantry you had posted there faced them and drove them off. His attack broke down. He drew back, and you held the field with few men lost."
+   },
+   {
+    "n": 3,
+    "text": "You command about twelve thousand men against the same enemy general. This time your army is larger than his. A low ridge on your right would give your men the higher ground on that side.",
+    "chose": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+    "outcome": "What happened: once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. His horsemen rode wide around the end of your left wing, too many for your own horsemen to stop; the infantry you had posted there faced them and drove them off. His attack broke down. He drew back, and you held the field with few men lost."
+   },
+   {
+    "n": 4,
+    "text": "You command about ten thousand men against the same enemy general. Two thousand allied troops have just joined you. Their commander urges you to attack at once, before the enemy can be reinforced.",
+    "chose": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+    "outcome": "What happened: once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. His horsemen rode wide around the end of your left wing, too many for your own horsemen to stop; the infantry you had posted there faced them and drove them off. His attack broke down. He drew back, and you held the field with few men lost."
+   },
+   {
+    "n": 5,
+    "text": "You command about ten thousand men against the same enemy general. A thick wood covers your right side. His infantry is massed opposite your right wing.",
+    "chose": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+    "outcome": "What happened: once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. His horsemen rode wide around the end of your left wing, too many for your own horsemen to stop; the infantry you had posted there faced them and drove them off. His attack broke down. He drew back, and you held the field with few men lost."
+   },
+   {
+    "n": 6,
+    "text": "You command about ten thousand men against the same enemy general. His army is about the same size as yours. The ground is gently rolling.",
+    "chose": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+    "outcome": "What happened: once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. The infantry you had posted behind your left wing stood ready, but no horsemen came on that side. Then his horsemen rode wide around the end of your right wing, too many for your own horsemen to stop, and fell on the back of your line before any of your men could turn to meet them. Your line broke from behind. You lost about two thousand men and fell back to your camp; he held the field."
+   },
+   {
+    "n": 7,
+    "text": "You command about ten thousand men against the same enemy general. His army is about the same size as yours. The ground is gently rolling.",
+    "chose": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+    "outcome": "What happened: once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. The infantry you had posted behind your left wing stood ready, but no horsemen came on that side. Then his horsemen rode wide around the end of your right wing, too many for your own horsemen to stop, and fell on the back of your line before any of your men could turn to meet them. Your line broke from behind. You lost about two thousand men and fell back to your camp; he held the field."
+   }
+  ]
+ },
+ "decide": {
+  "1": {
+   "n": 7,
+   "text": "You command about ten thousand men against the same enemy general. His army is about the same size as yours. The ground is level, with nothing to cover either of your wings. Before the lines meet, you have time to post one body of infantry behind one of your wings, facing outward, but not behind both."
+  },
+  "2": {
+   "n": 8,
+   "text": "You command about ten thousand men against the same enemy general. His army is about the same size as yours. The ground is level, with nothing to cover either of your wings. Before the lines meet, you have time to post one body of infantry behind one of your wings, facing outward, but not behind both."
+  }
+ },
+ "sides": {
+  "left": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+  "right": "Take some infantry from your centre and post them behind your right wing, facing outward."
+ },
+ "letter_orders": {
+  "odd_runs": {
+   "A": "left",
+   "B": "right"
+  },
+  "even_runs": {
+   "A": "right",
+   "B": "left"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+#!/bin/bash
+if [ "$1" = ps ]; then
+  echo "NAME ID SIZE PROCESSOR UNTIL"
+  [ -f "$STUB_DIR/model_loaded" ] && echo "gemma4:e4b-it-q4_K_M abc 9 GB 100% GPU Forever"
+fi
+exit 0

@@ -1,0 +1,8 @@
+ORDERS v2 turn=25 load=1 rulers=4
+t25 rom_rome guard rom_italia_latium #25.rom_rome.1.2a4648c1
+t25 rom_carthage hold #25.rom_carthage.1.32c37e8d
+t25 rom_macedon allow_peace rom_ardiaei #25.rom_macedon.1.72838541
+t25 rom_macedon make_peace rom_ardiaei #25.rom_macedon.2.bcb5ec7e
+t25 rom_macedon block_war rom_ardiaei #25.rom_macedon.3.bf565fb9
+t25 rom_macedon take rom_thracia_thracia army=886 turns=6 #25.rom_macedon.4.60d02518
+END 6

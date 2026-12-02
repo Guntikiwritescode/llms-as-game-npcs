@@ -1,0 +1,5 @@
+ORDERS v2 turn=6 load=1 rulers=4
+t6 rom_rome march rom_corsica_et_sardinia_corsica army=3 turns=6 #6.rom_rome.1.42f85957
+t6 rom_carthage hold #6.rom_carthage.1.32c37e8d
+t6 rom_epirus hold #6.rom_epirus.1.221e1ca2
+END 3

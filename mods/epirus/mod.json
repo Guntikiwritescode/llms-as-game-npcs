@@ -1,0 +1,12 @@
+{
+  "name": "epirus",
+  "seat": "rom_parthia",
+  "rulers": ["rom_rome", "rom_carthage", "rom_macedon", "rom_epirus"],
+  "include": {
+    "rulers_json": "../../characters/rulers/rulers.json",
+    "prompts_json": "../../characters/rulers/prompts.json"
+  },
+  "factions": ["factions/rom_epirus.json"],
+  "culture_packs": ["cultures/pack_epirote.json"],
+  "battle": "battle/battle_doctrine.json"
+}

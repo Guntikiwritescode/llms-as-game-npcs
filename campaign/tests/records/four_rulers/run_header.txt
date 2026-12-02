@@ -1,0 +1,17 @@
+run_start 2026-11-29 23:19:34
+model gemma4:e4b-it-q4_K_M
+bridge_cmd python3 campaign/bridge.py run http://localhost:11434 game_io/from_game.log game_io/orders.txt game_io gemma4:e4b-it-q4_K_M dc35e8d9c606
+bridge_pid 25534
+game_proc Total War ROME II pid 25552
+caffeinate_pid 25558 args -dimsu -w 25552
+free_gb 10 min_free_gb 10
+settings_md5_before af62b1ea942017805f86b537bc68a38e
+settings_md5_after d0c2ae77c312a731653469ebeccd09ba
+settings_set PauseOnSuspend=0 GameOptionsDialogShouldShow=0
+settings_backup af62b1ea942017805f86b537bc68a38e  game_io/prefs_backup/Preferences_Data.bak
+mode fresh
+pack_md5 97fbb0ea7c66cb5df7eef432c62ca795 file campaign/tw_campaign.pack
+build_id_expected 3a346af65be576af6445bd04e875731d
+log_grew 2026-11-29 23:19:50 log_bytes 99
+started_ok 2026-11-29 23:19:50 build_id 3a346af65be576af6445bd04e875731d
+stop 2026-11-29 23:54:48 game=25552:TERM caffeinate=25558:already_gone bridge=25534:TERM settings_restored_md5=af62b1ea942017805f86b537bc68a38e

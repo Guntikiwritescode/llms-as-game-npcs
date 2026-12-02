@@ -1,0 +1,9 @@
+ORDERS v2 turn=9 load=1 rulers=4
+t9 rom_rome take rom_corsica_et_sardinia_corsica army=3 turns=6 #9.rom_rome.1.c1d827e3
+t9 rom_carthage hold #9.rom_carthage.1.32c37e8d
+t9 rom_macedon march rom_thracia_byzantion army=591 turns=5 #9.rom_macedon.1.7757646f
+t9 rom_epirus allow_peace rom_athens #9.rom_epirus.1.5d9a691a
+t9 rom_epirus make_peace rom_athens #9.rom_epirus.2.bca8dfdc
+t9 rom_epirus block_war rom_athens #9.rom_epirus.3.17b391fc
+t9 rom_epirus take rom_macedonia_makedonia army=593 turns=1 #9.rom_epirus.4.a65d98bd
+END 7

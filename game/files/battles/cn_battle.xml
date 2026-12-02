@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<battle xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="battle.xsd">
+
+	<alliance id="0">
+		<army>
+		
+			<faction>rom_carthage</faction>
+			
+			<deployment_area>
+				<position x="578" y="-80.5"/>
+                <position x="494" y="-127"/>
+                <position x="276" y="333"/>
+                <position x="363" y="374"/>
+			</deployment_area>
+			
+			<unit num_soldiers="40" script_name="Car_01">
+				<unit_type type="Car_General"/>
+				<position x="447.87" y="141.82"/>
+				<orientation radians="4.21"/>
+				<width metres="25.16"/>
+				<general>
+					<name>2147343852</name>					<!--name>Hannibal</name-->
+					<uniform>Hannibal_Barca</uniform>
+				</general>
+				<unit_capabilities>
+					<special_ability>com_rally</special_ability>
+					<special_ability>com_raise_banner</special_ability>
+				</unit_capabilities>
+				<unit_experience level="7"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Car_02">
+				<unit_type type="Mer_Ibe_Sword"/>
+				<position x="424.80" y="96.89"/>
+				<orientation radians="4.26"/>
+				<width metres="18.80"/>
+				<unit_experience level="3"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Car_03">
+				<unit_type type="Mer_Ibe_Sword"/>
+				<position x="415.99" y="115.07"/>
+				<orientation radians="4.26"/>
+				<width metres="17.60"/>
+				<unit_experience level="3"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Car_04">
+				<unit_type type="Mer_Gal_Warriors"/>
+				<position x="479.15" y="36.99"/>
+				<orientation radians="4.26"/>
+				<width metres="17.60"/>
+				<unit_experience level="3"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Car_05">
+				<unit_type type="Mer_Gal_Warriors"/>
+				<position x="410.96" y="177.75"/>
+				<orientation radians="4.26"/>
+				<width metres="16.40"/>
+				<unit_experience level="3"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Car_06">
+				<unit_type type="Car_Libyan_Infantry"/>
+				<position x="470.56" y="54.72"/>
+				<orientation radians="4.26"/>
+				<width metres="17.80"/>
+				<unit_experience level="3"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Car_07">
+				<unit_type type="Car_Libyan_Infantry"/>
+				<position x="402.86" y="194.49"/>
+				<orientation radians="4.26"/>
+				<width metres="16.80"/>
+				<unit_experience level="3"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Car_08">
+				<unit_type type="Car_Libyan_Infantry"/>
+				<position x="462.14" y="72.09"/>
+				<orientation radians="4.26"/>
+				<width metres="16.80"/>
+				<unit_experience level="3"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Car_09">
+				<unit_type type="Car_Libyan_Hoplites"/>
+				<position x="407.40" y="132.80"/>
+				<orientation radians="4.26"/>
+				<width metres="17.80"/>
+				<unit_experience level="3"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Car_10">
+				<unit_type type="Car_Libyan_Hoplites"/>
+				<position x="398.77" y="150.62"/>
+				<orientation radians="4.26"/>
+				<width metres="17.80"/>
+				<unit_experience level="3"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Car_11">
+				<unit_type type="Car_Hoplites"/>
+				<position x="394.88" y="210.96"/>
+				<orientation radians="4.26"/>
+				<width metres="15.80"/>
+				<unit_experience level="4"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Car_12">
+				<unit_type type="Car_Hoplites"/>
+				<position x="453.95" y="89.01"/>
+				<orientation radians="4.26"/>
+				<width metres="16.80"/>
+				<unit_experience level="4"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Car_13">
+				<unit_type type="Car_Hoplites"/>
+				<position x="387.12" y="226.97"/>
+				<orientation radians="4.26"/>
+				<width metres="15.80"/>
+				<unit_experience level="4"/>
+			</unit>
+
+			<unit num_soldiers="120" script_name="Car_14">
+				<unit_type type="Mer_Gre_Cretan_Archers"/>
+				<position x="421.02" y="59.28"/>
+				<orientation radians="4.26"/>
+				<width metres="36.80"/>
+				<unit_experience level="1"/>
+			</unit>
+
+			<unit num_soldiers="120" script_name="Car_15">
+				<unit_type type="Mer_Ibe_Balearic_Slingers"/>
+				<position x="403.66" y="95.10"/>
+				<orientation radians="4.26"/>
+				<width metres="36.80"/>
+				<unit_experience level="1"/>
+			</unit>
+
+			<unit num_soldiers="120" script_name="Car_16">
+				<unit_type type="Mer_Ibe_Balearic_Slingers"/>
+				<position x="386.31" y="130.92"/>
+				<orientation radians="4.26"/>
+				<width metres="36.80"/>
+				<unit_experience level="1"/>
+			</unit>
+
+			<unit num_soldiers="120" script_name="Car_17">
+				<unit_type type="Mer_Ibe_Balearic_Slingers"/>
+				<position x="368.96" y="166.73"/>
+				<orientation radians="4.26"/>
+				<width metres="36.80"/>
+				<unit_experience level="1"/>
+			</unit>
+
+			<unit num_soldiers="80" script_name="Car_18">
+				<unit_type type="Car_Cav"/>
+				<position x="524.79" y="-63.04"/>
+				<orientation radians="4.29"/>
+				<width metres="27.91"/>
+				<unit_experience level="1"/>
+			</unit>
+
+			<unit num_soldiers="80" script_name="Car_20">
+				<unit_type type="Mer_Ibe_Cav"/>
+				<position x="512.23" y="-34.80"/>
+				<orientation radians="4.29"/>
+				<width metres="27.91"/>
+				<unit_experience level="1"/>
+			</unit>
+
+			<unit num_soldiers="80" script_name="Car_22">
+				<unit_type type="Mer_Gal_Noble_Horse"/>
+				<position x="498.14" y="-7.46"/>
+				<orientation radians="4.29"/>
+				<width metres="28.41"/>
+				<unit_experience level="1"/>
+			</unit>
+
+			<unit num_soldiers="80" script_name="Car_19">
+				<unit_type type="Mer_Num_Cav"/>
+				<position x="354.96" y="298.45"/>
+				<orientation radians="4.31"/>
+				<width metres="27.91"/>
+				<unit_experience level="1"/>
+			</unit>
+
+			<unit num_soldiers="80" script_name="Car_21">
+				<unit_type type="Mer_Ibe_Cav"/>
+				<position x="342.87" y="326.90"/>
+				<orientation radians="4.31"/>
+				<width metres="27.91"/>
+				<unit_experience level="1"/>
+			</unit>
+
+			<unit num_soldiers="80" script_name="Car_23">
+				<unit_type type="Mer_Num_Cav"/>
+				<position x="366.65" y="270.92"/>
+				<orientation radians="4.31"/>
+				<width metres="25.91"/>
+				<unit_experience level="1"/>
+			</unit>
+
+		</army>
+		<victory_condition>
+			<kill_or_rout_enemy></kill_or_rout_enemy>
+		</victory_condition>
+		<rout_position x="-800.00" y="-1300.00"/>
+	</alliance>
+	
+	<alliance id="1">
+		<!-- <non_playable></non_playable> -->	
+		<army>
+	
+			<faction>rom_rome</faction>
+			
+			<deployment_area>
+				<position x="-131" y="105"/>
+                <position x="-61" y="140"/>
+                <position x="113" y="-224"/>
+                <position x="37.5" y="-261"/>
+			</deployment_area>
+			
+			<camera_start_position x="688.80" y="262.58" z="225.37"/>
+			<camera_target_position x="606.86" y="209.29" z="232.07"/>
+			<campaign_ai_battle_hints aggression="0.50"/>
+			
+			<unit num_soldiers="40" script_name="Rom_01">
+				<unit_type type="Rom_Legatus"/>
+				<position x="-42.74" y="-64.57"/>
+				<orientation radians="1.17"/>
+				<width metres="24.78"/>
+				<general>
+					<name>2147343857</name>			<!--name>Gaius Terentius Varro</name-->
+					<uniform>Rom_General_15</uniform>
+        		</general>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_02">
+				<unit_type type="Rom_Hastati"/>
+				<position x="-58.69" y="17.20"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_03">
+				<unit_type type="Rom_Hastati"/>
+				<position x="-32.06" y="8.79"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_04">
+				<unit_type type="Rom_Hastati"/>
+				<position x="-50.85" y="0.11"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_05">
+				<unit_type type="Rom_Hastati"/>
+				<position x="-24.60" y="-7.38"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_06">
+				<unit_type type="Rom_Hastati"/>
+				<position x="-43.39" y="-16.05"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_07">
+				<unit_type type="Rom_Hastati"/>
+				<position x="-17.14" y="-23.54"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_08">
+				<unit_type type="Rom_Hastati"/>
+				<position x="-35.94" y="-32.21"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_09">
+				<unit_type type="Rom_Principes"/>
+				<position x="-9.68" y="-39.70"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_10">
+				<unit_type type="Rom_Principes"/>
+				<position x="-28.48" y="-48.37"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_11">
+				<unit_type type="Rom_Principes"/>
+				<position x="-2.23" y="-55.86"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_12">
+				<unit_type type="Rom_Principes"/>
+				<position x="-21.02" y="-64.54"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_13">
+				<unit_type type="Rom_Principes"/>
+				<position x="5.23" y="-72.03"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_14">
+				<unit_type type="Rom_Principes"/>
+				<position x="-13.56" y="-80.70"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_15">
+				<unit_type type="Rom_Principes"/>
+				<position x="12.69" y="-88.19"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_16">
+				<unit_type type="Rom_Triarii"/>
+				<position x="-6.11" y="-96.86"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_17">
+				<unit_type type="Rom_Triarii"/>
+				<position x="20.15" y="-104.35"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_18">
+				<unit_type type="Rom_Triarii"/>
+				<position x="1.35" y="-113.02"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_19">
+				<unit_type type="Rom_Triarii"/>
+				<position x="27.60" y="-120.51"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_20">
+				<unit_type type="Rom_Triarii"/>
+				<position x="8.81" y="-129.19"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="160" script_name="Rom_21">
+				<unit_type type="Rom_Triarii"/>
+				<position x="-39.51" y="24.95"/>
+				<orientation radians="1.14"/>
+				<width metres="15.80"/>
+			</unit>
+
+			<unit num_soldiers="80" script_name="Rom_22">
+				<unit_type type="Aux_Ita_Socii_Equites_Extraordinarii"/>
+				<position x="32.96" y="-161.95"/>
+				<orientation radians="1.18"/>
+				<width metres="26.11"/>
+			</unit>
+
+			<unit num_soldiers="80" script_name="Rom_23">
+				<unit_type type="Rom_Equites"/>
+				<position x="44.11" y="-188.84"/>
+				<orientation radians="1.18"/>
+				<width metres="26.11"/>
+			</unit>
+
+			<unit num_soldiers="80" script_name="Rom_24">
+				<unit_type type="Rom_Equites"/>
+				<position x="55.26" y="-215.73"/>
+				<orientation radians="1.18"/>
+				<width metres="26.11"/>
+			</unit>
+
+			<unit num_soldiers="80" script_name="Rom_25">
+				<unit_type type="Aux_Ita_Socii_Equites_Extraordinarii"/>
+				<position x="-73.79" y="88.00"/>
+				<orientation radians="1.18"/>
+				<width metres="26.11"/>
+			</unit>
+
+			<unit num_soldiers="80" script_name="Rom_26">
+				<unit_type type="Rom_Equites"/>
+				<position x="-62.64" y="61.11"/>
+				<orientation radians="1.18"/>
+				<width metres="26.11"/>
+			</unit>
+
+		</army>
+		<victory_condition>
+			<kill_or_rout_enemy></kill_or_rout_enemy>
+		</victory_condition>
+		<rout_position x="0.00" y="1300.00"/>
+	</alliance>
+	
+	<battle_description>
+		<battle_script prepare_for_fade_in="true">CN_Start.lua</battle_script>
+		<time_of_day>day</time_of_day>
+		<season>Summer</season>
+		<precipitation_type>dry</precipitation_type>
+		<type>land_normal</type>
+		<timeout_winning_alliance_index>1</timeout_winning_alliance_index>
+	</battle_description>
+
+	<sea_surface_name>wind_level_2</sea_surface_name>
+		
+	<weather>
+		<environment_key>terrain/battles/cannae/cannae.environment</environment_key>
+		<prevailing_wind x="0" y="9"/>
+	</weather>
+	
+	<battle_map_definition>
+		<name>terrain/battles/cannae/</name>
+	</battle_map_definition>
+	
+	<!-- <use_deployment_radar_on_loading_screen>false</use_deployment_radar_on_loading_screen> -->
+
+	<!-- <skip_deployment></skip_deployment> -->
+	<playable_area dimension = "1940"></playable_area>
+</battle>

@@ -1,0 +1,23 @@
+{
+  "culture": "<culture name, the same word as in faction.json: lower case, letters and _ only>",
+  "culture_name": "<how it is written in a sentence, e.g. Epirote>",
+  "language": "<his own language, e.g. Greek>",
+  "men": [
+    {
+      "id": "<culture>-0001",
+      "name": "<his name>",
+      "age": 40,
+      "class": "<noble, citizen, soldier, ...>",
+      "rank_name": "<his rank, or leave out>",
+      "home": "<his home town>",
+      "home_region": "<rom_ region key from game/data/regions.json, or leave out>",
+      "temperament": {"risk_appetite": 5, "patience": 5, "temper": 5, "stubbornness": 5, "loyalty": 5, "friendliness": 5},
+      "values": {"<value, not one of the six traits>": 5},
+      "beliefs": ["<one belief>"],
+      "memories": [{"year_bc": 280, "text": "<one thing he lived through, in the second person: You ...>"}],
+      "goals": ["<one goal>"],
+      "fears": ["<one fear>"],
+      "languages": ["<language (your own)>"]
+    }
+  ]
+}

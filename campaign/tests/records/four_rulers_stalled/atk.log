@@ -1,0 +1,345 @@
+ATK 1 16:04:21 listen TimeTrigger: ok
+ATK 2 16:04:21 listen FactionTurnStart: ok
+ATK 3 16:04:21 listen FirstTickAfterWorldCreated: ok
+ATK 4 16:04:21 listen FactionBeginTurnPhaseNormal: ok
+ATK 5 16:04:21 listen FactionTurnEnd: ok
+ATK 6 16:04:21 listen PendingBattle: ok
+ATK 7 16:04:21 listen CharacterCompletedBattle: ok
+ATK 8 16:04:21 nudge off: 999
+ATK 9 16:04:21 attack orders loaded build_id=ATK_ORDER_11C_FW
+ATK 10 16:04:40 FROZEN_RESTORE first tick: 0 from game_state.txt
+ATK 11 16:05:28 PREFREEZE t=1 fac=rom_rome aim=rom_italia_etruria cqi=5@307,387 units=10 disable=nil
+ATK 12 16:05:28 HOLD t=1 fac=rom_rome job=1 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 13 16:05:28 ATTACK t=1 fac=rom_rome aim=rom_italia_etruria@300,406 cqi=5@307,387 units=10 ins=false -> rom_etruscan cqi=554@300,406 units=6 from_city=0 d=19 can_reach=true named=5 turns=2 arm=1 reset=nil replenish=nil enable=nil order=nil held=yes
+ATK 14 16:05:28 PENDING t=1 attacker=rom_rome cqi=5@299,403 defender=rom_etruscan cqi=554@300,406 ordered=YES ruler=rom_rome aim=rom_italia_etruria at_aim=true exact_target
+ATK 15 16:05:28 BATTLE_DONE t=1 faction=rom_rome cqi=5 won=true
+ATK 16 16:05:28 RELEASE t=1 fac=rom_rome job=1 why=battle done after 0 s cqi=5 now 300,406 polls=1 freeze=nil release ok=true end_turn ok=true
+ATK 17 16:05:28 REFREEZE fac=rom_rome cqi=5 disable=nil
+ATK 18 16:05:28 TURN_END t=1 fac=rom_rome ordered cqi=5 was 307,387 now 300,406 target rom_etruscan cqi=554 now gone
+ATK 19 16:05:28 NOAIM t=1 fac=rom_carthage
+ATK 20 16:05:29 NOAIM t=1 fac=rom_macedon
+ATK 21 16:05:30 NOAIM t=1 fac=rom_epirus
+ATK 22 16:06:18 PREFREEZE_WAR_ORDERED t=2 fac=rom_macedon aim=rom_macedonia_thessalia owner=rom_epirus: declare_war is in orders_t2.txt, not yet applied; frozen as for a war
+ATK 23 16:06:18 PREFREEZE t=2 fac=rom_macedon aim=rom_macedonia_thessalia cqi=18@462,371 units=6 disable=nil
+ATK 24 16:06:18 PREFREEZE_WAR_ORDERED t=2 fac=rom_epirus aim=rom_macedonia_makedonia owner=rom_macedon: declare_war is in orders_t2.txt, not yet applied; frozen as for a war
+ATK 25 16:06:18 PREFREEZE t=2 fac=rom_epirus aim=rom_macedonia_makedonia cqi=123@400,357 units=5 disable=nil
+ATK 26 16:06:18 PREFREEZE t=2 fac=rom_rome aim=rom_italia_picenum cqi=5@300,406 units=10 disable=nil
+ATK 27 16:06:18 HOLD t=2 fac=rom_rome job=2 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 28 16:06:18 ATTACK t=2 fac=rom_rome aim=rom_italia_picenum@325,412 cqi=5@300,406 units=10 ins=true -> rom_etruscan cqi=250@305,398 units=3 from_city=20 d=8 can_reach=true named=5 turns=4 arm=1 reset=nil replenish=nil enable=nil order=nil held=yes
+ATK 29 16:06:18 PENDING t=2 attacker=rom_rome cqi=5@303,399 defender=rom_etruscan cqi=250@305,398 ordered=YES ruler=rom_rome aim=rom_italia_picenum at_aim=true exact_target
+ATK 30 16:06:18 BATTLE_DONE t=2 faction=rom_rome cqi=5 won=true
+ATK 31 16:06:18 RELEASE t=2 fac=rom_rome job=2 why=battle done after 0 s cqi=5 now 305,398 polls=1 freeze=nil release ok=true end_turn ok=true
+ATK 32 16:06:18 REFREEZE fac=rom_rome cqi=5 disable=nil
+ATK 33 16:06:18 TURN_END t=2 fac=rom_rome ordered cqi=5 was 300,406 now 305,398 target rom_etruscan cqi=250 now gone
+ATK 34 16:06:18 NOAIM t=2 fac=rom_carthage
+ATK 35 16:06:19 HOLD t=2 fac=rom_macedon job=3 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 36 16:06:19 ATTACK t=2 fac=rom_macedon aim=rom_macedonia_thessalia@436,343 cqi=18@462,371 units=6 ins=false -> rom_epirus cqi=499@436,343 units=6 from_city=0 d=28 can_reach=true named=18 turns=5 arm=1 reset=nil replenish=nil enable=nil order=nil held=yes
+ATK 37 16:06:29 RELEASE t=2 fac=rom_macedon job=3 why=stopped at 437,350 after 10 s cqi=18 now 437,350 polls=1528 freeze=nil release ok=true end_turn ok=true
+ATK 38 16:06:29 REFREEZE fac=rom_macedon cqi=18 disable=nil
+ATK 39 16:06:29 TURN_END t=2 fac=rom_macedon ordered cqi=18 was 462,371 now 437,350 target rom_epirus cqi=499 now 436,343
+ATK 40 16:06:30 WEAK t=2 fac=rom_epirus cqi=123 units=5 vs 11: the order names this army, no other army is ordered
+ATK 41 16:06:30 AIM_CLEARED t=2 fac=rom_epirus aim=rom_macedonia_makedonia army=123 why=army_weak cleared=true
+ATK 42 16:06:30 UNFREEZE fac=rom_epirus cqi=123 why=army too weak enable=nil
+ATK 43 16:06:30 PENDING t=2 attacker=rom_epirus cqi=125@437,348 defender=rom_macedon cqi=18@437,350 ordered=no
+ATK 44 16:06:30 BATTLE_DONE t=2 faction=rom_epirus cqi=125 won=true
+ATK 45 16:07:50 UNFREEZE fac=rom_macedon cqi=18 why=no aim enable=nil
+ATK 46 16:07:50 PREFREEZE t=3 fac=rom_rome aim=rom_italia_picenum cqi=5@305,398 units=10 disable=nil
+ATK 47 16:07:50 PATH_REQ t=3 fac=rom_rome job=4 req=4_3_rom_rome_5_1 from 305,398 to 325,412 written=true
+ATK 48 16:07:50 HOLD t=3 fac=rom_rome job=4 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 49 16:07:50 STEP t=3 fac=rom_rome cqi=5 from 305,398 to 308,403 kind=land route_hexes=31 route_turns=3 waited=0s/0
+ATK 50 16:07:50 FAR_ATTACK t=3 fac=rom_rome aim=rom_italia_picenum@325,412 cqi=5@305,398 units=10 ins=false -> rom_etruscan cqi=480@325,412 units=6 from_city=0 d=20 can_reach=false named=5 turns=4 arm=1 reset=nil step=308,403 kind=land route_hexes=31 route_turns=3 replenish=nil enable=nil order=move_to(308,403) nil held=yes
+ATK 51 16:08:00 RELEASE t=3 fac=rom_rome job=4 why=stopped at 308,403 after 10 s cqi=5 now 308,403 polls=1268 freeze=nil release ok=true end_turn ok=true
+ATK 52 16:08:00 REFREEZE fac=rom_rome cqi=5 disable=nil
+ATK 53 16:08:00 TURN_END t=3 fac=rom_rome ordered cqi=5 was 305,398 now 308,403 target rom_etruscan cqi=480 now 325,412
+ATK 54 16:08:00 NOAIM t=3 fac=rom_carthage
+ATK 55 16:08:00 NOAIM t=3 fac=rom_macedon
+ATK 56 16:08:02 NOAIM t=3 fac=rom_epirus
+ATK 57 16:09:15 PREFREEZE_WAR_ORDERED t=4 fac=rom_macedon aim=rom_thracia_moesia owner=rom_odryssia: declare_war is in orders_t4.txt, not yet applied; frozen as for a war
+ATK 58 16:09:15 PREFREEZE t=4 fac=rom_macedon aim=rom_thracia_moesia cqi=23@481,390 units=10 disable=nil
+ATK 59 16:09:15 PREFREEZE_WAR_ORDERED t=4 fac=rom_epirus aim=rom_magna_graecia_calabria owner=rom_rome: declare_war is in orders_t4.txt, not yet applied; frozen as for a war
+ATK 60 16:09:15 PREFREEZE t=4 fac=rom_epirus aim=rom_magna_graecia_calabria cqi=123@400,357 units=5 disable=nil
+ATK 61 16:09:15 PREFREEZE t=4 fac=rom_rome aim=rom_italia_picenum cqi=5@308,403 units=10 disable=nil
+ATK 62 16:09:15 PROGRESS t=4 fac=rom_rome aim=rom_italia_picenum cqi=5 dist was 20 now 17 flat=0
+ATK 63 16:09:15 PATH_REQ t=4 fac=rom_rome job=5 req=5_4_rom_rome_5_1 from 308,403 to 325,412 written=true
+ATK 64 16:09:15 HOLD t=4 fac=rom_rome job=5 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 65 16:09:15 STEP t=4 fac=rom_rome cqi=5 from 308,403 to 311,407 kind=land route_hexes=25 route_turns=2 waited=0s/0
+ATK 66 16:09:15 FAR_ATTACK t=4 fac=rom_rome aim=rom_italia_picenum@325,412 cqi=5@308,403 units=10 ins=false -> rom_etruscan cqi=480@325,412 units=6 from_city=0 d=17 can_reach=false named=5 turns=4 arm=1 reset=nil step=311,407 kind=land route_hexes=25 route_turns=2 replenish=nil enable=nil order=move_to(311,407) nil held=yes
+ATK 67 16:09:25 RELEASE t=4 fac=rom_rome job=5 why=stopped at 311,407 after 10 s cqi=5 now 311,407 polls=1304 freeze=nil release ok=true end_turn ok=true
+ATK 68 16:09:25 REFREEZE fac=rom_rome cqi=5 disable=nil
+ATK 69 16:09:25 TURN_END t=4 fac=rom_rome ordered cqi=5 was 308,403 now 311,407 target rom_etruscan cqi=480 now 325,412
+ATK 70 16:09:25 NOAIM t=4 fac=rom_carthage
+ATK 71 16:09:25 PATH_REQ t=4 fac=rom_macedon job=6 req=6_4_rom_macedon_23_1 from 481,390 to 516,410 written=true
+ATK 72 16:09:25 HOLD t=4 fac=rom_macedon job=6 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 73 16:09:25 STEP t=4 fac=rom_macedon cqi=23 from 481,390 to 484,395 kind=land route_hexes=43 route_turns=5 waited=0s/0
+ATK 74 16:09:25 FAR_ATTACK t=4 fac=rom_macedon aim=rom_thracia_moesia@516,410 cqi=23@481,390 units=12 ins=true -> rom_odryssia cqi=224@516,410 units=5 from_city=0 d=35 can_reach=false named=23 turns=5 arm=1 reset=nil step=484,395 kind=land route_hexes=43 route_turns=5 replenish=nil enable=nil order=move_to(484,395) nil held=yes
+ATK 75 16:09:35 RELEASE t=4 fac=rom_macedon job=6 why=stopped at 484,395 after 10 s cqi=23 now 484,395 polls=1445 freeze=nil release ok=true end_turn ok=true
+ATK 76 16:09:35 REFREEZE fac=rom_macedon cqi=23 disable=nil
+ATK 77 16:09:35 TURN_END t=4 fac=rom_macedon ordered cqi=23 was 481,390 now 484,395 target rom_odryssia cqi=224 now 516,410
+ATK 78 16:09:36 PATH_REQ t=4 fac=rom_epirus job=7 req=7_4_rom_epirus_123_1 from 400,357 to 370,355 written=true
+ATK 79 16:09:36 HOLD t=4 fac=rom_epirus job=7 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 80 16:09:36 STEP t=4 fac=rom_epirus cqi=123 from 400,357 to 397,355 kind=embark route_hexes=30 route_turns=3 waited=0s/105
+ATK 81 16:09:36 FAR_ATTACK t=4 fac=rom_epirus aim=rom_magna_graecia_calabria@370,355 cqi=123@400,357 units=5 ins=true -> rom_rome cqi=532@370,355 units=9 from_city=0 d=30 can_reach=false named=123 turns=3 arm=1 reset=nil step=397,355 kind=embark route_hexes=30 route_turns=3 replenish=nil enable=nil order=move_to(397,355) nil held=yes
+ATK 82 16:09:46 CROSSING t=4 fac=rom_epirus cqi=123 step=embark from 400,357 now 398,355 route_hexes=30 route_turns=3 outcome=at_sea
+ATK 83 16:09:46 RELEASE t=4 fac=rom_epirus job=7 why=stopped at 398,355 after 10 s cqi=123 now 398,355 polls=1958 freeze=nil release ok=true end_turn ok=true
+ATK 84 16:09:46 REFREEZE fac=rom_epirus cqi=123 disable=nil
+ATK 85 16:09:46 TURN_END t=4 fac=rom_epirus ordered cqi=123 was 400,357 now 398,355 target rom_rome cqi=532 now 370,355
+ATK 86 16:10:55 PREFREEZE_WAR_ORDERED t=5 fac=rom_macedon aim=rom_thracia_byzantion owner=rom_tylis: declare_war is in orders_t5.txt, not yet applied; frozen as for a war
+ATK 87 16:10:55 PREFREEZE t=5 fac=rom_macedon aim=rom_thracia_byzantion cqi=23@484,395 units=12 disable=nil
+ATK 88 16:10:55 PREFREEZE_WAR_ORDERED t=5 fac=rom_epirus aim=rom_hellas_peloponnesos owner=rom_sparta: declare_war is in orders_t5.txt, not yet applied; frozen as for a war
+ATK 89 16:10:55 UNFREEZE fac=rom_epirus cqi=123 why=new attacker 125 enable=nil
+ATK 90 16:10:55 PREFREEZE t=5 fac=rom_epirus aim=rom_hellas_peloponnesos cqi=125@436,343 units=10 disable=nil
+ATK 91 16:10:55 PREFREEZE t=5 fac=rom_rome aim=rom_italia_picenum cqi=5@311,407 units=10 disable=nil
+ATK 92 16:10:55 PROGRESS t=5 fac=rom_rome aim=rom_italia_picenum cqi=5 dist was 17 now 14 flat=0
+ATK 93 16:10:55 HOLD t=5 fac=rom_rome job=8 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 94 16:10:55 ATTACK t=5 fac=rom_rome aim=rom_italia_picenum@325,412 cqi=5@311,407 units=10 ins=false -> rom_etruscan cqi=480@325,412 units=6 from_city=0 d=14 can_reach=true named=5 turns=4 arm=1 reset=nil replenish=nil enable=nil order=nil held=yes
+ATK 95 16:10:55 PENDING t=5 attacker=rom_rome cqi=5@320,414 defender=rom_etruscan cqi=480@325,412 ordered=YES ruler=rom_rome aim=rom_italia_picenum at_aim=true exact_target
+ATK 96 16:10:55 BATTLE_DONE t=5 faction=rom_rome cqi=5 won=true
+ATK 97 16:10:56 RELEASE t=5 fac=rom_rome job=8 why=battle done after 1 s cqi=5 now 325,412 polls=4 freeze=nil release ok=true end_turn ok=true
+ATK 98 16:10:56 REFREEZE fac=rom_rome cqi=5 disable=nil
+ATK 99 16:10:56 TURN_END t=5 fac=rom_rome ordered cqi=5 was 311,407 now 325,412 target rom_etruscan cqi=480 now gone
+ATK 100 16:10:56 NOAIM t=5 fac=rom_carthage
+ATK 101 16:10:56 PATH_REQ t=5 fac=rom_macedon job=9 req=9_5_rom_macedon_23_1 from 484,395 to 517,386 written=true
+ATK 102 16:10:56 HOLD t=5 fac=rom_macedon job=9 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 103 16:10:56 STEP t=5 fac=rom_macedon cqi=23 from 484,395 to 490,392 kind=land route_hexes=46 route_turns=6 waited=0s/7
+ATK 104 16:10:56 FAR_ATTACK t=5 fac=rom_macedon aim=rom_thracia_byzantion@517,386 cqi=23@484,395 units=12 ins=false -> rom_tylis cqi=245@517,386 units=13 from_city=0 d=33 can_reach=false named=23 turns=6 arm=1 reset=nil step=490,392 kind=land route_hexes=46 route_turns=6 replenish=nil enable=nil order=move_to(490,392) nil held=yes
+ATK 105 16:11:06 RELEASE t=5 fac=rom_macedon job=9 why=stopped at 490,392 after 10 s cqi=23 now 490,392 polls=1357 freeze=nil release ok=true end_turn ok=true
+ATK 106 16:11:06 REFREEZE fac=rom_macedon cqi=23 disable=nil
+ATK 107 16:11:06 TURN_END t=5 fac=rom_macedon ordered cqi=23 was 484,395 now 490,392 target rom_tylis cqi=245 now 517,386
+ATK 108 16:11:08 PATH_REQ t=5 fac=rom_epirus job=10 req=10_5_rom_epirus_125_1 from 436,343 to 435,309 written=true
+ATK 109 16:11:08 HOLD t=5 fac=rom_epirus job=10 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 110 16:11:08 STEP t=5 fac=rom_epirus cqi=125 from 436,343 to 436,337 kind=land route_hexes=45 route_turns=6 waited=0s/0
+ATK 111 16:11:08 FAR_ATTACK t=5 fac=rom_epirus aim=rom_hellas_peloponnesos@435,309 cqi=125@436,343 units=10 ins=true -> rom_sparta cqi=126@435,309 units=5 from_city=0 d=34 can_reach=false named=125 turns=6 arm=1 reset=nil step=436,337 kind=land route_hexes=45 route_turns=6 replenish=nil enable=nil order=move_to(436,337) nil held=yes
+ATK 112 16:11:18 RELEASE t=5 fac=rom_epirus job=10 why=stopped at 436,337 after 10 s cqi=125 now 436,337 polls=1392 freeze=nil release ok=true end_turn ok=true
+ATK 113 16:11:18 REFREEZE fac=rom_epirus cqi=125 disable=nil
+ATK 114 16:11:18 TURN_END t=5 fac=rom_epirus ordered cqi=125 was 436,343 now 436,337 target rom_sparta cqi=126 now 435,309
+ATK 115 16:12:29 PREFREEZE t=6 fac=rom_macedon aim=rom_thracia_byzantion cqi=23@490,392 units=12 disable=nil
+ATK 116 16:12:29 UNFREEZE fac=rom_epirus cqi=125 why=no aim enable=nil
+ATK 117 16:12:29 UNFREEZE fac=rom_rome cqi=5 why=new attacker 3 enable=nil
+ATK 118 16:12:29 PREFREEZE t=6 fac=rom_rome aim=rom_corsica_et_sardinia_corsica cqi=3@313,379 units=4 disable=nil
+ATK 119 16:12:29 PATH_REQ t=6 fac=rom_rome job=11 req=11_6_rom_rome_3_1 from 313,379 to 267,373 written=true
+ATK 120 16:12:29 HOLD t=6 fac=rom_rome job=11 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 121 16:12:30 STEP t=6 fac=rom_rome cqi=3 from 313,379 to 307,376 kind=land route_hexes=46 route_turns=6 waited=1s/63
+ATK 122 16:12:30 FAR_ATTACK t=6 fac=rom_rome aim=rom_corsica_et_sardinia_corsica@267,373 cqi=3@313,379 units=4 ins=true -> rom_etruscan cqi=432@267,373 units=6 from_city=0 d=46 can_reach=false named=3 turns=6 arm=1 reset=nil step=307,376 kind=land route_hexes=46 route_turns=6 replenish=nil enable=nil order=move_to(307,376) nil held=yes
+ATK 123 16:12:40 NO_EFFECT t=6 fac=rom_rome cqi=3 at 313,379 aim=rom_corsica_et_sardinia_corsica: no move and no battle, given back to the AI
+ATK 124 16:12:40 AIM_CLEARED t=6 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=3 why=no_effect cleared=true
+ATK 125 16:12:40 RELEASE t=6 fac=rom_rome job=11 why=stopped at 313,379 after 10 s cqi=3 now 313,379 polls=1777 freeze=enable nil release ok=true end_turn ok=true
+ATK 126 16:12:40 NO_REFREEZE fac=rom_rome cqi=3: its order had no effect, it stays with the AI
+ATK 127 16:12:40 TURN_END t=6 fac=rom_rome ordered cqi=3 was 313,379 now 313,379 target rom_etruscan cqi=432 now 267,373
+ATK 128 16:12:40 NOAIM t=6 fac=rom_carthage
+ATK 129 16:12:40 PROGRESS t=6 fac=rom_macedon aim=rom_thracia_byzantion cqi=23 dist was 33 now 27 flat=0
+ATK 130 16:12:40 PATH_REQ t=6 fac=rom_macedon job=12 req=12_6_rom_macedon_23_1 from 490,392 to 517,386 written=true
+ATK 131 16:12:40 HOLD t=6 fac=rom_macedon job=12 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 132 16:12:40 STEP t=6 fac=rom_macedon cqi=23 from 490,392 to 494,388 kind=land route_hexes=40 route_turns=5 waited=0s/0
+ATK 133 16:12:40 FAR_ATTACK t=6 fac=rom_macedon aim=rom_thracia_byzantion@517,386 cqi=23@490,392 units=12 ins=false -> rom_tylis cqi=245@517,386 units=13 from_city=0 d=27 can_reach=false named=23 turns=6 arm=1 reset=nil step=494,388 kind=land route_hexes=40 route_turns=5 replenish=nil enable=nil order=move_to(494,388) nil held=yes
+ATK 134 16:12:50 RELEASE t=6 fac=rom_macedon job=12 why=stopped at 494,388 after 10 s cqi=23 now 494,388 polls=1834 freeze=nil release ok=true end_turn ok=true
+ATK 135 16:12:50 REFREEZE fac=rom_macedon cqi=23 disable=nil
+ATK 136 16:12:50 TURN_END t=6 fac=rom_macedon ordered cqi=23 was 490,392 now 494,388 target rom_tylis cqi=245 now 517,386
+ATK 137 16:12:51 NOAIM t=6 fac=rom_epirus
+ATK 138 16:12:51 PENDING t=6 attacker=rom_epirus cqi=125@448,323 defender=rom_sparta cqi=126@448,321 ordered=no
+ATK 139 16:12:51 PENDING t=6 attacker=rom_sparta cqi=129@446,320 defender=rom_epirus cqi=125@448,321 ordered=no
+ATK 140 16:12:51 PENDING t=6 attacker=rom_sparta cqi=129@457,330 defender=rom_epirus cqi=125@458,332 ordered=no
+ATK 141 16:12:51 BATTLE_DONE t=6 faction=rom_epirus cqi=125 won=false
+ATK 142 16:14:05 PREFREEZE t=7 fac=rom_macedon aim=rom_thracia_byzantion cqi=23@494,388 units=12 disable=nil
+ATK 143 16:14:05 PREFREEZE_NONE t=7 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=3 had no effect from 313,379 or was given back as stuck for this aim: not frozen
+ATK 144 16:14:05 PROGRESS t=7 fac=rom_rome aim=rom_corsica_et_sardinia_corsica cqi=3 dist was 46 now 46 flat=1
+ATK 145 16:14:05 NAMED_NOEFF t=7 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=3 at 313,379: no_effect before for this aim; no other army is ordered
+ATK 146 16:14:05 NOARMY t=7 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=3: no_effect (NAMED_NOEFF above); no army is ordered this turn
+ATK 147 16:14:05 AIM_CLEARED t=7 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=3 why=no_effect cleared=true
+ATK 148 16:14:05 NOAIM t=7 fac=rom_carthage
+ATK 149 16:14:05 PROGRESS t=7 fac=rom_macedon aim=rom_thracia_byzantion cqi=23 dist was 27 now 23 flat=0
+ATK 150 16:14:05 PATH_REQ t=7 fac=rom_macedon job=13 req=13_7_rom_macedon_23_1 from 494,388 to 517,386 written=true
+ATK 151 16:14:05 HOLD t=7 fac=rom_macedon job=13 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 152 16:14:06 STEP t=7 fac=rom_macedon cqi=23 from 494,388 to 494,382 kind=land route_hexes=34 route_turns=4 waited=1s/52
+ATK 153 16:14:06 FAR_ATTACK t=7 fac=rom_macedon aim=rom_thracia_byzantion@517,386 cqi=23@494,388 units=12 ins=false -> rom_tylis cqi=245@517,386 units=15 from_city=0 d=23 can_reach=false named=23 turns=6 arm=1 reset=nil step=494,382 kind=land route_hexes=34 route_turns=4 replenish=nil enable=nil order=move_to(494,382) nil held=yes
+ATK 154 16:14:16 RELEASE t=7 fac=rom_macedon job=13 why=stopped at 494,382 after 10 s cqi=23 now 494,382 polls=1433 freeze=nil release ok=true end_turn ok=true
+ATK 155 16:14:16 REFREEZE fac=rom_macedon cqi=23 disable=nil
+ATK 156 16:14:16 TURN_END t=7 fac=rom_macedon ordered cqi=23 was 494,388 now 494,382 target rom_tylis cqi=245 now 517,386
+ATK 157 16:14:17 NOAIM t=7 fac=rom_epirus
+ATK 158 16:15:27 PREFREEZE t=8 fac=rom_macedon aim=rom_thracia_byzantion cqi=23@494,382 units=12 disable=nil
+ATK 159 16:15:27 PREFREEZE_WAR_ORDERED t=8 fac=rom_epirus aim=rom_hellas_attiki owner=rom_athens: declare_war is in orders_t8.txt, not yet applied; frozen as for a war
+ATK 160 16:15:27 PREFREEZE t=8 fac=rom_epirus aim=rom_hellas_attiki cqi=123@436,343 units=5 disable=nil
+ATK 161 16:15:27 PREFREEZE t=8 fac=rom_rome aim=rom_macedonia_epeiros cqi=8@403,349 units=13 disable=nil
+ATK 162 16:15:28 HOLD t=8 fac=rom_rome job=14 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 163 16:15:28 ATTACK t=8 fac=rom_rome aim=rom_macedonia_epeiros@400,357 cqi=8@403,349 units=13 ins=false -> rom_epirus cqi=389@400,357 units=8 from_city=0 d=8 can_reach=true named=8 turns=1 arm=1 reset=nil replenish=nil enable=nil order=nil held=yes
+ATK 164 16:15:28 PENDING t=8 attacker=rom_rome cqi=8@403,355 defender=rom_epirus cqi=389@400,357 ordered=YES ruler=rom_rome aim=rom_macedonia_epeiros at_aim=true exact_target
+ATK 165 16:15:28 BATTLE_DONE t=8 faction=rom_rome cqi=8 won=true
+ATK 166 16:15:28 RELEASE t=8 fac=rom_rome job=14 why=battle done after 0 s cqi=8 now 400,357 polls=1 freeze=nil release ok=true end_turn ok=true
+ATK 167 16:15:28 REFREEZE fac=rom_rome cqi=8 disable=nil
+ATK 168 16:15:28 TURN_END t=8 fac=rom_rome ordered cqi=8 was 403,349 now 400,357 target rom_epirus cqi=389 now gone
+ATK 169 16:15:28 NOAIM t=8 fac=rom_carthage
+ATK 170 16:15:29 PROGRESS t=8 fac=rom_macedon aim=rom_thracia_byzantion cqi=23 dist was 23 now 23 flat=0
+ATK 171 16:15:29 PATH_REQ t=8 fac=rom_macedon job=15 req=15_8_rom_macedon_23_1 from 494,382 to 517,386 written=true
+ATK 172 16:15:29 HOLD t=8 fac=rom_macedon job=15 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 173 16:15:29 STEP t=8 fac=rom_macedon cqi=23 from 494,382 to 496,377 kind=land route_hexes=28 route_turns=3 waited=0s/0
+ATK 174 16:15:29 FAR_ATTACK t=8 fac=rom_macedon aim=rom_thracia_byzantion@517,386 cqi=23@494,382 units=12 ins=false -> rom_tylis cqi=245@517,386 units=15 from_city=0 d=23 can_reach=false named=23 turns=6 arm=1 reset=nil step=496,377 kind=land route_hexes=28 route_turns=3 replenish=nil enable=nil order=move_to(496,377) nil held=yes
+ATK 175 16:15:39 RELEASE t=8 fac=rom_macedon job=15 why=stopped at 496,377 after 10 s cqi=23 now 496,377 polls=1403 freeze=nil release ok=true end_turn ok=true
+ATK 176 16:15:39 REFREEZE fac=rom_macedon cqi=23 disable=nil
+ATK 177 16:15:39 TURN_END t=8 fac=rom_macedon ordered cqi=23 was 494,382 now 496,377 target rom_tylis cqi=245 now 517,386
+ATK 178 16:15:40 HOLD t=8 fac=rom_epirus job=16 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 179 16:15:40 ATTACK t=8 fac=rom_epirus aim=rom_hellas_attiki@457,324 cqi=123@436,343 units=5 ins=true -> rom_athens cqi=110@457,324 units=4 from_city=0 d=21 can_reach=true named=123 turns=3 arm=1 reset=nil replenish=nil enable=nil order=nil held=yes
+ATK 180 16:15:40 PENDING t=8 attacker=rom_epirus cqi=123@451,329 defender=rom_athens cqi=110@457,324 ordered=YES ruler=rom_epirus aim=rom_hellas_attiki at_aim=true exact_target
+ATK 181 16:15:40 RELEASE t=8 fac=rom_epirus job=16 why=army gone after 0 s cqi=123 now gone polls=2 freeze=nil release ok=true end_turn ok=true
+ATK 182 16:15:40 REFREEZE fac=rom_epirus cqi=123 disable=nil
+ATK 183 16:15:40 TURN_END t=8 fac=rom_epirus ordered cqi=123 was 436,343 now gone target rom_athens cqi=110 now 457,324
+ATK 184 16:15:43 PENDING t=8 attacker=rom_tylis cqi=245@498,378 defender=rom_macedon cqi=23@496,377 ordered=no
+ATK 185 16:15:43 BATTLE_DONE t=8 faction=rom_macedon cqi=23 won=false
+ATK 186 16:16:38 UNFREEZE fac=rom_macedon cqi=23 why=new attacker 591 enable=nil
+ATK 187 16:16:38 PREFREEZE t=9 fac=rom_macedon aim=rom_thracia_byzantion cqi=591@481,390 units=6 disable=nil
+ATK 188 16:16:38 UNFREEZE fac=rom_epirus cqi=123 why=new attacker 593 enable=nil
+ATK 189 16:16:38 PREFREEZE t=9 fac=rom_epirus aim=rom_macedonia_makedonia cqi=593@438,354 units=6 disable=nil
+ATK 190 16:16:38 PREFREEZE_NONE t=9 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=3 had no effect from 313,379 or was given back as stuck for this aim: not frozen
+ATK 191 16:16:38 UNFREEZE fac=rom_rome cqi=8 why=no attacker enable=nil
+ATK 192 16:16:39 NAMED_NOEFF t=9 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=3 at 313,379: no_effect before for this aim; no other army is ordered
+ATK 193 16:16:39 NOARMY t=9 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=3: no_effect (NAMED_NOEFF above); no army is ordered this turn
+ATK 194 16:16:39 AIM_CLEARED t=9 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=3 why=no_effect cleared=true
+ATK 195 16:16:39 NOAIM t=9 fac=rom_carthage
+ATK 196 16:16:39 PROGRESS t=9 fac=rom_macedon aim=rom_thracia_byzantion cqi=23 dist was 23 now 29 flat=0
+ATK 197 16:16:39 WEAK t=9 fac=rom_macedon cqi=591 units=6 vs 15: the order names this army, no other army is ordered
+ATK 198 16:16:39 AIM_CLEARED t=9 fac=rom_macedon aim=rom_thracia_byzantion army=591 why=army_weak cleared=true
+ATK 199 16:16:39 UNFREEZE fac=rom_macedon cqi=591 why=army too weak enable=nil
+ATK 200 16:16:39 PENDING t=9 attacker=rom_macedon cqi=24@538,399 defender=rom_odryssia cqi=227@536,399 ordered=no
+ATK 201 16:16:42 PENDING t=9 attacker=rom_athens cqi=112@442,340 defender=rom_epirus cqi=499@436,343 ordered=no
+ATK 202 16:16:42 HOLD t=9 fac=rom_epirus job=17 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 203 16:16:42 ATTACK t=9 fac=rom_epirus aim=rom_macedonia_makedonia@451,367 cqi=593@438,354 units=6 ins=false -> rom_macedon cqi=656@451,367 units=2 from_city=0 d=13 can_reach=true named=593 turns=1 arm=1 reset=nil replenish=nil enable=nil order=nil held=yes
+ATK 204 16:16:42 PENDING t=9 attacker=rom_epirus cqi=593@444,361 defender=rom_macedon cqi=656@451,367 ordered=YES ruler=rom_epirus aim=rom_macedonia_makedonia at_aim=true exact_target
+ATK 205 16:16:42 BATTLE_DONE t=9 faction=rom_macedon cqi=656 won=true
+ATK 206 16:16:42 RELEASE t=9 fac=rom_epirus job=17 why=army gone after 0 s cqi=593 now gone polls=1 freeze=nil release ok=true end_turn ok=true
+ATK 207 16:16:42 REFREEZE fac=rom_epirus cqi=593 disable=nil
+ATK 208 16:16:42 TURN_END t=9 fac=rom_epirus ordered cqi=593 was 438,354 now gone target rom_macedon cqi=656 now 451,367
+ATK 209 16:17:46 PREFREEZE t=10 fac=rom_macedon aim=rom_thracia_byzantion cqi=23@482,393 units=7 disable=nil
+ATK 210 16:17:46 UNFREEZE fac=rom_epirus cqi=593 why=no aim enable=nil
+ATK 211 16:17:46 PREFREEZE_NONE t=10 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=3 had no effect from 313,379 or was given back as stuck for this aim: not frozen
+ATK 212 16:17:46 NAMED_NOEFF t=10 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=3 at 313,379: no_effect before for this aim; no other army is ordered
+ATK 213 16:17:46 NOARMY t=10 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=3: no_effect (NAMED_NOEFF above); no army is ordered this turn
+ATK 214 16:17:46 AIM_CLEARED t=10 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=3 why=no_effect cleared=true
+ATK 215 16:17:46 PENDING t=10 attacker=rom_rome cqi=5@395,368 defender=rom_epirus cqi=117@395,370 ordered=no
+ATK 216 16:17:46 BATTLE_DONE t=10 faction=rom_rome cqi=5 won=true
+ATK 217 16:17:47 NOAIM t=10 fac=rom_carthage
+ATK 218 16:17:47 PATH_REQ t=10 fac=rom_macedon job=18 req=18_10_rom_macedon_23_1 from 482,393 to 517,386 written=true
+ATK 219 16:17:47 HOLD t=10 fac=rom_macedon job=18 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 220 16:17:47 STEP t=10 fac=rom_macedon cqi=23 from 482,393 to 488,390 kind=land route_hexes=45 route_turns=6 waited=0s/80
+ATK 221 16:17:47 FAR_ATTACK t=10 fac=rom_macedon aim=rom_thracia_byzantion@517,386 cqi=23@482,393 units=8 ins=false -> rom_tylis cqi=245@517,386 units=15 from_city=0 d=35 can_reach=false named=23 turns=6 arm=1 reset=nil step=488,390 kind=land route_hexes=45 route_turns=6 replenish=nil enable=nil order=move_to(488,390) nil held=yes
+ATK 222 16:17:57 RELEASE t=10 fac=rom_macedon job=18 why=stopped at 488,390 after 10 s cqi=23 now 488,390 polls=1280 freeze=nil release ok=true end_turn ok=true
+ATK 223 16:17:57 REFREEZE fac=rom_macedon cqi=23 disable=nil
+ATK 224 16:17:57 TURN_END t=10 fac=rom_macedon ordered cqi=23 was 482,393 now 488,390 target rom_tylis cqi=245 now 517,386
+ATK 225 16:18:49 PREFREEZE t=11 fac=rom_macedon aim=rom_thracia_byzantion cqi=23@488,390 units=8 disable=nil
+ATK 226 16:18:49 PREFREEZE t=11 fac=rom_rome aim=rom_corsica_et_sardinia_corsica cqi=8@313,379 units=13 disable=nil
+ATK 227 16:18:49 PATH_REQ t=11 fac=rom_rome job=19 req=19_11_rom_rome_8_1 from 313,379 to 267,373 written=true
+ATK 228 16:18:49 HOLD t=11 fac=rom_rome job=19 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 229 16:18:49 STEP t=11 fac=rom_rome cqi=8 from 313,379 to 307,376 kind=land route_hexes=46 route_turns=6 waited=0s/4
+ATK 230 16:18:49 FAR_ATTACK t=11 fac=rom_rome aim=rom_corsica_et_sardinia_corsica@267,373 cqi=8@313,379 units=13 ins=true -> rom_etruscan cqi=432@267,373 units=6 from_city=0 d=46 can_reach=false named=8 turns=6 arm=1 reset=nil step=307,376 kind=land route_hexes=46 route_turns=6 replenish=nil enable=nil order=move_to(307,376) nil held=yes
+ATK 231 16:18:59 NO_EFFECT t=11 fac=rom_rome cqi=8 at 313,379 aim=rom_corsica_et_sardinia_corsica: no move and no battle, given back to the AI
+ATK 232 16:18:59 AIM_CLEARED t=11 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=8 why=no_effect cleared=true
+ATK 233 16:18:59 RELEASE t=11 fac=rom_rome job=19 why=stopped at 313,379 after 10 s cqi=8 now 313,379 polls=1216 freeze=enable nil release ok=true end_turn ok=true
+ATK 234 16:18:59 NO_REFREEZE fac=rom_rome cqi=8: its order had no effect, it stays with the AI
+ATK 235 16:18:59 TURN_END t=11 fac=rom_rome ordered cqi=8 was 313,379 now 313,379 target rom_etruscan cqi=432 now 267,373
+ATK 236 16:18:59 NOAIM t=11 fac=rom_carthage
+ATK 237 16:18:59 PROGRESS t=11 fac=rom_macedon aim=rom_thracia_byzantion cqi=23 dist was 35 now 29 flat=0
+ATK 238 16:18:59 PATH_REQ t=11 fac=rom_macedon job=20 req=20_11_rom_macedon_23_1 from 488,390 to 517,386 written=true
+ATK 239 16:18:59 HOLD t=11 fac=rom_macedon job=20 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 240 16:18:59 STEP t=11 fac=rom_macedon cqi=23 from 488,390 to 494,387 kind=land route_hexes=39 route_turns=5 waited=0s/2
+ATK 241 16:18:59 FAR_ATTACK t=11 fac=rom_macedon aim=rom_thracia_byzantion@517,386 cqi=23@488,390 units=8 ins=false -> rom_tylis cqi=245@517,386 units=16 from_city=0 d=29 can_reach=false named=23 turns=6 arm=1 reset=nil step=494,387 kind=land route_hexes=39 route_turns=5 replenish=nil enable=nil order=move_to(494,387) nil held=yes
+ATK 242 16:19:09 RELEASE t=11 fac=rom_macedon job=20 why=stopped at 494,387 after 10 s cqi=23 now 494,387 polls=1221 freeze=nil release ok=true end_turn ok=true
+ATK 243 16:19:09 REFREEZE fac=rom_macedon cqi=23 disable=nil
+ATK 244 16:19:09 TURN_END t=11 fac=rom_macedon ordered cqi=23 was 488,390 now 494,387 target rom_tylis cqi=245 now 517,386
+ATK 245 16:20:04 PREFREEZE t=12 fac=rom_macedon aim=rom_thracia_byzantion cqi=23@494,387 units=8 disable=nil
+ATK 246 16:20:04 PREFREEZE_NONE t=12 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=8 had no effect from 313,379 or was given back as stuck for this aim: not frozen
+ATK 247 16:20:04 PROGRESS t=12 fac=rom_rome aim=rom_corsica_et_sardinia_corsica cqi=8 dist was 46 now 46 flat=1
+ATK 248 16:20:04 NAMED_NOEFF t=12 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=8 at 313,379: no_effect before for this aim; no other army is ordered
+ATK 249 16:20:04 NOARMY t=12 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=8: no_effect (NAMED_NOEFF above); no army is ordered this turn
+ATK 250 16:20:04 AIM_CLEARED t=12 fac=rom_rome aim=rom_corsica_et_sardinia_corsica army=8 why=no_effect cleared=true
+ATK 251 16:20:04 PENDING t=12 attacker=rom_rome cqi=3@271,375 defender=rom_etruscan cqi=433@270,376 ordered=no
+ATK 252 16:20:04 BATTLE_DONE t=12 faction=rom_rome cqi=3 won=true
+ATK 253 16:20:05 NOAIM t=12 fac=rom_carthage
+ATK 254 16:20:06 PROGRESS t=12 fac=rom_macedon aim=rom_thracia_byzantion cqi=23 dist was 29 now 23 flat=0
+ATK 255 16:20:06 PATH_REQ t=12 fac=rom_macedon job=21 req=21_12_rom_macedon_23_1 from 494,387 to 517,386 written=true
+ATK 256 16:20:06 HOLD t=12 fac=rom_macedon job=21 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 257 16:20:06 STEP t=12 fac=rom_macedon cqi=23 from 494,387 to 494,381 kind=land route_hexes=33 route_turns=4 waited=0s/10
+ATK 258 16:20:06 FAR_ATTACK t=12 fac=rom_macedon aim=rom_thracia_byzantion@517,386 cqi=23@494,387 units=8 ins=false -> rom_tylis cqi=245@517,386 units=16 from_city=0 d=23 can_reach=false named=23 turns=6 arm=1 reset=nil step=494,381 kind=land route_hexes=33 route_turns=4 replenish=nil enable=nil order=move_to(494,381) nil held=yes
+ATK 259 16:20:16 RELEASE t=12 fac=rom_macedon job=21 why=stopped at 494,381 after 10 s cqi=23 now 494,381 polls=1073 freeze=nil release ok=true end_turn ok=true
+ATK 260 16:20:16 REFREEZE fac=rom_macedon cqi=23 disable=nil
+ATK 261 16:20:16 TURN_END t=12 fac=rom_macedon ordered cqi=23 was 494,387 now 494,381 target rom_tylis cqi=245 now 517,386
+ATK 262 16:21:07 PREFREEZE t=13 fac=rom_macedon aim=rom_thracia_byzantion cqi=23@494,381 units=7 disable=nil
+ATK 263 16:21:07 NOAIM t=13 fac=rom_rome
+ATK 264 16:21:07 PENDING t=13 attacker=rom_rome cqi=3@268,389 defender=rom_etruscan cqi=582@266,390 ordered=no
+ATK 265 16:21:07 PENDING t=13 attacker=rom_rome cqi=3@263,387 defender=rom_etruscan cqi=582@261,387 ordered=no
+ATK 266 16:21:07 BATTLE_DONE t=13 faction=rom_rome cqi=3 won=true
+ATK 267 16:21:08 NOAIM t=13 fac=rom_carthage
+ATK 268 16:21:08 PROGRESS t=13 fac=rom_macedon aim=rom_thracia_byzantion cqi=23 dist was 23 now 23 flat=0
+ATK 269 16:21:08 WEAK t=13 fac=rom_macedon cqi=23 units=7 vs 16: the order names this army, no other army is ordered
+ATK 270 16:21:08 AIM_CLEARED t=13 fac=rom_macedon aim=rom_thracia_byzantion army=23 why=army_weak cleared=true
+ATK 271 16:21:08 UNFREEZE fac=rom_macedon cqi=23 why=army too weak enable=nil
+ATK 272 16:22:11 PREFREEZE t=14 fac=rom_macedon aim=rom_thracia_byzantion cqi=591@486,409 units=9 disable=nil
+ATK 273 16:22:11 NOAIM t=14 fac=rom_rome
+ATK 274 16:22:11 NOAIM t=14 fac=rom_carthage
+ATK 275 16:22:11 PATH_REQ t=14 fac=rom_macedon job=22 req=22_14_rom_macedon_591_1 from 486,409 to 517,386 written=true
+ATK 276 16:22:11 HOLD t=14 fac=rom_macedon job=22 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 277 16:22:11 PENDING t=14 attacker=rom_macedon cqi=656@442,396 defender=rom_odryssia cqi=224@445,400 ordered=no
+ATK 278 16:22:11 BATTLE_DONE t=14 faction=rom_macedon cqi=656 won=true
+ATK 279 16:22:12 STEP t=14 fac=rom_macedon cqi=591 from 486,409 to 492,406 kind=land route_hexes=39 route_turns=5 waited=0s/0
+ATK 280 16:22:12 FAR_ATTACK t=14 fac=rom_macedon aim=rom_thracia_byzantion@517,386 cqi=591@486,409 units=9 ins=false -> rom_tylis cqi=245@517,386 units=16 from_city=0 d=31 can_reach=false named=591 turns=5 arm=1 reset=nil step=492,406 kind=land route_hexes=39 route_turns=5 replenish=nil enable=nil order=move_to(492,406) nil held=yes
+ATK 281 16:22:22 RELEASE t=14 fac=rom_macedon job=22 why=stopped at 492,406 after 10 s cqi=591 now 492,406 polls=1799 freeze=nil release ok=true end_turn ok=true
+ATK 282 16:22:22 REFREEZE fac=rom_macedon cqi=591 disable=nil
+ATK 283 16:22:22 TURN_END t=14 fac=rom_macedon ordered cqi=591 was 486,409 now 492,406 target rom_tylis cqi=245 now 517,386
+ATK 284 16:23:14 PREFREEZE t=15 fac=rom_macedon aim=rom_thracia_byzantion cqi=591@492,406 units=9 disable=nil
+ATK 285 16:23:14 NOAIM t=15 fac=rom_rome
+ATK 286 16:23:14 PENDING t=15 attacker=rom_rome cqi=4@290,356 defender=rom_etruscan cqi=583@292,355 ordered=no
+ATK 287 16:23:14 BATTLE_DONE t=15 faction=rom_rome cqi=4 won=true
+ATK 288 16:23:15 NOAIM t=15 fac=rom_carthage
+ATK 289 16:23:15 PROGRESS t=15 fac=rom_macedon aim=rom_thracia_byzantion cqi=591 dist was 31 now 25 flat=0
+ATK 290 16:23:15 PATH_REQ t=15 fac=rom_macedon job=23 req=23_15_rom_macedon_591_1 from 492,406 to 517,386 written=true
+ATK 291 16:23:15 HOLD t=15 fac=rom_macedon job=23 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 292 16:23:15 STEP t=15 fac=rom_macedon cqi=591 from 492,406 to 498,403 kind=land route_hexes=33 route_turns=4 waited=0s/0
+ATK 293 16:23:15 FAR_ATTACK t=15 fac=rom_macedon aim=rom_thracia_byzantion@517,386 cqi=591@492,406 units=9 ins=false -> rom_tylis cqi=245@517,386 units=16 from_city=0 d=25 can_reach=false named=591 turns=5 arm=1 reset=nil step=498,403 kind=land route_hexes=33 route_turns=4 replenish=nil enable=nil order=move_to(498,403) nil held=yes
+ATK 294 16:23:25 RELEASE t=15 fac=rom_macedon job=23 why=stopped at 498,403 after 10 s cqi=591 now 498,403 polls=1388 freeze=nil release ok=true end_turn ok=true
+ATK 295 16:23:25 REFREEZE fac=rom_macedon cqi=591 disable=nil
+ATK 296 16:23:25 TURN_END t=15 fac=rom_macedon ordered cqi=591 was 492,406 now 498,403 target rom_tylis cqi=245 now 517,386
+ATK 297 16:23:30 PENDING t=15 attacker=rom_odryssia cqi=643@500,404 defender=rom_macedon cqi=591@498,403 ordered=no
+ATK 298 16:23:30 BATTLE_DONE t=15 faction=rom_macedon cqi=591 won=false
+ATK 299 16:24:13 UNFREEZE fac=rom_macedon cqi=591 why=new attacker 656 enable=nil
+ATK 300 16:24:13 PREFREEZE t=16 fac=rom_macedon aim=rom_thracia_byzantion cqi=656@486,404 units=13 disable=nil
+ATK 301 16:24:13 NOAIM t=16 fac=rom_rome
+ATK 302 16:24:13 NOAIM t=16 fac=rom_carthage
+ATK 303 16:24:13 PROGRESS t=16 fac=rom_macedon aim=rom_thracia_byzantion cqi=591 dist was 25 now 28 flat=0
+ATK 304 16:24:13 HOLD t=16 fac=rom_macedon job=24 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 305 16:24:14 ATTACK t=16 fac=rom_macedon aim=rom_thracia_byzantion@517,386 cqi=656@486,404 units=13 ins=false -> rom_tylis cqi=245@517,386 units=16 from_city=0 d=31 can_reach=true named=656 turns=5 arm=1 reset=nil replenish=nil enable=nil order=nil held=yes
+ATK 306 16:24:24 RELEASE t=16 fac=rom_macedon job=24 why=stopped at 506,401 after 10 s cqi=656 now 506,401 polls=2024 freeze=nil release ok=true end_turn ok=true
+ATK 307 16:24:24 REFREEZE fac=rom_macedon cqi=656 disable=nil
+ATK 308 16:24:24 TURN_END t=16 fac=rom_macedon ordered cqi=656 was 486,404 now 506,401 target rom_tylis cqi=245 now 517,386
+ATK 309 16:24:28 PENDING t=16 attacker=rom_tylis cqi=245@507,399 defender=rom_macedon cqi=656@506,401 ordered=no
+ATK 310 16:25:08 UNFREEZE fac=rom_macedon cqi=656 why=new attacker 23 enable=nil
+ATK 311 16:25:08 PREFREEZE t=17 fac=rom_macedon aim=rom_thracia_byzantion cqi=23@481,375 units=6 disable=nil
+ATK 312 16:25:08 NOAIM t=17 fac=rom_rome
+ATK 313 16:25:09 NOAIM t=17 fac=rom_carthage
+ATK 314 16:25:09 HOLD t=17 fac=rom_macedon job=25 timer ok=true (the army stays frozen through the AI's turn start)
+ATK 315 16:25:09 ATTACK t=17 fac=rom_macedon aim=rom_thracia_byzantion@517,386 cqi=23@481,375 units=6 ins=false -> rom_tylis cqi=411@517,386 units=5 from_city=0 d=36 can_reach=true named=23 turns=4 arm=1 reset=nil replenish=nil enable=nil order=nil held=yes
+ATK 316 16:25:19 RELEASE t=17 fac=rom_macedon job=25 why=stopped at 505,377 after 10 s cqi=23 now 505,377 polls=1560 freeze=nil release ok=true end_turn ok=true
+ATK 317 16:25:19 REFREEZE fac=rom_macedon cqi=23 disable=nil
+ATK 318 16:25:19 TURN_END t=17 fac=rom_macedon ordered cqi=23 was 481,375 now 505,377 target rom_tylis cqi=411 now 517,386
+ATK 319 16:25:23 PENDING t=17 attacker=rom_tylis cqi=245@507,378 defender=rom_macedon cqi=23@505,377 ordered=no
+ATK 320 16:25:23 PENDING t=17 attacker=rom_tylis cqi=245@499,374 defender=rom_macedon cqi=23@497,373 ordered=no
+ATK 321 16:26:23 UNFREEZE fac=rom_macedon cqi=23 why=new attacker 591 enable=nil
+ATK 322 16:26:23 PREFREEZE t=18 fac=rom_macedon aim=rom_thracia_byzantion cqi=591@460,371 units=6 disable=nil
+ATK 323 16:26:23 NOAIM t=18 fac=rom_rome
+ATK 324 16:26:23 NOAIM t=18 fac=rom_carthage
+ATK 325 16:26:24 WEAK t=18 fac=rom_macedon cqi=591 units=6 vs 15: the order names this army, no other army is ordered
+ATK 326 16:26:24 AIM_CLEARED t=18 fac=rom_macedon aim=rom_thracia_byzantion army=591 why=army_weak cleared=true
+ATK 327 16:26:24 UNFREEZE fac=rom_macedon cqi=591 why=army too weak enable=nil
+ATK 328 16:27:23 NOAIM t=19 fac=rom_rome
+ATK 329 16:27:24 NOAIM t=19 fac=rom_carthage
+ATK 330 16:27:24 NOAIM t=19 fac=rom_macedon
+ATK 331 16:28:22 NOAIM t=20 fac=rom_rome
+ATK 332 16:28:23 NOAIM t=20 fac=rom_carthage
+ATK 333 16:28:23 NOAIM t=20 fac=rom_macedon
+ATK 334 16:28:23 PENDING t=20 attacker=rom_macedon cqi=591@445,400 defender=rom_odryssia cqi=801@447,399 ordered=no
+ATK 335 16:28:23 BATTLE_DONE t=20 faction=rom_macedon cqi=591 won=true
+ATK 336 16:28:27 PENDING t=20 attacker=rom_odryssia cqi=643@480,394 defender=rom_macedon cqi=450@481,390 ordered=no
+ATK 337 16:29:27 NOAIM t=21 fac=rom_rome
+ATK 338 16:29:28 NOAIM t=21 fac=rom_carthage
+ATK 339 16:29:28 NOAIM t=21 fac=rom_macedon
+ATK 340 16:30:37 NOAIM t=22 fac=rom_rome
+ATK 341 16:30:37 NOAIM t=22 fac=rom_carthage
+ATK 342 16:30:37 NOAIM t=22 fac=rom_macedon
+ATK 343 16:30:37 PENDING t=22 attacker=rom_macedon cqi=843@484,394 defender=rom_odryssia cqi=643@482,393 ordered=no
+ATK 344 16:30:37 PENDING t=22 attacker=rom_macedon cqi=843@471,390 defender=rom_odryssia cqi=643@469,390 ordered=no
+ATK 345 16:30:37 BATTLE_DONE t=22 faction=rom_macedon cqi=843 won=true

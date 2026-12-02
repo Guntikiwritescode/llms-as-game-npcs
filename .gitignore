@@ -1,0 +1,15 @@
+__pycache__/
+.DS_Store
+campaign/*.pack
+campaign/regions.txt
+game_io/
+runs/
+characters/batch/
+characters/rulers/rulers.json
+characters/rulers/prompts.json
+mods/*/build/
+game/files/rome2_arm64
+research/probe/twprobe.dylib
+research/probe/testhost
+research/personality/out/
+talk/logs/

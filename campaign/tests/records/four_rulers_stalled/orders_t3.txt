@@ -1,0 +1,5 @@
+ORDERS v2 turn=3 load=1 rulers=4
+t3 rom_carthage hold #3.rom_carthage.1.32c37e8d
+t3 rom_macedon guard rom_macedonia_makedonia #3.rom_macedon.1.18f8aa1f
+t3 rom_epirus hold #3.rom_epirus.1.221e1ca2
+END 3

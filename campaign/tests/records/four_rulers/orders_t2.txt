@@ -1,0 +1,15 @@
+ORDERS v2 turn=2 load=1 rulers=4
+t2 rom_rome march rom_italia_picenum army=5 turns=4 #2.rom_rome.1.fb4807ba
+t2 rom_carthage allow_peace rom_turdetani #2.rom_carthage.1.a63857f3
+t2 rom_carthage make_peace rom_turdetani #2.rom_carthage.2.cc6ef055
+t2 rom_carthage block_war rom_turdetani #2.rom_carthage.3.5cd7bb97
+t2 rom_carthage guard rom_africa_zeugitana #2.rom_carthage.4.1008b6ad
+t2 rom_macedon allow_war rom_epirus #2.rom_macedon.1.43caf35e
+t2 rom_macedon declare_war rom_epirus #2.rom_macedon.2.1dc99c1b
+t2 rom_macedon block_peace rom_epirus #2.rom_macedon.3.5e762d9b
+t2 rom_macedon hold #2.rom_macedon.4.937704cc
+t2 rom_epirus allow_war rom_macedon #2.rom_epirus.1.edf9e2a7
+t2 rom_epirus declare_war rom_macedon #2.rom_epirus.2.12852fe9
+t2 rom_epirus block_peace rom_macedon #2.rom_epirus.3.7726466b
+t2 rom_epirus march rom_macedonia_makedonia army=123 turns=4 #2.rom_epirus.4.8a22b2b5
+END 13

@@ -1,0 +1,5 @@
+ORDERS v2 turn=16 load=1 rulers=4
+t16 rom_rome hold #16.rom_rome.1.7195394d
+t16 rom_carthage hold #16.rom_carthage.1.32c37e8d
+t16 rom_macedon take rom_thracia_byzantion army=656 turns=5 #16.rom_macedon.1.70efade7
+END 3

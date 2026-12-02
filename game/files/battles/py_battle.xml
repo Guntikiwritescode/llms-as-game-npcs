@@ -1,0 +1,551 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<battle xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="battle.xsd">
+
+	<alliance id="0">
+		<army>
+			<faction>rom_rome</faction>
+
+			<deployment_area>
+				<position x='-200' y='-550'/>
+				<position x='-200' y='150'/>
+				<position x='100' y='150'/>
+				<position x='100' y='-550'/>
+				<orientation radians="0.00"/>
+			</deployment_area>
+			
+			<camera_start_position x="-162.1" y="114.6" z="-217.4" /> 
+			<camera_target_position x="-42.2" y="65.4" z="-209.3" />
+					
+			<unit num_soldiers="40" script_name="Rom_01">
+				<unit_type type="Rom_Legatus"/>
+				<position x="-72.54" y="-149.3"/>
+				<orientation radians="1.58"/>
+				<width metres="20"/>
+				<unit_capabilities>
+					<special_ability>com_rally</special_ability>
+					<special_ability>com_inspire_unit</special_ability>
+				</unit_capabilities>
+				<general>
+					<name>2147345144</name>			<!-- <name>Lucius Aemilius Paullus</name> -->
+					<star_rating level ="2"/>
+				</general>
+				<unit_experience level="3"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Rom_02">
+				<unit_type type="Rom_Equites" />
+				<position x="-72.71" y="-179.3"/>
+				<orientation radians="1.58"/>
+				<width metres="26.11"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="3"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Rom_03">
+				<unit_type type="Rom_Equites" />
+				<position x="-72.9" y="-208.4"/>
+				<orientation radians="1.58"/>
+				<width metres="26.11"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="3"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Rom_04">
+				<unit_type type="Rom_Equites" />
+				<position x="-73" y="-237"/>
+				<orientation radians="1.58"/>
+				<width metres="26.11"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="3"/>
+			</unit>
+			<unit num_soldiers="12" script_name="Rom_05">
+				<unit_type type="Mer_Afr_Elephants" />
+				<position x="-74.63" y="-266.95 "/>
+				<orientation radians="1.57"/>
+				<width metres="26.75"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="3"/>
+			</unit>
+			
+			<unit num_soldiers="160" script_name="Rom_06">
+				<unit_type type="Rom_Triarii" />
+				<position x="-44.45" y="-91.33"/>
+				<orientation radians="1.59"/>
+				<width metres="22.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="3"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Rom_07">
+				<unit_type type="Rom_Triarii" />
+				<position x="-44.95" y="-117.12"/>
+				<orientation radians="1.59"/>
+				<width metres="22.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="3"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Rom_08">
+				<unit_type type="Rom_Principes" />
+				<position x="-45.44" y="-142.92"/>
+				<orientation radians="1.59"/>
+				<width metres="22.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="2"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Rom_09">
+				<unit_type type="Rom_Principes" />
+				<position x="-45.94" y="-168.71"/>
+				<orientation radians="1.59"/>
+				<width metres="22.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="3"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Rom_10">
+				<unit_type type="Rom_Principes" />
+				<position x="-46.44" y="-194.51"/>
+				<orientation radians="1.59"/>
+				<width metres="22.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="2"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Rom_11">
+				<unit_type type="Rom_Hastati" />
+				<position x="-46.93" y="-220.30"/>
+				<orientation radians="1.59"/>
+				<width metres="22.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="2"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Rom_12">
+				<unit_type type="Rom_Hastati" />
+				<position x="-47.43" y="-246.10"/>
+				<orientation radians="1.59"/>
+				<width metres="22.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="2"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Rom_13">
+				<unit_type type="Rom_Hastati" />
+				<position x="-47.93" y="-271.89"/>
+				<orientation radians="1.59"/>
+				<width metres="22.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="2"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Rom_14">
+				<unit_type type="Rom_Hastati" />
+				<position x="-48.92" y="-323.48"/>
+				<orientation radians="1.59"/>
+				<width metres="22.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="2"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Rom_15">
+				<unit_type type="Rom_Hastati" />
+				<position x="-48.43" y="-297.69"/>
+				<orientation radians="1.59"/>
+				<width metres="22.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="2"/>
+			</unit>
+			
+			<unit num_soldiers="120" script_name="Rom_16">
+				<unit_type type="Rom_Velites" />
+				<position x="-29.24" y="-164.97"/>
+				<orientation radians="1.59"/>
+				<width metres="42.20"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="2"/>
+			</unit>
+			<unit num_soldiers="120" script_name="Rom_17">
+				<unit_type type="Rom_Velites" />
+				<position x="-30.18" y="-209.16"/>
+				<orientation radians="1.59"/>
+				<width metres="42.20"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="2"/>
+			</unit>
+			<unit num_soldiers="120" script_name="Rom_18">
+				<unit_type type="Rom_Velites" />
+				<position x="-31.13" y="-253.35"/>
+				<orientation radians="1.59"/>
+				<width metres="42.20"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="2"/>
+			</unit>
+		</army>
+		
+		<victory_condition>
+		     <kill_or_rout_enemy></kill_or_rout_enemy>
+		</victory_condition>
+		
+		<rout_position x ="-1300.0" y = "-1300"></rout_position>
+	</alliance>
+	
+	<alliance id="1">
+		<!-- <non_playable></non_playable> -->	
+		<army>
+			<faction>rom_macedon</faction>
+
+			<deployment_area>
+				<position x='700' y='-850'/>
+				<position x='220' y='-850'/>
+				<position x='220' y='500'/>
+				<position x='700' y='500'/>
+				<orientation radians="0.00"/>
+			</deployment_area>
+				
+			<camera_start_position x="671.2" y="74.5" z="-214.8" /> 
+			<camera_target_position x="526.0" y="17.6" z="-210.0" />
+			<campaign_ai_battle_hints aggression="1.0"/>
+			
+			<unit num_soldiers="40" script_name="Mac_01">
+				<unit_type type="Gre_Companion_Cav"/>
+				<position x="555.21" y="-160.09"/>
+				<orientation radians="4.70"/>
+				<width metres="20.71"/>
+				<unit_capabilities>
+					<special_ability>com_inspire_unit</special_ability>
+					<special_ability>com_rally</special_ability>
+				</unit_capabilities>
+				<general>
+					<name>2147345150</name>			<!-- <name>King Perseus</name> -->
+					<star_rating level="5"/>
+					<uniform>Gre_General_15</uniform>
+        		</general>
+				<unit_experience level="0"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Mac_02">
+				<unit_type type="Gre_Thessalian_Cav"/>
+				<position x="554.89" y="-137.28"/>
+				<orientation radians="4.70"/>
+				<width metres="18.91"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			
+			
+			<!-- main Macedonian army -->
+			<unit num_soldiers="160" script_name="Mac_03">
+				<unit_type type="Gre_Shield_Bearers"/>
+				<position x="528.58" y="-329.39"/>
+				<orientation radians="4.69"/>
+				<width metres="26.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Mac_04">
+				<unit_type type="Gre_Thureos_Spears"/>
+				<position x="528.08" y="-300.59"/>
+				<orientation radians="4.69"/>
+				<width metres="26.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Mac_05">
+				<unit_type type="Gre_Thorax_Pike"/>
+				<position x="527.53" y="-271.85"/>
+				<orientation radians="4.69"/>
+				<width metres="26.70"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Mac_06">
+				<unit_type type="Gre_Thorax_Pike"/>
+				<position x="527.03" y="-243.15"/>
+				<orientation radians="4.69"/>
+				<width metres="26.70"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Mac_07">
+				<unit_type type="Gre_Pike"/>
+				<position x="526.53" y="-214.45"/>
+				<orientation radians="4.69"/>
+				<width metres="26.70"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Mac_08">
+				<unit_type type="Gre_Levy_Pike"/>
+				<position x="526.07" y="-185.71"/>
+				<orientation radians="4.69"/>
+				<width metres="26.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Mac_09">
+				<unit_type type="Gre_Pike"/>
+				<position x="525.52" y="-156.96"/>
+				<orientation radians="4.69"/>
+				<width metres="26.70"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Mac_10">
+				<unit_type type="Gre_Hoplites"/>
+				<position x="525.08" y="-128.72"/>
+				<orientation radians="4.69"/>
+				<width metres="25.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Mac_11">
+				<unit_type type="Gre_Hoplites"/>
+				<position x="524.59" y="-100.92"/>
+				<orientation radians="4.69"/>
+				<width metres="25.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Mac_12">
+				<unit_type type="Gre_Levy_Pike"/>
+				<position x="524.11" y="-73.12"/>
+				<orientation radians="4.69"/>
+				<width metres="25.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Mac_13">
+				<unit_type type="Gre_Levy_Pike"/>
+				<position x="523.62" y="-45.33"/>
+				<orientation radians="4.69"/>
+				<width metres="25.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Mac_14">
+				<unit_type type="Gre_Thorax_Pike"/>
+				<position x="523.09" y="-17.58"/>
+				<orientation radians="4.69"/>
+				<width metres="25.70"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Mac_15">
+				<unit_type type="Gre_Thureos_Spears"/>
+				<position x="522.66" y="10.16"/>
+				<orientation radians="4.69"/>
+				<width metres="25.80"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="160" script_name="Mac_16">
+				<unit_type type="Gre_Foot_Companions"/>
+				<position x="522.12" y="37.91"/>
+				<orientation radians="4.69"/>
+				<width metres="25.70"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="120" script_name="Mac_17">
+				<unit_type type="Gre_Agrianian_Axemen"/>
+				<position x="480.23" y="-18.12"/>
+				<orientation radians="4.71"/>
+				<width metres="42.20"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="120" script_name="Mac_18">
+				<unit_type type="Gre_Light_Peltasts"/>
+				<position x="480.49" y="-109.42"/>
+				<orientation radians="4.71"/>
+				<width metres="44.00"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="120" script_name="Mac_19">
+				<unit_type type="Gre_Javelinmen"/>
+				<position x="480.36" y="-63.32"/>
+				<orientation radians="4.71"/>
+				<width metres="42.20"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Mac_20">
+				<unit_type type="Mer_Gre_Cretan_Archers"/>
+				<position x="480.63" y="-156.42"/>
+				<orientation radians="4.71"/>
+				<width metres="44.00"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			
+			<!-- Ambush Cavalry #1 -->
+			<unit num_soldiers="80" script_name="Mac_21">
+				<unit_type type="Gre_Thessalian_Cav"/>
+				<position x="469.20" y="-790.87"/>
+				<orientation radians="5.25"/>
+				<width metres="24.31"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Mac_22">
+				<unit_type type="Gre_Thessalian_Cav"/>
+				<position x="482.78" y="-768.33"/>
+				<orientation radians="5.25"/>
+				<width metres="24.31"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="0"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Mac_23">
+				<unit_type type="Gre_Sarissa_Cav"/>
+				<position x="496.35" y="-745.79"/>
+				<orientation radians="5.25"/>
+				<width metres="24.31"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="0"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Mac_24">
+				<unit_type type="Gre_Sarissa_Cav"/>
+				<position x="308.24" y="369.54"/>
+				<orientation radians="4.10"/>
+				<width metres="26.11"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="0"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Mac_25">
+				<unit_type type="Gre_Sarissa_Cav"/>
+				<position x="292.10" y="392.68"/>
+				<orientation radians="4.10"/>
+				<width metres="24.31"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="0"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Mac_26">
+				<unit_type type="Gre_Sarissa_Cav"/>
+				<position x="276.47" y="415.07"/>
+				<orientation radians="4.10"/>
+				<width metres="24.31"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="0"/>
+			</unit>
+			
+			
+			<!-- Ambush Cavalry #2 -->
+			<unit num_soldiers="80" script_name="Mac_27">
+				<unit_type type="Gre_Sarissa_Cav"/>
+				<position x="469.20" y="-790.87"/>
+				<orientation radians="5.25"/>
+				<width metres="24.31"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Mac_28">
+				<unit_type type="Gre_Sarissa_Cav"/>
+				<position x="482.78" y="-768.33"/>
+				<orientation radians="5.25"/>
+				<width metres="24.31"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="0"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Mac_29">
+				<unit_type type="Gre_Sarissa_Cav"/>
+				<position x="496.35" y="-745.79"/>
+				<orientation radians="5.25"/>
+				<width metres="24.31"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="1"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Mac_30">
+				<unit_type type="Gre_Sarissa_Cav"/>
+				<position x="308.24" y="369.54"/>
+				<orientation radians="4.10"/>
+				<width metres="26.11"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="0"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Mac_31">
+				<unit_type type="Gre_Sarissa_Cav"/>
+				<position x="292.10" y="392.68"/>
+				<orientation radians="4.10"/>
+				<width metres="24.31"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="0"/>
+			</unit>
+			<unit num_soldiers="80" script_name="Mac_32">
+				<unit_type type="Gre_Sarissa_Cav"/>
+				<position x="276.47" y="415.07"/>
+				<orientation radians="4.10"/>
+				<width metres="24.31"/>
+				<unit_capabilities>
+				</unit_capabilities>
+				<unit_experience level="0"/>
+			</unit>
+		</army>
+
+		<victory_condition>
+			<kill_or_rout_enemy></kill_or_rout_enemy>
+		</victory_condition>
+		
+		<rout_position x ="0" y = "1300"></rout_position>
+	</alliance>	
+	
+	<battle_description>
+		<battle_script prepare_for_fade_in="true">PY_Start.lua</battle_script>
+		<time_of_day>day</time_of_day>
+		<season>Spring</season>
+		<precipitation_type>dry</precipitation_type>
+		<type>land_normal</type>
+		<timeout_winning_alliance_index>1</timeout_winning_alliance_index>
+		<duration>2400</duration>
+	</battle_description>
+
+	<sea_surface_name>wind_level_2</sea_surface_name>
+		
+	<weather>
+		<environment_key>terrain/battles/pydna/default.environment</environment_key>
+		<prevailing_wind x="0" y="9"/>
+	</weather>
+	
+	<battle_map_definition>
+		<name>terrain/battles/pydna/</name>
+	</battle_map_definition>
+	<!-- <use_deployment_radar_on_loading_screen>false</use_deployment_radar_on_loading_screen> -->
+
+	<!-- <skip_deployment></skip_deployment> -->
+	<playable_area dimension = "1900"></playable_area>
+</battle>

@@ -1,0 +1,5 @@
+ORDERS v2 turn=9 load=1 rulers=4
+t9 rom_carthage guard rom_africa_zeugitana #9.rom_carthage.1.1008b6ad
+t9 rom_macedon guard rom_thracia_thracia #9.rom_macedon.1.20832ea0
+t9 rom_epirus hold #9.rom_epirus.1.221e1ca2
+END 3

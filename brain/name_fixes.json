@@ -1,0 +1,899 @@
+{
+ "changed": {
+  "324/27": {
+   "old": "Dictator Papirius tried to have Q.Fabius punished for ignoring his orders.",
+   "new": "Dictator Papirius Cursor the elder tried to have Q.Fabius punished for ignoring his orders."
+  },
+  "324/30": {
+   "old": "Papirius defeated the Samnites yet again.",
+   "new": "Papirius Cursor the elder defeated the Samnites yet again."
+  },
+  "323/3": {
+   "old": "Papirius celebrated a triumph for his victory over the Samnites.",
+   "new": "Papirius Cursor the elder celebrated a triumph for his victory over the Samnites."
+  },
+  "323/53": {
+   "old": "Ptolemy took up his position as satrap of Egypt, which was counted as the start of his reign.",
+   "new": "Ptolemy, son of Lagus, took up his position as satrap of Egypt, which was counted as the start of his reign."
+  },
+  "322/13a": {
+   "old": "Ptolemy killed Cleomenes, who had governed Egypt before him.",
+   "new": "Ptolemy, son of Lagus, killed Cleomenes, who had governed Egypt before him."
+  },
+  "322/14": {
+   "old": "Ptolemy's general Ophellas beat Thibron and took control of Cyrene.",
+   "new": "Ptolemy son of Lagus's general Ophellas beat Thibron and took control of Cyrene."
+  },
+  "321/14": {
+   "old": "Ptolemy intercepted the procession bearing Alexander's body and took it to Alexandria.",
+   "new": "Ptolemy, son of Lagus, intercepted the procession bearing Alexander's body and took it to Alexandria."
+  },
+  "321/19": {
+   "old": "Perdiccas tried to punish Antigonus for disloyalty, but Antigonus slipped away and went over to Antipater.",
+   "new": "Perdiccas tried to punish Antigonus the One-Eyed for disloyalty, but Antigonus slipped away and went over to Antipater."
+  },
+  "321/21": {
+   "old": "The historian Theopompus went to Egypt, but Ptolemy would not see him.",
+   "new": "The historian Theopompus went to Egypt, but Ptolemy, son of Lagus, would not see him."
+  },
+  "320/2": {
+   "old": "Perdiccas conferred with his advisers and resolved on an invasion of Egypt against Ptolemy.",
+   "new": "Perdiccas conferred with his advisers and resolved on an invasion of Egypt against Ptolemy, son of Lagus."
+  },
+  "320/5": {
+   "old": "Antigonus passed over into Asia and assaulted Sardis, where Eumenes and Cleopatra were.",
+   "new": "Antigonus the One-Eyed passed over into Asia and assaulted Sardis, where Eumenes and Cleopatra were."
+  },
+  "320/9": {
+   "old": "Ptolemy repelled Perdiccas when he attacked the \"Fort of the Camels\".",
+   "new": "Ptolemy, son of Lagus, repelled Perdiccas when he attacked the \"Fort of the Camels\"."
+  },
+  "320/20": {
+   "old": "Papirius, who was either consul or master of the horse, took Luceria and made its Samnite defenders pass under a yoke.",
+   "new": "Papirius Cursor the elder, who was either consul or master of the horse, took Luceria and made its Samnite defenders pass under a yoke."
+  },
+  "320/24": {
+   "old": "Antigonus was given the command of the war against Eumenes.",
+   "new": "Antigonus the One-Eyed was given the command of the war against Eumenes."
+  },
+  "320/28": {
+   "old": "Ptolemy went to Cyrene and took the city under his authority.",
+   "new": "Ptolemy, son of Lagus, went to Cyrene and took the city under his authority."
+  },
+  "320/32": {
+   "old": "Antipater passed command of his troops in Asia to Antigonus and traveled home to Macedonia accompanied by the royal family.",
+   "new": "Antipater passed command of his troops in Asia to Antigonus the One-Eyed and traveled home to Macedonia accompanied by the royal family."
+  },
+  "319/1": {
+   "old": "Ptolemy wed Eurydice, Antipater's daughter.",
+   "new": "Ptolemy, son of Lagus, wed Eurydice, Antipater's daughter."
+  },
+  "319/2": {
+   "old": "Antigonus sent Leonidas to take some rebellious troops back to Macedonia.",
+   "new": "Antigonus the One-Eyed sent Leonidas to take some rebellious troops back to Macedonia."
+  },
+  "319/3": {
+   "old": "Antigonus trapped and beat Eumenes at Orcynia.",
+   "new": "Antigonus the One-Eyed trapped and beat Eumenes at Orcynia."
+  },
+  "319/4": {
+   "old": "Eumenes quietly stopped his men from raiding Antigonus's baggage.",
+   "new": "Eumenes quietly stopped his men from raiding Antigonus the One-Eyed's baggage."
+  },
+  "319/13": {
+   "old": "Eumenes held out against Antigonus's siege at Nora.",
+   "new": "Eumenes held out against Antigonus the One-Eyed's siege at Nora."
+  },
+  "319/16": {
+   "old": "Papirius Cursor celebrated a triumph for beating the Samnites.",
+   "new": "Papirius Cursor the elder celebrated a triumph for beating the Samnites."
+  },
+  "319/21": {
+   "old": "Alcetas killed himself after Antigonus defeated him in a surprise attack.",
+   "new": "Alcetas killed himself after Antigonus the One-Eyed defeated him in a surprise attack."
+  },
+  "319/22": {
+   "old": "Antigonus traveled to Phrygia and there learned that Antipater had died.",
+   "new": "Antigonus the One-Eyed traveled to Phrygia and there learned that Antipater had died."
+  },
+  "318/1": {
+   "old": "Antigonus dispatched Hieronymus in order to put a stop to the siege that held Eumenes.",
+   "new": "Antigonus the One-Eyed dispatched Hieronymus in order to put a stop to the siege that held Eumenes."
+  },
+  "318/4": {
+   "old": "Ptolemy took over Syria after driving out its satrap Laomedon.",
+   "new": "Ptolemy, son of Lagus, took over Syria after driving out its satrap Laomedon."
+  },
+  "318/5": {
+   "old": "Ptolemy took Jerusalem.",
+   "new": "Ptolemy, son of Lagus, took Jerusalem."
+  },
+  "318/7": {
+   "old": "Antigonus launched attacks on Ephesus and on Lydia.",
+   "new": "Antigonus the One-Eyed launched attacks on Ephesus and on Lydia."
+  },
+  "318/8": {
+   "old": "Cassander crossed to Asia to ask Antigonus for assistance in a war with Polyperchon.",
+   "new": "Cassander crossed to Asia to ask Antigonus the One-Eyed for assistance in a war with Polyperchon."
+  },
+  "318/22": {
+   "old": "Eumenes assembled a big army of hired soldiers, although Ptolemy and Antigonus opposed it.",
+   "new": "Eumenes assembled a big army of hired soldiers, although Ptolemy, son of Lagus, and Antigonus the One-Eyed opposed it."
+  },
+  "318/23": {
+   "old": "Cassander reached Peiraeus with troops supplied by Antigonus.",
+   "new": "Cassander reached Peiraeus with troops supplied by Antigonus the One-Eyed."
+  },
+  "318/32": {
+   "old": "Nicanor lost at first, but with Antigonus stepping in he crushed Polyperchon's fleet in the Hellespont.",
+   "new": "Nicanor lost at first, but with Antigonus the One-Eyed stepping in he crushed Polyperchon's fleet in the Hellespont."
+  },
+  "318/33": {
+   "old": "Antigonus dispatched troops across Cilicia to attack Eumenes.",
+   "new": "Antigonus the One-Eyed dispatched troops across Cilicia to attack Eumenes."
+  },
+  "318/34": {
+   "old": "A group of Phoenician ships gave themselves up to the fleet of Antigonus at Rhossus.",
+   "new": "A group of Phoenician ships gave themselves up to the fleet of Antigonus the One-Eyed at Rhossus."
+  },
+  "317/8": {
+   "old": "Antigonus came to Susa, but Eumenes stopped him from crossing the Coprates river.",
+   "new": "Antigonus the One-Eyed came to Susa, but Eumenes stopped him from crossing the Coprates river."
+  },
+  "317/14": {
+   "old": "By certain reckonings, Antigonus's reign started.",
+   "new": "By certain reckonings, Antigonus the One-Eyed's reign started."
+  },
+  "317/18": {
+   "old": "Eumenes and Antigonus moved their forces toward a meeting, but Eumenes fell ill.",
+   "new": "Eumenes and Antigonus the One-Eyed moved their forces toward a meeting, but Eumenes fell ill."
+  },
+  "317/19": {
+   "old": "Eumenes and Antigonus fought an indecisive battle at Paraetacene.",
+   "new": "Eumenes and Antigonus the One-Eyed fought an indecisive battle at Paraetacene."
+  },
+  "317/23": {
+   "old": "While Antigonus and Eumenes let their armies rest, the Indian general Ceteus's widow was burned on his funeral pyre.",
+   "new": "While Antigonus the One-Eyed and Eumenes let their armies rest, the Indian general Ceteus's widow was burned on his funeral pyre."
+  },
+  "317/24": {
+   "old": "Antigonus led his army through barren country to surprise Eumenes, but his men's fires revealed where they were.",
+   "new": "Antigonus the One-Eyed led his army through barren country to surprise Eumenes, but his men's fires revealed where they were."
+  },
+  "317/25": {
+   "old": "Eumenes used a ruse to make Antigonus put off his attack.",
+   "new": "Eumenes used a ruse to make Antigonus the One-Eyed put off his attack."
+  },
+  "316/4": {
+   "old": "Antigonus tried to strike Eumenes' elephants but failed.",
+   "new": "Antigonus the One-Eyed tried to strike Eumenes' elephants but failed."
+  },
+  "316/10": {
+   "old": "Antigonus won a battle against Eumenes in Gabiene.",
+   "new": "Antigonus the One-Eyed won a battle against Eumenes in Gabiene."
+  },
+  "316/11": {
+   "old": "Eumenes' own army turned him over to Antigonus.",
+   "new": "Eumenes' own army turned him over to Antigonus the One-Eyed."
+  },
+  "316/13": {
+   "old": "After beating Eumenes, Antigonus came to hold a big contingent of elephants.",
+   "new": "After beating Eumenes, Antigonus the One-Eyed came to hold a big contingent of elephants."
+  },
+  "316/14": {
+   "old": "Antigonus used various ruses against Eumenes.",
+   "new": "Antigonus the One-Eyed used various ruses against Eumenes."
+  },
+  "316/16": {
+   "old": "Antigonus had Eumenes executed.",
+   "new": "Antigonus the One-Eyed had Eumenes executed."
+  },
+  "316/19a": {
+   "old": "Ptolemy contributed 50 talents toward burying an Apis bull.",
+   "new": "Ptolemy, son of Lagus, contributed 50 talents toward burying an Apis bull."
+  },
+  "316/20": {
+   "old": "Berenice first became Ptolemy's mistress and afterwards his wife.",
+   "new": "Berenice first became Ptolemy son of Lagus's mistress and afterwards his wife."
+  },
+  "316/21a": {
+   "old": "The poet Menander sought the goodwill of Demetrius.",
+   "new": "The poet Menander sought the goodwill of Demetrius of Phalerum."
+  },
+  "316/24": {
+   "old": "Antigonus killed Pithon and got rid of his supporters.",
+   "new": "Antigonus the One-Eyed killed Pithon and got rid of his supporters."
+  },
+  "316/25": {
+   "old": "Antigonus restructured the satrapies of the east.",
+   "new": "Antigonus the One-Eyed restructured the satrapies of the east."
+  },
+  "316/32": {
+   "old": "Antigonus rid himself of some Silver Shields by placing them under Sibyrtius, satrap of Arachosia.",
+   "new": "Antigonus the One-Eyed rid himself of some Silver Shields by placing them under Sibyrtius, satrap of Arachosia."
+  },
+  "315/2": {
+   "old": "Antigonus paid a visit to Seleucus at Babylon.",
+   "new": "Antigonus the One-Eyed paid a visit to Seleucus at Babylon."
+  },
+  "315/4": {
+   "old": "Seleucus fled to Ptolemy for refuge, expecting Antigonus to attack.",
+   "new": "Seleucus fled to Ptolemy, son of Lagus, for refuge, expecting Antigonus the One-Eyed to attack."
+  },
+  "315/6": {
+   "old": "Seleucus tried to build an alliance in the west that would oppose Antigonus.",
+   "new": "Seleucus tried to build an alliance in the west that would oppose Antigonus the One-Eyed."
+  },
+  "315/12": {
+   "old": "Antigonus turned down an ultimatum sent by Ptolemy, Seleucus and Cassander.",
+   "new": "Antigonus the One-Eyed turned down an ultimatum sent by Ptolemy, son of Lagus, Seleucus and Cassander."
+  },
+  "315/13": {
+   "old": "Antigonus constructed a new fleet in Phoenicia.",
+   "new": "Antigonus the One-Eyed constructed a new fleet in Phoenicia."
+  },
+  "315/14": {
+   "old": "Antigonus drove Ptolemy's garrisons out of Joppa and Gaza.",
+   "new": "Antigonus the One-Eyed drove Ptolemy son of Lagus's garrisons out of Joppa and Gaza."
+  },
+  "315/15": {
+   "old": "Antigonus sent Aristodemus to the Peloponnese, where he aided Polyperchon.",
+   "new": "Antigonus the One-Eyed sent Aristodemus to the Peloponnese, where he aided Polyperchon."
+  },
+  "315/16": {
+   "old": "Ptolemaeus, a general of Antigonus, lifted the siege that Zipoetes of Bithynia had laid against Chalcedon.",
+   "new": "Ptolemaeus, a general of Antigonus the One-Eyed, lifted the siege that Zipoetes of Bithynia had laid against Chalcedon."
+  },
+  "315/20": {
+   "old": "Antigonus proclaimed Cassander an enemy of the public, pledged liberty for the Greek cities, and began a siege of Tyre.",
+   "new": "Antigonus the One-Eyed proclaimed Cassander an enemy of the public, pledged liberty for the Greek cities, and began a siege of Tyre."
+  },
+  "315/22": {
+   "old": "Cassander talked Alexander into switching sides.",
+   "new": "Cassander talked Alexander, son of Polyperchon, into switching sides."
+  },
+  "315/26": {
+   "old": "Seleucus, Menelaus, Polycleitus and Myrmidon were sent by Ptolemy to attack Antigonus in various regions.",
+   "new": "Seleucus, Menelaus, Polycleitus and Myrmidon were sent by Ptolemy, son of Lagus, to attack Antigonus the One-Eyed in various regions."
+  },
+  "315/27": {
+   "old": "Polycleitus defeated Theodotus, Antigonus's admiral, near Aphrodisias.",
+   "new": "Polycleitus defeated Theodotus, Antigonus the One-Eyed's admiral, near Aphrodisias."
+  },
+  "314/3": {
+   "old": "Alexander took Dyme, but the city's people soon overpowered the garrison he left there.",
+   "new": "Alexander, son of Polyperchon, took Dyme, but the city's people soon overpowered the garrison he left there."
+  },
+  "314/10": {
+   "old": "Ptolemy took the prize in the Pythian Games chariot race for teams of paired foals.",
+   "new": "Ptolemy, son of Lagus, took the prize in the Pythian Games chariot race for teams of paired foals."
+  },
+  "314/11": {
+   "old": "Alexander was assassinated, yet his widow Cratesipolis kept her hold on Sicyon.",
+   "new": "Alexander, son of Polyperchon, was assassinated, yet his widow Cratesipolis kept her hold on Sicyon."
+  },
+  "314/16": {
+   "old": "Antigonus took Tyre.",
+   "new": "Antigonus the One-Eyed took Tyre."
+  },
+  "314/19": {
+   "old": "Ptolemaeus, a general for Antigonus, got out of an ambush and seized Eupolemus, one of Cassander's generals.",
+   "new": "Ptolemaeus, a general for Antigonus the One-Eyed, got out of an ambush and seized Eupolemus, one of Cassander's generals."
+  },
+  "314/24": {
+   "old": "Antigonus entrusted Syria to his son Demetrius and marched to Celaenae in Phrygia.",
+   "new": "Antigonus the One-Eyed entrusted Syria to his son Demetrius and marched to Celaenae in Phrygia."
+  },
+  "313/1a": {
+   "old": "Lysimachus crushed uprisings within his kingdom and defeated Antigonus's general Pausanias, killing him.",
+   "new": "Lysimachus crushed uprisings within his kingdom and defeated Antigonus the One-Eyed's general Pausanias, killing him."
+  },
+  "313/2": {
+   "old": "Antigonus dispatched Telesphorus to the Peloponnese with a fleet.",
+   "new": "Antigonus the One-Eyed dispatched Telesphorus to the Peloponnese with a fleet."
+  },
+  "313/4": {
+   "old": "Antigonus brought the cities of Caria under his authority and freed Miletus from Asander.",
+   "new": "Antigonus the One-Eyed brought the cities of Caria under his authority and freed Miletus from Asander."
+  },
+  "313/6": {
+   "old": "Agis, a general of Ptolemy, put down a revolt at Cyrene.",
+   "new": "Agis, a general of Ptolemy, son of Lagus, put down a revolt at Cyrene."
+  },
+  "313/20": {
+   "old": "Ptolemaeus, a general of Antigonus, came to Boeotia with a fleet and made Cassander give up the siege of Oreus.",
+   "new": "Ptolemaeus, a general of Antigonus the One-Eyed, came to Boeotia with a fleet and made Cassander give up the siege of Oreus."
+  },
+  "313/21": {
+   "old": "Antigonus marched up to the Hellespont but did not cross.",
+   "new": "Antigonus the One-Eyed marched up to the Hellespont but did not cross."
+  },
+  "313/22": {
+   "old": "Ptolemy took control of Cyprus and installed Nicocreon as king of the island.",
+   "new": "Ptolemy, son of Lagus, took control of Cyprus and installed Nicocreon as king of the island."
+  },
+  "313/25": {
+   "old": "Demetrius drove his army in forced marches to Mallus, but Ptolemy had already left the area by the time he got there.",
+   "new": "Demetrius drove his army in forced marches to Mallus, but Ptolemy, son of Lagus, had already left the area by the time he got there."
+  },
+  "312/3": {
+   "old": "Ptolemy put down a rebellion led by Telesphorus.",
+   "new": "Ptolemy, nephew of Antigonus the One-Eyed, put down a rebellion led by Telesphorus."
+  },
+  "312/12": {
+   "old": "Antigonus scolded the youthful Demetrius in the middle of a battle.",
+   "new": "Antigonus the One-Eyed scolded the youthful Demetrius in the middle of a battle."
+  },
+  "312/13": {
+   "old": "Ptolemy won the battle of Gaza against Demetrius.",
+   "new": "Ptolemy, son of Lagus, won the battle of Gaza against Demetrius."
+  },
+  "312/14": {
+   "old": "Ptolemy took control of Phoenicia.",
+   "new": "Ptolemy, son of Lagus, took control of Phoenicia."
+  },
+  "311/2": {
+   "old": "Demetrius beat Cilles, a general of Ptolemy.",
+   "new": "Demetrius beat Cilles, a general of Ptolemy, son of Lagus."
+  },
+  "311/3": {
+   "old": "Ptolemy dispatched Seleucus with a modest force to take back Babylonia.",
+   "new": "Ptolemy, son of Lagus, dispatched Seleucus with a modest force to take back Babylonia."
+  },
+  "311/4": {
+   "old": "Ptolemy withdrew to Egypt.",
+   "new": "Ptolemy, son of Lagus, withdrew to Egypt."
+  },
+  "311/5": {
+   "old": "Ptolemy moved a number of Jews to settle in Egypt.",
+   "new": "Ptolemy, son of Lagus, moved a number of Jews to settle in Egypt."
+  },
+  "311/8": {
+   "old": "The Nabataeans beat Athenaeus, a general of Antigonus.",
+   "new": "The Nabataeans beat Athenaeus, a general of Antigonus the One-Eyed."
+  },
+  "311/14": {
+   "old": "Demetrius talked Antigonus into trying to get asphalt out of the Dead Sea.",
+   "new": "Demetrius talked Antigonus the One-Eyed into trying to get asphalt out of the Dead Sea."
+  },
+  "311/14a": {
+   "old": "Ptolemy led an expedition against the Nubians.",
+   "new": "Ptolemy, son of Lagus, led an expedition against the Nubians."
+  },
+  "311/22": {
+   "old": "Antigonus made peace with Cassander, Lysimachus and Ptolemy.",
+   "new": "Antigonus the One-Eyed made peace with Cassander, Lysimachus and Ptolemy, son of Lagus."
+  },
+  "310/5": {
+   "old": "Antigonus was presented with a sample of an incense tree.",
+   "new": "Antigonus the One-Eyed was presented with a sample of an incense tree."
+  },
+  "310/8": {
+   "old": "The cithara player Stratonicus addressed remarks to many named people, among them Ptolemy and Satyrus.",
+   "new": "The cithara player Stratonicus addressed remarks to many named people, among them Ptolemy, son of Lagus, and Satyrus."
+  },
+  "310/11": {
+   "old": "Ptolemy made Nicocles, ruler of Paphos, take his own life.",
+   "new": "Ptolemy, son of Lagus, made Nicocles, ruler of Paphos, take his own life."
+  },
+  "310/18": {
+   "old": "Ptolemaeus, commanding for Antigonus in the Peloponnese, broke away from him.",
+   "new": "Ptolemaeus, commanding for Antigonus the One-Eyed in the Peloponnese, broke away from him."
+  },
+  "310/19": {
+   "old": "Demetrius beat Ptolemy's generals in Cilicia.",
+   "new": "Demetrius beat the generals of Ptolemy, son of Lagus, in Cilicia."
+  },
+  "310/30": {
+   "old": "Cassander had Alexander IV and the boy's mother Roxane killed.",
+   "new": "Cassander had the boy king Alexander, son of Alexander, and the boy's mother Roxane killed."
+  },
+  "310/32": {
+   "old": "Stories were told about Eucrates, called the Lark, including remarks he addressed to Chaerephon, Ptolemy and several others.",
+   "new": "Stories were told about Eucrates, called the Lark, including remarks he addressed to Chaerephon, Ptolemy, son of Lagus, and several others."
+  },
+  "309/1": {
+   "old": "Papirius Cursor was named dictator.",
+   "new": "Papirius Cursor the elder was named dictator."
+  },
+  "309/3": {
+   "old": "Antigonus tried to retake Babylon but Seleucus drove him out.",
+   "new": "Antigonus the One-Eyed tried to retake Babylon but Seleucus drove him out."
+  },
+  "309/9": {
+   "old": "Ptolemy launched attacks on Lycia and Caria.",
+   "new": "Ptolemy, son of Lagus, launched attacks on Lycia and Caria."
+  },
+  "309/12": {
+   "old": "Seleucus attacked the army of Antigonus during the night.",
+   "new": "Seleucus attacked the army of Antigonus the One-Eyed during the night."
+  },
+  "309/17": {
+   "old": "Ptolemaeus, nephew of Antigonus, went over to Ptolemy at Cos and was afterwards executed.",
+   "new": "Ptolemaeus, nephew of Antigonus the One-Eyed, went over to Ptolemy, son of Lagus, at Cos and was afterwards executed."
+  },
+  "308/2": {
+   "old": "Ptolemy II was born on the island of Cos.",
+   "new": "Ptolemy, son of Ptolemy, was born on the island of Cos."
+  },
+  "308/15": {
+   "old": "Ptolemy crossed to Greece and took Corinth, but withdrew once he had made terms with Cassander.",
+   "new": "Ptolemy, son of Lagus, crossed to Greece and took Corinth, but withdrew once he had made terms with Cassander."
+  },
+  "308/16": {
+   "old": "Ptolemy urged Stilpon, a philosopher, to quit Megara and go with him to Egypt, but Stilpon said no.",
+   "new": "Ptolemy, son of Lagus, urged Stilpon, a philosopher, to quit Megara and go with him to Egypt, but Stilpon said no."
+  },
+  "308/20": {
+   "old": "Ptolemy gave a banquet marking his return to Egypt.",
+   "new": "Ptolemy, son of Lagus, gave a banquet marking his return to Egypt."
+  },
+  "307/12": {
+   "old": "Demetrius, son of Antigonus, took Peiraeus and drove Demetrius of Phalerum out of Athens.",
+   "new": "Demetrius, son of Antigonus the One-Eyed, took Peiraeus and drove Demetrius of Phalerum out of Athens."
+  },
+  "307/30": {
+   "old": "The Athenians voted lavish honours for Demetrius and for his father Antigonus.",
+   "new": "The Athenians voted lavish honours for Demetrius and for his father Antigonus the One-Eyed."
+  },
+  "306/11": {
+   "old": "Antigoneia was founded to serve as the capital of Antigonus in Syria.",
+   "new": "Antigoneia was founded to serve as the capital of Antigonus the One-Eyed in Syria."
+  },
+  "306/12": {
+   "old": "Demetrius inflicted a crushing sea defeat on Ptolemy close to Salamis.",
+   "new": "Demetrius inflicted a crushing sea defeat on Ptolemy, son of Lagus, close to Salamis."
+  },
+  "306/19": {
+   "old": "Antigonus and his son Demetrius took the royal title.",
+   "new": "Antigonus the One-Eyed and his son Demetrius took the royal title."
+  },
+  "306/20": {
+   "old": "Philippus, the son of Antigonus, was given a funeral.",
+   "new": "Philippus, the son of Antigonus the One-Eyed, was given a funeral."
+  },
+  "306/21": {
+   "old": "Antigonus marched into Egypt and got as far as the Nile.",
+   "new": "Antigonus the One-Eyed marched into Egypt and got as far as the Nile."
+  },
+  "306/23": {
+   "old": "Antigonus pulled his forces back out of Egypt once his men began to desert.",
+   "new": "Antigonus the One-Eyed pulled his forces back out of Egypt once his men began to desert."
+  },
+  "305/2": {
+   "old": "Antigonus resolved to attack Rhodes.",
+   "new": "Antigonus the One-Eyed resolved to attack Rhodes."
+  },
+  "305/11": {
+   "old": "In a dream the goddess Athena appeared to Callicles and told the Rhodians to ask Ptolemy for help.",
+   "new": "In a dream the goddess Athena appeared to Callicles and told the Rhodians to ask Ptolemy, son of Lagus, for help."
+  },
+  "305/18": {
+   "old": "Antigonus tried to talk Rhodian exiles out of going home.",
+   "new": "Antigonus the One-Eyed tried to talk Rhodian exiles out of going home."
+  },
+  "305/21": {
+   "old": "The Rhodians beat back a further assault by Demetrius on land and sea, then received reinforcements from Ptolemy and Cnossus.",
+   "new": "The Rhodians beat back a further assault by Demetrius on land and sea, then received reinforcements from Ptolemy, son of Lagus, and Cnossus."
+  },
+  "305/22": {
+   "old": "Ptolemy declared himself king.",
+   "new": "Ptolemy, son of Lagus, declared himself king."
+  },
+  "304/5": {
+   "old": "Provisions sent by Ptolemy, Cassander and Lysimachus arrived at Rhodes.",
+   "new": "Provisions sent by Ptolemy, son of Lagus, Cassander and Lysimachus arrived at Rhodes."
+  },
+  "304/18": {
+   "old": "The Rhodians gave Ptolemy divine honours and the name Soter.",
+   "new": "The Rhodians gave Ptolemy, son of Lagus, divine honours and the name Soter."
+  },
+  "303/6": {
+   "old": "Ptolemy gave a dedicatory offering to Athena's temple at Lindus.",
+   "new": "Ptolemy, son of Lagus, gave a dedicatory offering to Athena's temple at Lindus."
+  },
+  "302/3": {
+   "old": "Cassander organised an alliance of the other kings against Antigonus.",
+   "new": "Cassander organised an alliance of the other kings against Antigonus the One-Eyed."
+  },
+  "302/12": {
+   "old": "Antigonus broke off the festivities at his new capital Antigoneia to march on Lysimachus.",
+   "new": "Antigonus the One-Eyed broke off the festivities at his new capital Antigoneia to march on Lysimachus."
+  },
+  "302/16": {
+   "old": "On hearing a mistaken report that Antigonus had beaten Lysimachus, Ptolemy pulled back from Sidon into Egypt.",
+   "new": "On hearing a mistaken report that Antigonus the One-Eyed had beaten Lysimachus, Ptolemy, son of Lagus, pulled back from Sidon into Egypt."
+  },
+  "302/17": {
+   "old": "Lysimachus fell back to a prepared position so as to hold out against Antigonus's advance.",
+   "new": "Lysimachus fell back to a prepared position so as to hold out against Antigonus the One-Eyed's advance."
+  },
+  "302/18": {
+   "old": "Lysimachus got his army away from Dorylaeum, and bad weather stopped Antigonus from chasing him.",
+   "new": "Lysimachus got his army away from Dorylaeum, and bad weather stopped Antigonus the One-Eyed from chasing him."
+  },
+  "302/19": {
+   "old": "Antigonus told Demetrius to come back to Asia, and Demetrius agreed a truce with Cassander.",
+   "new": "Antigonus the One-Eyed told Demetrius to come back to Asia, and Demetrius agreed a truce with Cassander."
+  },
+  "302/22": {
+   "old": "Antigonus had Mithridates of Cius executed at eighty-four on suspicion of treason.",
+   "new": "Antigonus the One-Eyed had Mithridates of Cius executed at eighty-four on suspicion of treason."
+  },
+  "302/23": {
+   "old": "Mithridates I got away from Antigonus to the fort at Cimiata and from there took over nearby land.",
+   "new": "Mithridates I got away from Antigonus the One-Eyed to the fort at Cimiata and from there took over nearby land."
+  },
+  "302/24": {
+   "old": "Lysimachus slaughtered part of the Autariatae so that they could not defect to Antigonus.",
+   "new": "Lysimachus slaughtered part of the Autariatae so that they could not defect to Antigonus the One-Eyed."
+  },
+  "301/8": {
+   "old": "Antigonus used Syrian papyrus to make rope for his ships.",
+   "new": "Antigonus the One-Eyed used Syrian papyrus to make rope for his ships."
+  },
+  "301/10": {
+   "old": "Antigonus had the sophist Theocritus executed.",
+   "new": "Antigonus the One-Eyed had the sophist Theocritus executed."
+  },
+  "301/11": {
+   "old": "Antigonus founded Smyrna, Nicaea and Alexandria Troas as new cities.",
+   "new": "Antigonus the One-Eyed founded Smyrna, Nicaea and Alexandria Troas as new cities."
+  },
+  "301/12": {
+   "old": "Demetrius and Antigonus argued over Demetrius's mistress Demo.",
+   "new": "Demetrius and Antigonus the One-Eyed argued over Demetrius's mistress Demo."
+  },
+  "301/14": {
+   "old": "Apelles painted a portrait of Antigonus in which the defective eye did not show.",
+   "new": "Apelles painted a portrait of Antigonus the One-Eyed in which the defective eye did not show."
+  },
+  "301/15": {
+   "old": "Antigonus's remarks were recorded, directed at Thrasyllus, Marsyas, Hermodotus, Bion, Aristodemus and various others.",
+   "new": "Antigonus the One-Eyed's remarks were recorded, directed at Thrasyllus, Marsyas, Hermodotus, Bion, Aristodemus and various others."
+  },
+  "301/18": {
+   "old": "Seleucus and Lysimachus overcame Antigonus at Ipsus, where he was slain.",
+   "new": "Seleucus and Lysimachus overcame Antigonus the One-Eyed at Ipsus, where he was slain."
+  },
+  "301/24": {
+   "old": "The remaining kings shared out what was left of Antigonus's empire.",
+   "new": "The remaining kings shared out what was left of Antigonus the One-Eyed's empire."
+  },
+  "301/27": {
+   "old": "Seleucus decided against opposing Ptolemy when Ptolemy gained mastery over Coele Syria and Palestine.",
+   "new": "Seleucus decided against opposing Ptolemy, son of Lagus, when Ptolemy gained mastery over Coele Syria and Palestine."
+  },
+  "301/28": {
+   "old": "Ptolemy took Jerusalem.",
+   "new": "Ptolemy, son of Lagus, took Jerusalem."
+  },
+  "300/11": {
+   "old": "Nicias declined to sell Ptolemy his painting, the Visit to the Dead.",
+   "new": "Nicias declined to sell Ptolemy, son of Lagus, his painting, the Visit to the Dead."
+  },
+  "299/3b": {
+   "old": "Lysimachus married Arsinoe, Ptolemy's daughter.",
+   "new": "Lysimachus married Arsinoe, daughter of Ptolemy, son of Lagus."
+  },
+  "298/5": {
+   "old": "Demetrius took a daughter of Ptolemy as his wife.",
+   "new": "Demetrius took a daughter of Ptolemy, son of Lagus, as his wife."
+  },
+  "298/8": {
+   "old": "Demetrius dispatched Pyrrhus to Ptolemy in the role of hostage.",
+   "new": "Demetrius dispatched Pyrrhus to Ptolemy, son of Lagus, in the role of hostage."
+  },
+  "297/20": {
+   "old": "Demetrius Phalereus left Greece and made his way to Ptolemy's court in Egypt.",
+   "new": "Demetrius Phalereus left Greece and made his way to the court of Ptolemy, son of Lagus, in Egypt."
+  },
+  "295/25": {
+   "old": "Ptolemy sent 150 ships hoping to lift Demetrius's blockade of Athens.",
+   "new": "Ptolemy, son of Lagus, sent 150 ships hoping to lift Demetrius's blockade of Athens."
+  },
+  "294/6": {
+   "old": "Antipater murdered his own mother, Thessalonice.",
+   "new": "Antipater, son of Cassander, murdered his own mother, Thessalonice."
+  },
+  "294/17": {
+   "old": "Lysimachus, Seleucus and Ptolemy formed an alliance directed at Demetrius.",
+   "new": "Lysimachus, Seleucus and Ptolemy, son of Lagus, formed an alliance directed at Demetrius."
+  },
+  "294/18": {
+   "old": "Pyrrhus stepped into Macedonia to back Alexander against Antipater, Alexander's brother.",
+   "new": "Pyrrhus stepped into Macedonia to back Alexander, son of Cassander, against Antipater, Alexander's brother."
+  },
+  "294/19": {
+   "old": "Demetrius murdered Alexander, drove out Antipater and took the Macedonian throne.",
+   "new": "Demetrius murdered Alexander, son of Cassander, drove out Antipater, son of Cassander, and took the Macedonian throne."
+  },
+  "293/8": {
+   "old": "Papirius told Carvilius that he meant to give battle at Aquilonia.",
+   "new": "Papirius Cursor, son of the elder Papirius, told Carvilius that he meant to give battle at Aquilonia."
+  },
+  "293/9": {
+   "old": "Papirius beat the Samnites at Aquilonia, and Carvilius took Cominium.",
+   "new": "Papirius Cursor, son of the elder Papirius, beat the Samnites at Aquilonia, and Carvilius took Cominium."
+  },
+  "292/2": {
+   "old": "Papirius held a triumph over the Samnites.",
+   "new": "Papirius Cursor, son of the elder Papirius, held a triumph over the Samnites."
+  },
+  "292/3": {
+   "old": "Papirius consecrated a temple of Quirinus and put up Rome's first sundial in it.",
+   "new": "Papirius Cursor, son of the elder Papirius, consecrated a temple of Quirinus and put up Rome's first sundial in it."
+  },
+  "292/4": {
+   "old": "Agathocles, son of Lysimachus, married Lysandra, daughter of Ptolemy.",
+   "new": "Agathocles, son of Lysimachus, married Lysandra, daughter of Ptolemy, son of Lagus."
+  },
+  "292/13": {
+   "old": "Fabius Gurges became known as a glutton.",
+   "new": "Fabius Gurges, son of Quintus Fabius, became known as a glutton."
+  },
+  "292/14": {
+   "old": "Fabius Gurges lost a fight with the Samnites, though his father spoke up for him against those who blamed him.",
+   "new": "Fabius Gurges, son of Quintus Fabius, lost a fight with the Samnites, though his father spoke up for him against those who blamed him."
+  },
+  "292/16": {
+   "old": "Fabius won a second fight against the Samnites, with his father's aid.",
+   "new": "Fabius Gurges, son of Quintus Fabius, won a second fight against the Samnites, with his father's aid."
+  },
+  "292/18": {
+   "old": "Fabius celebrated a triumph over the Samnites, and C.Pontius was put to death after it.",
+   "new": "Fabius Gurges, son of Quintus Fabius, celebrated a triumph over the Samnites, and C.Pontius was put to death after it."
+  },
+  "290/1": {
+   "old": "Apelles painted his \"Calumny\" as an answer to his enemies at Ptolemy's court.",
+   "new": "Apelles painted his \"Calumny\" as an answer to his enemies at the court of Ptolemy, son of Lagus."
+  },
+  "288/1": {
+   "old": "Ptolemy, Lysimachus and Pyrrhus joined together in an alliance directed at Demetrius.",
+   "new": "Ptolemy, son of Lagus, Lysimachus and Pyrrhus joined together in an alliance directed at Demetrius."
+  },
+  "285/17": {
+   "old": "Demetrius passed what he still held to Antigonus.",
+   "new": "Demetrius passed what he still held to Antigonus, son of Demetrius."
+  },
+  "285/17a": {
+   "old": "Xanthippus freed Elateia from Antigonus, with Lysimachus' assistance.",
+   "new": "Xanthippus freed Elateia from Antigonus, son of Demetrius, with Lysimachus' assistance."
+  },
+  "285/20": {
+   "old": "Straton of Lampsacus and Philetas of Cos taught Ptolemy II.",
+   "new": "Straton of Lampsacus and Philetas of Cos taught Ptolemy, son of Ptolemy."
+  },
+  "285/21": {
+   "old": "Ptolemy II was made joint ruler together with his father.",
+   "new": "Ptolemy, son of Ptolemy, was made joint ruler together with his father."
+  },
+  "282/1": {
+   "old": "The Athenians set up a statue honouring Ptolemy at Delphi.",
+   "new": "The Athenians set up a statue honouring Ptolemy, son of Lagus, at Delphi."
+  },
+  "282/3": {
+   "old": "Theodorus, sent as an envoy by Ptolemy, paid no heed to Lysimachus' threats against him.",
+   "new": "Theodorus, sent as an envoy by Ptolemy, son of Lagus, paid no heed to Lysimachus' threats against him."
+  },
+  "282/6": {
+   "old": "Ptolemy departed from the usual letter form when he wrote to Seleucus.",
+   "new": "Ptolemy, son of Lagus, departed from the usual letter form when he wrote to Seleucus."
+  },
+  "282/8": {
+   "old": "Ptolemy had a warship constructed with twelve rows of oars.",
+   "new": "Ptolemy, son of Lagus, had a warship constructed with twelve rows of oars."
+  },
+  "282/10": {
+   "old": "Demetrius convinced Ptolemy I to begin gathering books for a library.",
+   "new": "Demetrius of Phalerum convinced Ptolemy, son of Lagus, to begin gathering books for a library."
+  },
+  "282/14": {
+   "old": "Galetes, whom Ptolemy favoured, talked him into sparing some men who faced execution.",
+   "new": "Galetes, whom Ptolemy, son of Lagus, favoured, talked him into sparing some men who faced execution."
+  },
+  "282/15": {
+   "old": "Ptolemy chose not to punish a grammarian who had been rude to him.",
+   "new": "Ptolemy, son of Lagus, chose not to punish a grammarian who had been rude to him."
+  },
+  "282/16": {
+   "old": "At a public spectacle Ptolemy exhibited a camel beside a man of two colours.",
+   "new": "At a public spectacle Ptolemy, son of Lagus, exhibited a camel beside a man of two colours."
+  },
+  "282/20": {
+   "old": "Ptolemy I died and Ptolemy II succeeded him.",
+   "new": "Ptolemy, son of Lagus, died and Ptolemy, son of Ptolemy, succeeded him."
+  },
+  "282/20a": {
+   "old": "Ptolemy travelled to Mendes to hold a festival marking his accession.",
+   "new": "Ptolemy, son of Ptolemy, travelled to Mendes to hold a festival marking his accession."
+  },
+  "282/21": {
+   "old": "Ptolemy II had Demetrius Phalereus arrested.",
+   "new": "Ptolemy, son of Ptolemy, had Demetrius Phalereus arrested."
+  },
+  "282/22": {
+   "old": "Demetrius Poliorcetes had enormous warships built, some with as many as fifteen rows of oars.",
+   "new": "Demetrius had enormous warships built, some with as many as fifteen rows of oars."
+  },
+  "282/24": {
+   "old": "Demetrius Poliorcetes died.",
+   "new": "Demetrius died."
+  },
+  "282/38": {
+   "old": "Antigonus seized Munychia and strengthened its defences.",
+   "new": "Antigonus, son of Demetrius, seized Munychia and strengthened its defences."
+  },
+  "281/4": {
+   "old": "Sotades wrote verses lampooning both Lysimachus and Ptolemy Philadelphus.",
+   "new": "Sotades wrote verses lampooning both Lysimachus and Ptolemy, son of Ptolemy."
+  },
+  "281/42": {
+   "old": "Ptolemy II set Jewish slaves free.",
+   "new": "Ptolemy, son of Ptolemy, set Jewish slaves free."
+  },
+  "280/3": {
+   "old": "Ptolemy II gave leave for the Jewish scriptures to be rendered into Greek and sent presents to the high priest Eleazar.",
+   "new": "Ptolemy, son of Ptolemy, gave leave for the Jewish scriptures to be rendered into Greek and sent presents to the high priest Eleazar."
+  },
+  "280/4": {
+   "old": "Eleazar dispatched seventy Jewish scholars to help Ptolemy, who gave a banquet for them.",
+   "new": "Eleazar dispatched seventy Jewish scholars to help Ptolemy, son of Ptolemy, who gave a banquet for them."
+  },
+  "280/21": {
+   "old": "Ptolemy and four others, among them Polycleitus and Philocles, made dedications at Apollo's sanctuary on Delos.",
+   "new": "Ptolemy, son of Ptolemy, and four others, among them Polycleitus and Philocles, made dedications at Apollo's sanctuary on Delos."
+  },
+  "279/1": {
+   "old": "Ptolemy Philadelphus attended the opening ceremony for a temple at Pithom.",
+   "new": "Ptolemy, son of Ptolemy, attended the opening ceremony for a temple at Pithom."
+  },
+  "279/16": {
+   "old": "Ptolemy punished Zoilus for speaking out against the poetry of Homer.",
+   "new": "Ptolemy, son of Ptolemy, punished Zoilus for speaking out against the poetry of Homer."
+  },
+  "279/28": {
+   "old": "Antiochus and Antigonus went to war.",
+   "new": "Antiochus and Antigonus, son of Demetrius, went to war."
+  },
+  "279/30": {
+   "old": "Philocles took Caunus on Ptolemy's behalf.",
+   "new": "Philocles took Caunus on behalf of Ptolemy, son of Ptolemy."
+  },
+  "279/31": {
+   "old": "Sosthenes drove Antipater out and named himself the Macedonians' general, though he declined the royal title.",
+   "new": "Sosthenes drove Antipater, Cassander's nephew, out and named himself the Macedonians' general, though he declined the royal title."
+  },
+  "278/14": {
+   "old": "Ptolemy I and Berenice were declared gods, and the Ptolemaeeia was celebrated for the first time.",
+   "new": "Ptolemy, son of Lagus, and Berenice were declared gods, and the Ptolemaeeia was celebrated for the first time."
+  },
+  "278/15": {
+   "old": "Ptolemy II presented some land to Miletus.",
+   "new": "Ptolemy, son of Ptolemy, presented some land to Miletus."
+  },
+  "278/16": {
+   "old": "The Athenians celebrated the Panathenaea, aided by Ptolemy II.",
+   "new": "The Athenians celebrated the Panathenaea, aided by Ptolemy, son of Ptolemy."
+  },
+  "278/26": {
+   "old": "Antiochus and Antigonus Gonatas made peace.",
+   "new": "Antiochus and Antigonus, son of Demetrius, made peace."
+  },
+  "277/9": {
+   "old": "Antigonus and the Gauls held talks.",
+   "new": "Antigonus, son of Demetrius, and the Gauls held talks."
+  },
+  "277/10": {
+   "old": "Antigonus Gonatas overcame the Gauls near Lysimacheia.",
+   "new": "Antigonus, son of Demetrius, overcame the Gauls near Lysimacheia."
+  },
+  "277/15": {
+   "old": "Antigonus Gonatas beat Antipater and so became king of Macedonia.",
+   "new": "Antigonus, son of Demetrius, beat Antipater, Cassander's nephew, and so became king of Macedonia."
+  },
+  "277/16": {
+   "old": "Antigonus began a siege of Cassandreia.",
+   "new": "Antigonus, son of Demetrius, began a siege of Cassandreia."
+  },
+  "276/5a": {
+   "old": "Arsinoe, a daughter of Lysimachus, was accused of conspiring against Ptolemy and sent into exile at Coptus.",
+   "new": "Arsinoe, a daughter of Lysimachus, was accused of conspiring against Ptolemy, son of Ptolemy, and sent into exile at Coptus."
+  },
+  "276/8": {
+   "old": "Zenon sent Persaeus to Antigonus's court to act as his representative.",
+   "new": "Zenon sent Persaeus to the court of Antigonus, son of Demetrius, to act as his representative."
+  },
+  "276/9": {
+   "old": "Antigonus invited the poets Alexander of Aetolia and Aratus of Soli to Macedonia when he married Phila.",
+   "new": "Antigonus, son of Demetrius, invited the poets Alexander of Aetolia and Aratus of Soli to Macedonia when he married Phila."
+  },
+  "276/10": {
+   "old": "Ptolemy II sent an expedition into Ethiopia.",
+   "new": "Ptolemy, son of Ptolemy, sent an expedition into Ethiopia."
+  },
+  "276/15": {
+   "old": "Antigonus took Cassandreia, and Apollodorus died.",
+   "new": "Antigonus, son of Demetrius, took Cassandreia, and Apollodorus died."
+  },
+  "275/1": {
+   "old": "Fabius Gurges celebrated a triumph after defeating the Bruttii, Lucanians and Samnites.",
+   "new": "Fabius Gurges, son of Quintus Fabius, celebrated a triumph after defeating the Bruttii, Lucanians and Samnites."
+  },
+  "275/5": {
+   "old": "Ptolemy II married his sister Arsinoe.",
+   "new": "Ptolemy, son of Ptolemy, married his sister Arsinoe."
+  },
+  "275/7": {
+   "old": "Sotades the poet was punished, either by jailing or by drowning, for mocking Ptolemy II and Arsinoe.",
+   "new": "Sotades the poet was punished, either by jailing or by drowning, for mocking Ptolemy, son of Ptolemy, and Arsinoe."
+  },
+  "275/14": {
+   "old": "Pyrrhus requested help from Antigonus to keep fighting in Italy.",
+   "new": "Pyrrhus requested help from Antigonus, son of Demetrius, to keep fighting in Italy."
+  },
+  "274/7": {
+   "old": "Demochares encouraged Zenon to profit from his friendly relations with Antigonus.",
+   "new": "Demochares encouraged Zenon to profit from his friendly relations with Antigonus, son of Demetrius."
+  },
+  "274/16": {
+   "old": "Ptolemy led an armed expedition, possibly to Palestine.",
+   "new": "Ptolemy, son of Ptolemy, led an armed expedition, possibly to Palestine."
+  },
+  "274/18": {
+   "old": "Pyrrhus beat Antigonus and brought the Macedonian army over to his side.",
+   "new": "Pyrrhus beat Antigonus, son of Demetrius, and brought the Macedonian army over to his side."
+  },
+  "274/21a": {
+   "old": "Ptolemy and Arsinoe toured the Nile Delta and talked over how to protect Egypt.",
+   "new": "Ptolemy, son of Ptolemy, and Arsinoe toured the Nile Delta and talked over how to protect Egypt."
+  },
+  "273/1": {
+   "old": "Ptolemy's fleet struck back at territory belonging to Antiochus.",
+   "new": "The fleet of Ptolemy, son of Ptolemy, struck back at territory belonging to Antiochus."
+  },
+  "273/4": {
+   "old": "In a second battle, Pyrrhus's son Ptolemy beat Antigonus.",
+   "new": "In a second battle, Pyrrhus's son Ptolemy beat Antigonus, son of Demetrius."
+  },
+  "272/14": {
+   "old": "Papirius occupied part of Bruttium and took Tarentum.",
+   "new": "Papirius Cursor, son of the elder Papirius, occupied part of Bruttium and took Tarentum."
+  },
+  "272/28": {
+   "old": "Antigonus took charge of some Peloponnesian cities.",
+   "new": "Antigonus, son of Demetrius, took charge of some Peloponnesian cities."
+  },
+  "272/31": {
+   "old": "Carvilius and Papirius each celebrated a triumph, for victories over the Tarentines, Bruttii, Lucanians and perhaps the Samnites.",
+   "new": "Carvilius and Papirius Cursor, son of the elder Papirius, each celebrated a triumph, for victories over the Tarentines, Bruttii, Lucanians and perhaps the Samnites."
+  },
+  "323/65": {
+   "old": "Roxane bore a son, who was named Alexander IV.",
+   "new": "Roxane bore a son, who was named Alexander."
+  },
+  "317/12": {
+   "old": "Alexander IV's reign started.",
+   "new": "The reign of the boy king Alexander, son of Alexander, started."
+  },
+  "319/5": {
+   "old": "Antigonus Gonatas, son of Demetrius, was born.",
+   "new": "Antigonus, son of Demetrius, was born."
+  },
+  "281/26": {
+   "old": "Seleucus agreed a friendship treaty with Ptolemy, possibly Ptolemy II.",
+   "new": "Seleucus agreed a friendship treaty with Ptolemy, probably Ptolemy, son of Ptolemy."
+  },
+  "282/7": {
+   "old": "Demetrius Phalereus assisted Ptolemy in drafting laws.",
+   "new": "Demetrius Phalereus assisted Ptolemy, king of Egypt, in drafting laws."
+  },
+  "282/11": {
+   "old": "Menedemus went as envoy to Ptolemy.",
+   "new": "Menedemus went as envoy to Ptolemy, king of Egypt."
+  }
+ },
+ "dropped": [
+  "276/4a"
+ ]
+}

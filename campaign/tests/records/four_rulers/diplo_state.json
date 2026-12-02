@@ -1,0 +1,1037 @@
+{
+ "proposals": [
+  {
+   "id": "pr1",
+   "id_n": 1,
+   "type": "peace",
+   "frm": "rom_carthage",
+   "to": "rom_rome",
+   "turn_made": 3,
+   "seen": 0,
+   "status": "declined",
+   "answered_turn": 4,
+   "answered_by": "model",
+   "message": "Carthage offers you peace.",
+   "why_private": "Rome has won at Velathri, and we are already at war with the Gaetuli, making further conflict with Rome unwise. We must secure our own holdings while the situation stabilizes.",
+   "reason": null
+  },
+  {
+   "id": "pr2",
+   "id_n": 2,
+   "type": "peace",
+   "frm": "rom_carthage",
+   "to": "rom_rome",
+   "turn_made": 6,
+   "seen": 0,
+   "status": "declined",
+   "answered_turn": 7,
+   "answered_by": "model",
+   "message": "Carthage offers you peace.",
+   "why_private": "Rome won at Ariminum, and I must not risk the city when the Gaetuli are still a threat. A bold stroke is needed, but not when the enemy is too strong.",
+   "reason": null
+  },
+  {
+   "id": "pr3",
+   "id_n": 3,
+   "type": "peace",
+   "frm": "rom_carthage",
+   "to": "rom_rome",
+   "turn_made": 9,
+   "seen": 0,
+   "status": "declined",
+   "answered_turn": 10,
+   "answered_by": "model",
+   "message": "Carthage offers you peace.",
+   "why_private": "Rome is the greatest danger, and a treaty serves Carthage while it serves, so I will watch them closely.",
+   "reason": null
+  },
+  {
+   "id": "pr4",
+   "id_n": 4,
+   "type": "peace",
+   "frm": "rom_carthage",
+   "to": "rom_rome",
+   "turn_made": 13,
+   "seen": 1,
+   "status": "declined",
+   "answered_turn": 15,
+   "answered_by": "model",
+   "message": "Carthage offers you peace.",
+   "why_private": "We won a battle against Rome last year, and I regard him as neutral, so further conflict serves no purpose now.",
+   "reason": null
+  },
+  {
+   "id": "pr5",
+   "id_n": 5,
+   "type": "peace",
+   "frm": "rom_epirus",
+   "to": "rom_macedon",
+   "turn_made": 21,
+   "seen": 0,
+   "status": "declined",
+   "answered_turn": 22,
+   "answered_by": "model",
+   "message": "Epirus offers you peace.",
+   "why_private": "I see no glory in a war I cannot reach or win, and a bold gamble is better than waiting for a sure peace.",
+   "reason": null
+  }
+ ],
+ "next_id": 6,
+ "rel": {
+  "rom_carthage>rom_rome": -0.123,
+  "rom_epirus>rom_macedon": -4.0
+ },
+ "truce_until": {
+  "rom_macedon|rom_tylis": 4,
+  "rom_epirus|rom_sparta": 4,
+  "rom_carthage|rom_turdetani": 5
+ },
+ "treaties": {},
+ "refused_until": {
+  "peace|rom_carthage>rom_rome": 17,
+  "peace|rom_epirus>rom_macedon": 24
+ },
+ "breaks": [],
+ "pariah_until": {},
+ "war_seen": {
+  "rom_etruscan|rom_rome": 1,
+  "rom_carthage|rom_turdetani": 1,
+  "rom_macedon|rom_tylis": 1,
+  "rom_epirus|rom_sparta": 1,
+  "rom_carthage|rom_rome": 2,
+  "rom_carthage|rom_gaetuli": 3,
+  "rom_epirus|rom_macedon": 3,
+  "rom_ardiaei|rom_macedon": 5,
+  "rom_athens|rom_epirus": 5,
+  "rom_rome|rom_slave": 21,
+  "rom_carthage|rom_slave": 21,
+  "rom_macedon|rom_slave": 21,
+  "rom_epirus|rom_slave": 21
+ },
+ "done": [
+  "1.rom_rome",
+  "1.rom_carthage",
+  "1.rom_macedon",
+  "1.rom_epirus",
+  "2.rom_rome",
+  "2.rom_carthage",
+  "2.rom_macedon",
+  "2.rom_epirus",
+  "3.rom_rome",
+  "3.rom_carthage",
+  "3.rom_macedon",
+  "3.rom_epirus",
+  "4.rom_rome",
+  "4.rom_carthage",
+  "4.rom_macedon",
+  "4.rom_epirus",
+  "5.rom_rome",
+  "5.rom_carthage",
+  "5.rom_macedon",
+  "5.rom_epirus",
+  "6.rom_rome",
+  "6.rom_carthage",
+  "6.rom_macedon",
+  "6.rom_epirus",
+  "7.rom_rome",
+  "7.rom_carthage",
+  "7.rom_macedon",
+  "7.rom_epirus",
+  "8.rom_rome",
+  "8.rom_carthage",
+  "8.rom_macedon",
+  "8.rom_epirus",
+  "9.rom_rome",
+  "9.rom_carthage",
+  "9.rom_macedon",
+  "9.rom_epirus",
+  "10.rom_rome",
+  "10.rom_carthage",
+  "10.rom_macedon",
+  "10.rom_epirus",
+  "11.rom_rome",
+  "11.rom_carthage",
+  "11.rom_macedon",
+  "11.rom_epirus",
+  "12.rom_rome",
+  "12.rom_carthage",
+  "12.rom_macedon",
+  "12.rom_epirus",
+  "13.rom_rome",
+  "13.rom_carthage",
+  "13.rom_macedon",
+  "13.rom_epirus",
+  "14.rom_rome",
+  "14.rom_carthage",
+  "14.rom_macedon",
+  "14.rom_epirus",
+  "15.rom_rome",
+  "15.rom_carthage",
+  "15.rom_macedon",
+  "15.rom_epirus",
+  "16.rom_rome",
+  "16.rom_carthage",
+  "16.rom_macedon",
+  "16.rom_epirus",
+  "17.rom_rome",
+  "17.rom_carthage",
+  "17.rom_macedon",
+  "17.rom_epirus",
+  "18.rom_rome",
+  "18.rom_carthage",
+  "18.rom_macedon",
+  "18.rom_epirus",
+  "19.rom_rome",
+  "19.rom_carthage",
+  "19.rom_macedon",
+  "19.rom_epirus",
+  "20.rom_rome",
+  "20.rom_carthage",
+  "20.rom_macedon",
+  "20.rom_epirus",
+  "21.rom_rome",
+  "21.rom_carthage",
+  "21.rom_macedon",
+  "21.rom_epirus",
+  "22.rom_rome",
+  "22.rom_carthage",
+  "22.rom_macedon",
+  "22.rom_epirus",
+  "23.rom_rome",
+  "23.rom_carthage",
+  "23.rom_macedon",
+  "24.rom_rome",
+  "24.rom_carthage",
+  "24.rom_macedon",
+  "25.rom_rome",
+  "25.rom_carthage",
+  "25.rom_macedon"
+ ],
+ "started": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25
+ ],
+ "misc": {
+  "skips": {
+   "rom_rome": 0,
+   "rom_carthage": 0,
+   "rom_macedon": 0,
+   "rom_epirus": 0
+  },
+  "asked": {
+   "rom_rome": 25,
+   "rom_carthage": 25,
+   "rom_macedon": 25,
+   "rom_epirus": 22
+  },
+  "wake_next": {},
+  "fails": {
+   "rom_rome": 0,
+   "rom_carthage": 0,
+   "rom_macedon": 0,
+   "rom_epirus": 0
+  },
+  "code_only_until": {},
+  "last_msg": {
+   "rom_carthage": "Carthage offers you peace.",
+   "rom_epirus": "Epirus offers you peace."
+  },
+  "leaders": {
+   "rom_rome": {
+    "key": "names_name_2147319544",
+    "label": "Septimus"
+   },
+   "rom_carthage": {
+    "key": "names_name_2147331980",
+    "label": "Hannibal"
+   },
+   "rom_macedon": {
+    "key": "names_name_2147319738",
+    "label": "Demetrius"
+   },
+   "rom_epirus": {
+    "key": "names_name_2147340669",
+    "label": "Davos"
+   }
+  },
+  "wc_done": [
+   "5.rom_epirus.names_name_2147319706",
+   "9.rom_macedon.names_name_2147319738",
+   "13.rom_rome.names_name_2147319544",
+   "21.rom_epirus.names_name_2147340669"
+  ],
+  "standing": {
+   "rom_rome": {
+    "verb": "guard",
+    "region": "rom_italia_latium",
+    "turn": 25,
+    "owner": null,
+    "army": null
+   },
+   "rom_macedon": {
+    "verb": "take",
+    "region": "rom_thracia_thracia",
+    "turn": 25,
+    "owner": "rom_tylis",
+    "army": 886,
+    "tile": [
+     451,
+     367
+    ]
+   }
+  },
+  "mind": {
+   "reports": [
+    {
+     "turn": 1,
+     "region": "rom_italia_etruria",
+     "side": "rom_rome",
+     "enemy": "rom_etruscan",
+     "result": "won"
+    },
+    {
+     "turn": 4,
+     "region": "rom_hellas_attiki",
+     "side": "rom_epirus",
+     "enemy": "rom_athens",
+     "result": "lost"
+    },
+    {
+     "turn": 5,
+     "region": "rom_macedonia_thessalia",
+     "side": "rom_epirus",
+     "enemy": "rom_macedon",
+     "result": "won"
+    },
+    {
+     "turn": 5,
+     "region": "rom_macedonia_thessalia",
+     "side": "rom_epirus",
+     "enemy": "rom_athens",
+     "result": "lost"
+    },
+    {
+     "turn": 5,
+     "region": "rom_macedonia_thessalia",
+     "side": "rom_macedon",
+     "enemy": "rom_epirus",
+     "result": "lost"
+    },
+    {
+     "turn": 5,
+     "region": "rom_italia_picenum",
+     "side": "rom_rome",
+     "enemy": "rom_etruscan",
+     "result": "won"
+    },
+    {
+     "turn": 8,
+     "region": "rom_thracia_byzantion",
+     "side": "rom_macedon",
+     "enemy": "rom_tylis",
+     "result": "lost"
+    },
+    {
+     "turn": 8,
+     "region": "?",
+     "side": "rom_macedon",
+     "enemy": "rom_tylis",
+     "result": "won"
+    },
+    {
+     "turn": 8,
+     "region": "rom_thracia_thracia",
+     "side": "rom_macedon",
+     "enemy": "rom_tylis",
+     "result": "lost"
+    },
+    {
+     "turn": 10,
+     "region": "?",
+     "side": "rom_rome",
+     "enemy": "rom_etruscan",
+     "result": "won"
+    },
+    {
+     "turn": 11,
+     "region": "rom_corsica_et_sardinia_sardinia",
+     "side": "rom_carthage",
+     "enemy": "rom_rome",
+     "result": "won"
+    },
+    {
+     "turn": 11,
+     "region": "?",
+     "side": "rom_carthage",
+     "enemy": "rom_rome",
+     "result": "won"
+    },
+    {
+     "turn": 11,
+     "region": "?",
+     "side": "rom_macedon",
+     "enemy": "rom_ardiaei",
+     "result": "won"
+    },
+    {
+     "turn": 11,
+     "region": "rom_corsica_et_sardinia_sardinia",
+     "side": "rom_rome",
+     "enemy": "rom_carthage",
+     "result": "lost"
+    },
+    {
+     "turn": 11,
+     "region": "?",
+     "side": "rom_rome",
+     "enemy": "rom_carthage",
+     "result": "lost"
+    },
+    {
+     "turn": 12,
+     "region": "rom_corsica_et_sardinia_sardinia",
+     "side": "rom_carthage",
+     "enemy": "rom_rome",
+     "result": "won"
+    },
+    {
+     "turn": 12,
+     "region": "rom_corsica_et_sardinia_sardinia",
+     "side": "rom_rome",
+     "enemy": "rom_carthage",
+     "result": "lost"
+    },
+    {
+     "turn": 13,
+     "region": "rom_magna_graecia_bruttium",
+     "side": "rom_carthage",
+     "enemy": "rom_rome",
+     "result": "lost"
+    },
+    {
+     "turn": 13,
+     "region": "rom_macedonia_makedonia",
+     "side": "rom_epirus",
+     "enemy": "rom_athens",
+     "result": "lost"
+    },
+    {
+     "turn": 13,
+     "region": "rom_magna_graecia_bruttium",
+     "side": "rom_rome",
+     "enemy": "rom_carthage",
+     "result": "won"
+    },
+    {
+     "turn": 14,
+     "region": "rom_magna_graecia_bruttium",
+     "side": "rom_carthage",
+     "enemy": "rom_rome",
+     "result": "lost"
+    },
+    {
+     "turn": 14,
+     "region": "rom_macedonia_makedonia",
+     "side": "rom_epirus",
+     "enemy": "rom_macedon",
+     "result": "lost"
+    },
+    {
+     "turn": 14,
+     "region": "rom_macedonia_makedonia",
+     "side": "rom_macedon",
+     "enemy": "rom_epirus",
+     "result": "won"
+    },
+    {
+     "turn": 14,
+     "region": "rom_magna_graecia_bruttium",
+     "side": "rom_rome",
+     "enemy": "rom_carthage",
+     "result": "won"
+    },
+    {
+     "turn": 15,
+     "region": "rom_macedonia_thessalia",
+     "side": "rom_epirus",
+     "enemy": "rom_athens",
+     "result": "won"
+    },
+    {
+     "turn": 15,
+     "region": "rom_macedonia_makedonia",
+     "side": "rom_macedon",
+     "enemy": "rom_ardiaei",
+     "result": "won"
+    },
+    {
+     "turn": 15,
+     "region": "rom_macedonia_epeiros",
+     "side": "rom_macedon",
+     "enemy": "rom_ardiaei",
+     "result": "won"
+    },
+    {
+     "turn": 16,
+     "region": "rom_macedonia_epeiros",
+     "side": "rom_epirus",
+     "enemy": "rom_athens",
+     "result": "lost"
+    },
+    {
+     "turn": 16,
+     "region": "?",
+     "side": "rom_macedon",
+     "enemy": "rom_tylis",
+     "result": "won"
+    },
+    {
+     "turn": 16,
+     "region": "rom_thracia_byzantion",
+     "side": "rom_macedon",
+     "enemy": "rom_tylis",
+     "result": "won"
+    },
+    {
+     "turn": 16,
+     "region": "rom_thracia_thracia",
+     "side": "rom_macedon",
+     "enemy": "rom_tylis",
+     "result": "lost"
+    },
+    {
+     "turn": 18,
+     "region": "?",
+     "side": "rom_carthage",
+     "enemy": "rom_rome",
+     "result": "won"
+    },
+    {
+     "turn": 18,
+     "region": "?",
+     "side": "rom_epirus",
+     "enemy": "rom_athens",
+     "result": "lost"
+    },
+    {
+     "turn": 18,
+     "region": "?",
+     "side": "rom_rome",
+     "enemy": "rom_carthage",
+     "result": "lost"
+    },
+    {
+     "turn": 19,
+     "region": "?",
+     "side": "rom_carthage",
+     "enemy": "rom_rome",
+     "result": "won"
+    },
+    {
+     "turn": 19,
+     "region": "rom_macedonia_makedonia",
+     "side": "rom_epirus",
+     "enemy": "rom_macedon",
+     "result": "won"
+    },
+    {
+     "turn": 19,
+     "region": "rom_macedonia_makedonia",
+     "side": "rom_epirus",
+     "enemy": "rom_athens",
+     "result": "lost"
+    },
+    {
+     "turn": 19,
+     "region": "rom_thracia_thracia",
+     "side": "rom_macedon",
+     "enemy": "rom_tylis",
+     "result": "won"
+    },
+    {
+     "turn": 19,
+     "region": "rom_macedonia_makedonia",
+     "side": "rom_macedon",
+     "enemy": "rom_epirus",
+     "result": "lost"
+    },
+    {
+     "turn": 19,
+     "region": "?",
+     "side": "rom_macedon",
+     "enemy": "?",
+     "result": "won"
+    },
+    {
+     "turn": 19,
+     "region": "rom_thracia_byzantion",
+     "side": "rom_macedon",
+     "enemy": "rom_tylis",
+     "result": "lost"
+    },
+    {
+     "turn": 19,
+     "region": "?",
+     "side": "rom_rome",
+     "enemy": "rom_carthage",
+     "result": "lost"
+    },
+    {
+     "turn": 20,
+     "region": "rom_italia_picenum",
+     "side": "rom_carthage",
+     "enemy": "rom_rome",
+     "result": "won"
+    },
+    {
+     "turn": 20,
+     "region": "rom_macedonia_thessalia",
+     "side": "rom_epirus",
+     "enemy": "rom_athens",
+     "result": "lost"
+    },
+    {
+     "turn": 20,
+     "region": "rom_italia_picenum",
+     "side": "rom_rome",
+     "enemy": "rom_carthage",
+     "result": "lost"
+    },
+    {
+     "turn": 21,
+     "region": "rom_macedonia_thessalia",
+     "side": "rom_epirus",
+     "enemy": "rom_athens",
+     "result": "lost"
+    },
+    {
+     "turn": 22,
+     "region": "rom_italia_etruria",
+     "side": "rom_carthage",
+     "enemy": "rom_rome",
+     "result": "won"
+    },
+    {
+     "turn": 22,
+     "region": "rom_corsica_et_sardinia_sardinia",
+     "side": "rom_carthage",
+     "enemy": "rom_rome",
+     "result": "lost"
+    },
+    {
+     "turn": 22,
+     "region": "?",
+     "side": "rom_epirus",
+     "enemy": "rom_athens",
+     "result": "lost"
+    },
+    {
+     "turn": 22,
+     "region": "rom_italia_etruria",
+     "side": "rom_rome",
+     "enemy": "rom_carthage",
+     "result": "lost"
+    },
+    {
+     "turn": 22,
+     "region": "rom_corsica_et_sardinia_sardinia",
+     "side": "rom_rome",
+     "enemy": "rom_carthage",
+     "result": "won"
+    },
+    {
+     "turn": 23,
+     "region": "?",
+     "side": "rom_carthage",
+     "enemy": "rom_rome",
+     "result": "lost"
+    },
+    {
+     "turn": 23,
+     "region": "?",
+     "side": "rom_epirus",
+     "enemy": "rom_athens",
+     "result": "lost"
+    },
+    {
+     "turn": 23,
+     "region": "rom_thracia_thracia",
+     "side": "rom_macedon",
+     "enemy": "rom_tylis",
+     "result": "lost"
+    },
+    {
+     "turn": 23,
+     "region": "?",
+     "side": "rom_macedon",
+     "enemy": "rom_ardiaei",
+     "result": "lost"
+    },
+    {
+     "turn": 23,
+     "region": "?",
+     "side": "rom_rome",
+     "enemy": "rom_carthage",
+     "result": "won"
+    },
+    {
+     "turn": 24,
+     "region": "rom_italia_picenum",
+     "side": "rom_carthage",
+     "enemy": "rom_rome",
+     "result": "won"
+    },
+    {
+     "turn": 24,
+     "region": "?",
+     "side": "rom_epirus",
+     "enemy": "rom_athens",
+     "result": "lost"
+    },
+    {
+     "turn": 24,
+     "region": "rom_italia_picenum",
+     "side": "rom_rome",
+     "enemy": "rom_carthage",
+     "result": "lost"
+    }
+   ],
+   "seen": [
+    "1.rom_carthage",
+    "1.rom_epirus",
+    "1.rom_macedon",
+    "1.rom_rome",
+    "2.rom_carthage",
+    "2.rom_epirus",
+    "2.rom_macedon",
+    "2.rom_rome",
+    "3.rom_carthage",
+    "3.rom_epirus",
+    "3.rom_macedon",
+    "3.rom_rome",
+    "4.rom_carthage",
+    "4.rom_epirus",
+    "4.rom_macedon",
+    "4.rom_rome",
+    "5.rom_carthage",
+    "5.rom_epirus",
+    "5.rom_macedon",
+    "5.rom_rome",
+    "6.rom_carthage",
+    "6.rom_epirus",
+    "6.rom_macedon",
+    "6.rom_rome",
+    "7.rom_carthage",
+    "7.rom_epirus",
+    "7.rom_macedon",
+    "7.rom_rome",
+    "8.rom_carthage",
+    "8.rom_epirus",
+    "8.rom_macedon",
+    "8.rom_rome",
+    "9.rom_carthage",
+    "9.rom_epirus",
+    "9.rom_macedon",
+    "9.rom_rome",
+    "10.rom_carthage",
+    "10.rom_epirus",
+    "10.rom_macedon",
+    "10.rom_rome",
+    "11.rom_carthage",
+    "11.rom_epirus",
+    "11.rom_macedon",
+    "11.rom_rome",
+    "12.rom_carthage",
+    "12.rom_epirus",
+    "12.rom_macedon",
+    "12.rom_rome",
+    "13.rom_carthage",
+    "13.rom_epirus",
+    "13.rom_macedon",
+    "13.rom_rome",
+    "14.rom_carthage",
+    "14.rom_epirus",
+    "14.rom_macedon",
+    "14.rom_rome",
+    "15.rom_carthage",
+    "15.rom_epirus",
+    "15.rom_macedon",
+    "15.rom_rome",
+    "16.rom_carthage",
+    "16.rom_epirus",
+    "16.rom_macedon",
+    "16.rom_rome",
+    "17.rom_carthage",
+    "17.rom_epirus",
+    "17.rom_macedon",
+    "17.rom_rome",
+    "18.rom_carthage",
+    "18.rom_epirus",
+    "18.rom_macedon",
+    "18.rom_rome",
+    "19.rom_carthage",
+    "19.rom_epirus",
+    "19.rom_macedon",
+    "19.rom_rome",
+    "20.rom_carthage",
+    "20.rom_epirus",
+    "20.rom_macedon",
+    "20.rom_rome",
+    "21.rom_carthage",
+    "21.rom_epirus",
+    "21.rom_macedon",
+    "21.rom_rome",
+    "22.rom_carthage",
+    "22.rom_epirus",
+    "22.rom_macedon",
+    "22.rom_rome",
+    "23.rom_carthage",
+    "23.rom_epirus",
+    "23.rom_macedon",
+    "23.rom_rome",
+    "24.rom_carthage",
+    "24.rom_epirus",
+    "24.rom_macedon",
+    "24.rom_rome",
+    "25.rom_carthage",
+    "25.rom_epirus",
+    "25.rom_macedon",
+    "25.rom_rome"
+   ],
+   "told": {
+    "rom_rome": {
+     "4|rom_hellas_attiki|rom_athens|rom_epirus": 5,
+     "5|rom_macedonia_thessalia|rom_athens|rom_epirus": 6,
+     "5|rom_macedonia_thessalia|rom_epirus|rom_macedon": 6,
+     "8|rom_thracia_byzantion|rom_macedon|rom_tylis": 10,
+     "8|rom_thracia_thracia|rom_macedon|rom_tylis": 10,
+     "13|rom_macedonia_makedonia|rom_athens|rom_epirus": 15,
+     "14|rom_macedonia_makedonia|rom_epirus|rom_macedon": 15,
+     "15|rom_macedonia_epeiros|rom_ardiaei|rom_macedon": 16,
+     "15|rom_macedonia_makedonia|rom_ardiaei|rom_macedon": 16,
+     "15|rom_macedonia_thessalia|rom_athens|rom_epirus": 17,
+     "16|rom_thracia_byzantion|rom_macedon|rom_tylis": 17,
+     "16|rom_thracia_thracia|rom_macedon|rom_tylis": 17,
+     "16|rom_macedonia_epeiros|rom_athens|rom_epirus": 18,
+     "19|rom_macedonia_makedonia|rom_athens|rom_epirus": 20,
+     "19|rom_thracia_thracia|rom_macedon|rom_tylis": 20,
+     "19|rom_macedonia_makedonia|rom_epirus|rom_macedon": 21,
+     "19|rom_thracia_byzantion|rom_macedon|rom_tylis": 21,
+     "20|rom_macedonia_thessalia|rom_athens|rom_epirus": 22,
+     "21|rom_macedonia_thessalia|rom_athens|rom_epirus": 22,
+     "23|rom_thracia_thracia|rom_macedon|rom_tylis": 25
+    },
+    "rom_carthage": {
+     "1|rom_italia_etruria|rom_etruscan|rom_rome": 3,
+     "4|rom_hellas_attiki|rom_athens|rom_epirus": 6,
+     "5|rom_italia_picenum|rom_etruscan|rom_rome": 6,
+     "5|rom_macedonia_thessalia|rom_athens|rom_epirus": 6,
+     "5|rom_macedonia_thessalia|rom_epirus|rom_macedon": 7,
+     "8|rom_thracia_thracia|rom_macedon|rom_tylis": 9,
+     "8|rom_thracia_byzantion|rom_macedon|rom_tylis": 10,
+     "13|rom_macedonia_makedonia|rom_athens|rom_epirus": 15,
+     "14|rom_macedonia_makedonia|rom_epirus|rom_macedon": 15,
+     "15|rom_macedonia_epeiros|rom_ardiaei|rom_macedon": 16,
+     "15|rom_macedonia_makedonia|rom_ardiaei|rom_macedon": 16,
+     "15|rom_macedonia_thessalia|rom_athens|rom_epirus": 16,
+     "16|rom_thracia_byzantion|rom_macedon|rom_tylis": 17,
+     "16|rom_macedonia_epeiros|rom_athens|rom_epirus": 18,
+     "16|rom_thracia_thracia|rom_macedon|rom_tylis": 18,
+     "19|rom_thracia_thracia|rom_macedon|rom_tylis": 20,
+     "19|rom_macedonia_makedonia|rom_athens|rom_epirus": 21,
+     "19|rom_macedonia_makedonia|rom_epirus|rom_macedon": 21,
+     "19|rom_thracia_byzantion|rom_macedon|rom_tylis": 21,
+     "20|rom_macedonia_thessalia|rom_athens|rom_epirus": 22,
+     "21|rom_macedonia_thessalia|rom_athens|rom_epirus": 22,
+     "23|rom_thracia_thracia|rom_macedon|rom_tylis": 24
+    },
+    "rom_macedon": {
+     "1|rom_italia_etruria|rom_etruscan|rom_rome": 2,
+     "4|rom_hellas_attiki|rom_athens|rom_epirus": 5,
+     "5|rom_macedonia_thessalia|rom_athens|rom_epirus": 6,
+     "5|rom_italia_picenum|rom_etruscan|rom_rome": 6,
+     "11|rom_corsica_et_sardinia_sardinia|rom_carthage|rom_rome": 12,
+     "12|rom_corsica_et_sardinia_sardinia|rom_carthage|rom_rome": 13,
+     "13|rom_macedonia_makedonia|rom_athens|rom_epirus": 14,
+     "13|rom_magna_graecia_bruttium|rom_carthage|rom_rome": 15,
+     "14|rom_magna_graecia_bruttium|rom_carthage|rom_rome": 15,
+     "15|rom_macedonia_thessalia|rom_athens|rom_epirus": 16,
+     "16|rom_macedonia_epeiros|rom_athens|rom_epirus": 17,
+     "19|rom_macedonia_makedonia|rom_athens|rom_epirus": 20,
+     "20|rom_macedonia_thessalia|rom_athens|rom_epirus": 21,
+     "20|rom_italia_picenum|rom_carthage|rom_rome": 21,
+     "21|rom_macedonia_thessalia|rom_athens|rom_epirus": 22,
+     "22|rom_corsica_et_sardinia_sardinia|rom_carthage|rom_rome": 24,
+     "22|rom_italia_etruria|rom_carthage|rom_rome": 24,
+     "24|rom_italia_picenum|rom_carthage|rom_rome": 25
+    },
+    "rom_epirus": {
+     "1|rom_italia_etruria|rom_etruscan|rom_rome": 2,
+     "5|rom_italia_picenum|rom_etruscan|rom_rome": 7,
+     "8|rom_thracia_thracia|rom_macedon|rom_tylis": 9,
+     "8|rom_thracia_byzantion|rom_macedon|rom_tylis": 9,
+     "11|rom_corsica_et_sardinia_sardinia|rom_carthage|rom_rome": 13,
+     "12|rom_corsica_et_sardinia_sardinia|rom_carthage|rom_rome": 13,
+     "13|rom_magna_graecia_bruttium|rom_carthage|rom_rome": 14,
+     "14|rom_magna_graecia_bruttium|rom_carthage|rom_rome": 15,
+     "15|rom_macedonia_epeiros|rom_ardiaei|rom_macedon": 16,
+     "15|rom_macedonia_makedonia|rom_ardiaei|rom_macedon": 16,
+     "16|rom_thracia_thracia|rom_macedon|rom_tylis": 17,
+     "16|rom_thracia_byzantion|rom_macedon|rom_tylis": 18,
+     "19|rom_thracia_thracia|rom_macedon|rom_tylis": 20,
+     "19|rom_thracia_byzantion|rom_macedon|rom_tylis": 21,
+     "20|rom_italia_picenum|rom_carthage|rom_rome": 21,
+     "19|?|rom_carthage|rom_rome": 22
+    }
+   }
+  },
+  "heirs_used": [
+   "epirote-0002",
+   "macedonian-0335",
+   "roman-0357",
+   "epirote-0001"
+  ],
+  "heirs": {
+   "rom_epirus": {
+    "id": "epirote-0001",
+    "name": "Davos",
+    "turn": 21,
+    "culture": "epirote",
+    "key": "names_name_2147340669"
+   },
+   "rom_macedon": {
+    "id": "macedonian-0335",
+    "name": "Demetrius",
+    "turn": 9,
+    "culture": "macedonian",
+    "key": "names_name_2147319738"
+   },
+   "rom_rome": {
+    "id": "roman-0357",
+    "name": "Septimus",
+    "turn": 13,
+    "culture": "roman",
+    "key": "names_name_2147319544"
+   }
+  },
+  "failed_tiles": {
+   "rom_rome": {
+    "rom_italia_picenum": [
+     [
+      312,
+      410
+     ]
+    ]
+   },
+   "rom_macedon": {
+    "rom_thracia_byzantion": [
+     [
+      481,
+      390
+     ]
+    ]
+   }
+  }
+ },
+ "notes": [],
+ "fallen": [
+  "rom_epirus"
+ ],
+ "world_news": [
+  {
+   "turn": 5,
+   "text": "Pyrrhus, son of Aeacides of Epirus has died; Alexander now leads them."
+  },
+  {
+   "turn": 9,
+   "text": "Antigonos II Gonatas, son of Demetrius of Macedon has died; Demetrius now leads them."
+  },
+  {
+   "turn": 13,
+   "text": "Lucius Julius Libo of Rome has died; Septimus now leads them."
+  },
+  {
+   "turn": 21,
+   "text": "Alexander of Epirus has died; Davos now leads them."
+  },
+  {
+   "turn": 23,
+   "text": "Epirus has fallen."
+  }
+ ],
+ "owners": {
+  "rom_italia_etruria": "rom_carthage",
+  "rom_italia_picenum": "rom_carthage",
+  "rom_corsica_et_sardinia_corsica": "rom_rome",
+  "rom_baetica_baeturia": "rom_turdetani",
+  "rom_thracia_byzantion": "rom_tylis",
+  "rom_hellas_peloponnesos": "rom_sparta",
+  "rom_corsica_et_sardinia_sardinia": "rom_carthage",
+  "rom_magna_graecia_lilybaion": "rom_carthage",
+  "rom_africa_zeugitana": "rom_carthage",
+  "rom_italia_latium": "rom_rome",
+  "rom_italia_samnium": "rom_rome",
+  "rom_magna_graecia_bruttium": "rom_rome",
+  "rom_mauretania_atlas": "rom_gaetuli",
+  "rom_macedonia_thessalia": "rom_athens",
+  "rom_macedonia_epeiros": "rom_athens",
+  "rom_macedonia_makedonia": "rom_macedon",
+  "rom_thracia_thracia": "rom_tylis",
+  "rom_magna_graecia_calabria": "rom_rome",
+  "rom_illyria_illyria": "rom_ardiaei",
+  "rom_hellas_attiki": "rom_athens",
+  "rom_cartaginensis_baleareis": "rom_carthage",
+  "rom_cartaginensis_bastetania": "rom_carthage",
+  "rom_galatia_et_cappadocia_cappadocia": "rom_tylis"
+ },
+ "gone": [
+  "rom_trapezos",
+  "rom_dahae",
+  "rom_siraces",
+  "rom_daorsi",
+  "rom_qidri",
+  "rom_etruscan",
+  "rom_aedui",
+  "rom_catiaroi",
+  "rom_sardes",
+  "rom_turdetani",
+  "rom_aria",
+  "rom_artebartes",
+  "rom_galatia",
+  "rom_garamantia",
+  "rom_khorasmii",
+  "rom_parthava",
+  "rom_nabatea",
+  "rom_cyprus",
+  "rom_epirus",
+  "rom_bastarnae",
+  "rom_brigantes",
+  "rom_budini",
+  "rom_vivisci",
+  "rom_sagartia",
+  "rom_slave"
+ ]
+}

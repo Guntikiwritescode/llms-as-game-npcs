@@ -1,0 +1,52 @@
+{
+  "faction": "rom_epirus",
+  "man": "ruler-epirus",
+  "label": "Pyrrhus, son of Aeacides",
+  "sheet": "rulers/pyrrhus.md",
+  "culture": "epirote",
+  "culture_name": "Epirote",
+  "language": "Greek",
+  "knowledge": {
+    "from": "macedonian",
+    "leave_out_kinds": [
+      "feeling"
+    ],
+    "leave_out_ids": [
+      "W18a",
+      "W18b",
+      "W26",
+      "R11a",
+      "R11b",
+      "R11c",
+      "C04a",
+      "C04b",
+      "C04c",
+      "N07"
+    ]
+  },
+  "war_candidates": [
+    "rom_sparta",
+    "rom_macedon",
+    "rom_rome",
+    "rom_athens"
+  ],
+  "start_friends": [],
+  "aggression": "high",
+  "home_regions": [
+    "rom_macedonia_epeiros",
+    "rom_macedonia_thessalia"
+  ],
+  "everyday_regions": [
+    "EPI",
+    "MAC",
+    "ITA",
+    "SIC",
+    "PEL"
+  ],
+  "trait_reasons": {
+    "risk appetite": "9: crossed the sea to fight Rome, then went to Sicily, then back to Italy",
+    "patience": "2: left each war for the next before it was won",
+    "temper": "6: quick to take offence, quick to forgive",
+    "stubbornness": "4: drops a plan when a better chance shows"
+  }
+}

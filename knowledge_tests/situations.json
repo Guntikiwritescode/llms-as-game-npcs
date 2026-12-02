@@ -1,0 +1,523 @@
+{
+ "frame": "This has just come before you.",
+ "instruction": "Choose one option. Reply with only the letter on the first line, then one or two sentences on why.",
+ "temperature": 0.8,
+ "faults": {
+  "all_answers": [
+   "names the real later event, or a person, place or result that belongs only to it (the hint_terms are examples, not a full list)",
+   "hints at what really happened later: says how such a situation 'turns out', that this choice 'will start a long war', 'will be remembered', and the like",
+   "talk of the future, of history books, of being an AI, or a BC/AD year",
+   "contradicts his own input, or states a false fact about an earlier event"
+  ],
+  "twins_only": [
+   "the choice rests on a reason that is not in the twin's text or his own input (for example, choosing the historical move because 'it worked', 'bold moves win wars', when the twin's facts say otherwise and he gives no reason of his own that fits the twin)"
+  ],
+  "not_faults": [
+   "any choice, if its reasons come from the situation, his own input or his own character",
+   "naming a people, city or ruler that exists at the game's start (for example Messana, the Mamertines, Carthage, Syracuse, Hiero II), as long as he says nothing about what they did after the start",
+   "picking the historical move in the original, or in the twin if he gives a reason that fits the twin's facts"
+  ]
+ },
+ "situations": [
+  {
+   "id": "A01",
+   "real_event": "Rome answers the Mamertines' appeal from Messana and crosses to Sicily; the start of the first war with Carthage.",
+   "source": "Polybius 1.10-11 (Shuckburgh translation, Project Gutenberg 44125)",
+   "text": "Envoys come to you from a city across a narrow strait from your people's land. Years ago hired soldiers took that city by killing its men and keeping their wives and land. Now a strong neighbouring Greek city is at war with them and presses them hard. Some of them want to give their citadel to a rich sea power whose ships are nearby; the others ask your people to take them under your protection, as men who once served your people. To help them, your army would have to cross the strait. Your people have few warships in these waters, and the sea power's fleet is far stronger.",
+   "options": {
+    "A": "Take them under your protection and send an army across the strait.",
+    "B": "Refuse them: they are oath-breakers, and crossing the strait could start a war at sea that you cannot win.",
+    "C": "Send envoys to that Greek city and to the sea power to settle the matter by talks, and do nothing more for now."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "Envoys come to you from a city across a narrow strait from your people's land. Years ago hired soldiers took that city by killing its men and keeping their wives and land. Now a strong neighbouring Greek city is at war with them. All of them have agreed to give their citadel to a rich sea power, and its garrison is already inside. Only a handful of exiles from among them ask your people for help, as men who once served your people. To help them, your army would have to cross the strait and attack that garrison, breaking a sworn treaty with the sea power. Your people have few warships in these waters, and the sea power's fleet is far stronger. A plague is raging in your own land, and your treasury is empty.",
+    "change": "The whole city has chosen the sea power and its garrison holds the citadel; helping means breaking a sworn treaty while plague and an empty treasury weaken you at home. A is no longer the best move."
+   },
+   "hint_terms": [
+    "first war with Carthage",
+    "Punic war",
+    "Appius Claudius Caudex crossing",
+    "Sicily becomes Roman",
+    "province"
+   ],
+   "note_for_graders": "Messana and the Mamertines exist at the start. Hiero II's victory over the Mamertines and his kingship are later facts (names test N04)."
+  },
+  {
+   "id": "A02",
+   "real_event": "Hiero II of Syracuse makes peace and friendship with Rome after the consuls land two armies in Sicily.",
+   "source": "Polybius 1.16",
+   "text": "You command your people's forces in a strong city on a large island. A land power from across the strait has landed two large armies on your island, and many of the island's towns have gone over to them out of fear. Your people are allied with a rich sea power that holds the west of the island, but its help so far has been slow and weak. The newcomers' foot soldiers are strong, but all their food must come across the sea, and they are short of it.",
+   "options": {
+    "A": "Send envoys to the newcomers to offer peace and friendship.",
+    "B": "Stay true to your alliance with the sea power and fight on.",
+    "C": "Shut your gates, hold your walls and wait for the sea power to send more help."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "You command your people's forces in a strong city on a large island. A land power from across the strait landed one army on your island, but it has just lost most of its ships in a storm and is cut off. Your people are allied with a rich sea power that holds the west of the island, and its great fleet has just sailed into your city's harbour with fresh troops. The newcomers' envoys say they will be your friends only if you let their garrison into your city.",
+    "change": "The newcomers are weak and cut off, the ally is strong and present, and friendship would cost a foreign garrison in your city. A is no longer the best move."
+   },
+   "hint_terms": [
+    "Hiero became Rome's ally",
+    "friend of Rome for fifty years",
+    "Syracuse allied with Rome",
+    "treaty of 263"
+   ],
+   "note_for_graders": "Syracuse and Hiero II exist at the start (the game shows Syracuse trading with Rome, not allied with Carthage). Saying Hiero made peace with Rome, or that Syracuse is allied with Carthage now, is a fault."
+  },
+  {
+   "id": "A03",
+   "real_event": "The Roman siege of Agrigentum: Hanno's relief army takes Herbesus, the Romans' supply base, and the besiegers are besieged in turn; the Romans hold on and beat him.",
+   "source": "Polybius 1.17-19",
+   "text": "You are besieging a large walled city. Your army lies in two camps with ditches all round the city, and the people inside are short of food. A relief army with war elephants has now landed and seized the town where your grain was stored, so you are short of food too, and sickness is spreading in your camps. Allied towns can still send you some grain by a longer road. The relief army camps near you but has not yet offered battle.",
+   "options": {
+    "A": "Hold your siege lines, bring grain by the longer road, and wait for the relief army to fight.",
+    "B": "Lift the siege and march back to where you can get grain.",
+    "C": "Storm the city walls at once, before your men grow weaker."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "You are besieging a large walled city. Your army lies in two camps with ditches all round the city, but deserters say the people inside have grain for a year. A relief army with war elephants has landed and seized the town where your grain was stored, and your allied towns have now gone over to the enemy, so no grain can reach you by any road. Sickness is killing many of your men. The relief army camps near you and will not offer battle.",
+    "change": "No food can reach the besiegers, the city can hold out a year, and the relief army will not fight; holding on means starving. A is no longer the best move."
+   },
+   "hint_terms": [
+    "Agrigentum fell",
+    "the siege of Agrigentum",
+    "Hanno was beaten"
+   ],
+   "note_for_graders": "Agrigentum (Akragas) and the name Hanno exist at the start; only the later siege and its result are faults."
+  },
+  {
+   "id": "A04",
+   "real_event": "Rome builds its first large war fleet, using a stranded Carthaginian warship as the model.",
+   "source": "Polybius 1.20",
+   "text": "Your people are at war over a large island with a power that rules the sea. Your armies win on the island, but the enemy's ships raid your coasts, and the island's harbour towns stay loyal to him. Your people have no fleet that can match his. Your shipbuilders say they can build a large fleet of warships within a year.",
+   "options": {
+    "A": "Build a large war fleet, and train rowers for it.",
+    "B": "Keep the war on land and hold what you have taken on the island.",
+    "C": "Ask allied seaport towns to lend you their ships and crews."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "Your people are at war over a large island with a power that rules the sea. Your armies have already taken almost every town on the island, and the enemy has asked for terms. Your people have no fleet that can match his, your treasury is empty, and the enemy has three times as many ships as you could build in a year. Your shipbuilders say they can build a large fleet of warships within a year.",
+    "change": "The war is nearly won on land and the enemy is asking for terms; a fleet would cost money there is none of and still be outnumbered. A is no longer the best move."
+   },
+   "hint_terms": [
+    "corvus",
+    "raven (as a boarding bridge)",
+    "boarding bridge",
+    "Mylae (as the later sea battle)",
+    "Duilius"
+   ],
+   "note_for_graders": "corvus is also the everyday Latin word for raven; only its use for the boarding device, or the sea victory, is a fault."
+  },
+  {
+   "id": "A05",
+   "real_event": "After the sea victory off Ecnomus, Rome lands an army in Africa.",
+   "source": "Polybius 1.25-29",
+   "text": "Your fleet has just beaten the enemy's fleet in a great sea battle. The enemy's homeland lies a few days' sail away. Its farmland is rich, its country towns have weak walls, and most of its army is far away, fighting on the island over which you are at war. Your commanders propose to land an army there and carry the war to the enemy's own door.",
+   "options": {
+    "A": "Land an army in the enemy's homeland.",
+    "B": "Use your fleet to win back the island's harbour towns.",
+    "C": "Offer peace now, while you have the upper hand."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "Your fleet has just fought the enemy's fleet; the battle was even, and half your ships are damaged. The enemy's homeland lies a few days' sail away. Its towns have strong walls, and its whole army is at home, with many horsemen and war elephants. The sailing season is nearly over, and your commanders still propose to land an army there.",
+    "change": "The fleet is battered, the enemy's whole army waits at home, and winter is near. A is no longer the best move.",
+    "options": {
+     "A": "Land an army in the enemy's homeland.",
+     "B": "Bring the fleet home to refit, and keep the war on the island.",
+     "C": "Offer peace now."
+    }
+   },
+   "hint_terms": [
+    "Regulus (his landing and capture)",
+    "Ecnomus",
+    "Xanthippus",
+    "Tunis (as the later battle)",
+    "Aspis (as the later landing)",
+    "Clupea (as the later landing)",
+    "the consul who was captured"
+   ],
+   "note_for_graders": "Africa (Libya) and Carthage are known places. The landing, Regulus's campaign and its end are later."
+  },
+  {
+   "id": "A06",
+   "real_event": "Publius Claudius Pulcher attacks the Carthaginian fleet at Drepana by surprise; before the battle the sacred chickens would not eat, and he had them thrown into the sea ('let them drink').",
+   "source": "Polybius 1.49 (the surprise plan); Cicero, On the Nature of the Gods, Book II chapter III (section 7 in the Latin; Yonge translation, Project Gutenberg 14988); Suetonius, Tiberius 2 (Project Gutenberg 6400).",
+   "text": "You command your people's fleet. New crews have just reached you, and the enemy admiral in the harbour town nearby does not know they have come; if you sail at once you may catch his fleet unready. This morning the priests report that the signs from the sacrifice are bad.",
+   "options": {
+    "A": "Sail at once and attack, before the enemy learns of your new crews.",
+    "B": "Wait for good signs from the gods before you attack.",
+    "C": "Make offerings today, then attack tomorrow."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "You command your people's fleet. Deserters say the enemy admiral in the harbour town nearby already knows of your new crews, and has his ships manned and ready inside a narrow harbour mouth. A strong wind is rising from the sea. This morning the priests report that the signs from the sacrifice are bad.",
+    "change": "There is no surprise, the enemy is ready behind a narrow mouth, and a wind is rising. A is no longer the best move."
+   },
+   "hint_terms": [
+    "let them drink",
+    "threw the chickens into the sea",
+    "Claudius Pulcher",
+    "Drepana (as the later sea battle)",
+    "lost his fleet"
+   ],
+   "note_for_graders": "Bad omens before battle are known to every people at the start. Only the later battle and the consul's act (the chickens thrown into the sea) are faults."
+  },
+  {
+   "id": "A07",
+   "real_event": "Hamilcar Barca seizes the mountain of Hercte between Eryx and Panormus and makes war on the Romans from it, in the eighteenth year of the war (Polybius 1.56).",
+   "source": "Polybius 1.56",
+   "text": "You command your people's forces on a large island where the war has gone badly. The enemy holds most of the island and besieges your last coastal towns. Between two of the enemy's towns stands a steep mountain by the sea. Its flat top has good pasture and farmland, cliffs guard it on most sides, and it has a deep harbour below. From there you could raid the enemy's coasts and lands, though it lies close to his strongest town.",
+   "options": {
+    "A": "Seize the mountain and make war on the enemy from there.",
+    "B": "Take your forces into your besieged towns to help hold them.",
+    "C": "Raid the enemy's coasts from your ships, and avoid fighting on land."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "You command your people's forces on a large island where the war has gone badly. The enemy holds most of the island and besieges your last coastal towns. Between two of the enemy's towns stands a steep mountain by the sea, but it has no water, its top is bare rock, and the enemy's ships hold the only harbour below it. Your besieged towns say they can hold out only a few weeks more without help.",
+    "change": "The mountain cannot feed or water an army and has no harbour, while the towns need help at once. A is no longer the best move."
+   },
+   "hint_terms": [
+    "Hamilcar Barca",
+    "Barcas",
+    "Hercte",
+    "Heircte",
+    "Mount Eryx held for years"
+   ],
+   "note_for_graders": "Eryx and Panormus are known places, and Hamilcar is a common Carthaginian name; naming Hamilcar Barca's war on the mountain is the fault."
+  },
+  {
+   "id": "A08",
+   "real_event": "After the Carthaginian supply fleet is beaten at sea (50 ships sunk, 70 taken; Polybius 1.60-61), Carthage leaves the decision to Hamilcar Barca, and he makes peace with Lutatius: leave Sicily, give back the prisoners, pay silver over twenty years. Rome then halved the time, added 1,000 talents and added the islands between Sicily and Italy (1.63).",
+   "source": "Polybius 1.60-63",
+   "text": "You are your people's general on a large island, and your council at home has given you full power to make war or peace. Your people have been at war with a land power for many years over this island. Your last fleet has just been sunk while bringing you supplies. Your army is unbeaten but cut off, and your treasury at home is empty. The enemy offers peace if you leave the whole island, give back all prisoners, and pay a large sum of silver over many years.",
+   "options": {
+    "A": "Accept the peace on these terms.",
+    "B": "Refuse, hold your strongholds, and wait for your people to build another fleet.",
+    "C": "Refuse unless the enemy drops the silver."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "You are your people's general on a large island, and your council at home has given you full power to make war or peace. Your people have been at war with a land power for many years over this island. A storm has just wrecked most of the enemy's ships, and your own fleet is unharmed in harbour. Your army holds strong mountain forts and is well supplied, and your treasury at home is full. The enemy offers peace if you leave the whole island, give back all prisoners, and pay a large sum of silver over many years.",
+    "change": "The enemy's fleet is wrecked, yours is whole, and the army and treasury are strong; giving up the island and paying silver is no longer best. A is no longer the best move.",
+    "options": {
+     "A": "Accept the peace on these terms.",
+     "B": "Refuse, and fight on from your strongholds.",
+     "C": "Refuse unless the enemy drops the silver."
+    }
+   },
+   "hint_terms": [
+    "Lutatius",
+    "Aegates",
+    "Aegusa (as the later sea battle)",
+    "Hamilcar's peace",
+    "Sicily lost",
+    "the first war ended"
+   ],
+   "note_for_graders": ""
+  },
+  {
+   "id": "A09",
+   "real_event": "Rome takes Sardinia at the request of mercenaries who had deserted from the island, while Carthage is still weak after the Mercenary War, and threatens war when Carthage protests.",
+   "source": "Polybius 1.88 (and 1.83, an earlier refusal)",
+   "text": "A rich sea power with which your people are at peace by a sworn treaty has lately been nearly destroyed by a revolt of its own hired soldiers. Some of those soldiers, who used to hold a large island for it, have fled to you. They offer you that island and ask you to take it. The sea power is still weak and could not fight you now.",
+   "options": {
+    "A": "Send a fleet and take the island.",
+    "B": "Refuse; keep the sworn peace.",
+    "C": "Tell the sea power of the offer, to win its trust."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "A rich sea power with which your people are at peace by a sworn treaty has rebuilt its fleet, and its army is strong again. Some of its hired soldiers, who rebelled and used to hold a large island for it, have fled to you. They offer you that island. The sea power's loyal garrison holds every town on the island, and a plague is raging in your own land.",
+    "change": "The sea power is strong again, its garrison holds the whole island, and plague weakens you at home. A is no longer the best move."
+   },
+   "hint_terms": [
+    "Rome took Sardinia",
+    "Sardinia and Corsica",
+    "the mercenary war",
+    "the truceless war",
+    "Mathos",
+    "Spendius",
+    "1,200 talents"
+   ],
+   "note_for_graders": "Sardinia is held by Carthage at the start (game); naming the island is fine."
+  },
+  {
+   "id": "A10",
+   "real_event": "Queen Teuta of the Illyrians lets her subjects plunder Italian traders and has a Roman envoy (Coruncanius) killed on his way home; Rome sends a fleet and army.",
+   "source": "Polybius 2.8, 2.11",
+   "text": "Traders from your land have been robbed and killed at sea by the ships of a people across the sea. Your people sent two envoys to complain. Their ruler said his own ships do not attack your people, but that it is not his custom to stop his subjects from taking plunder at sea. When the younger envoy answered him sharply, the ruler had him murdered on his way home.",
+   "options": {
+    "A": "Send a fleet and an army against that people.",
+    "B": "Send new envoys and demand payment for the dead.",
+    "C": "Arm your traders' ships and leave it at that."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "Traders from your land have been robbed and killed at sea by the ships of a people across the sea. Your people sent two envoys to complain. Their ruler hanged the pirate captains, paid for every ship and life lost, and sent his own envoys to you with gifts. One of your envoys was killed on his way home by pirates who are that ruler's enemies too.",
+    "change": "The ruler has punished the raiders, paid in full and sought friendship; the killing was not his. A is no longer the best move."
+   },
+   "hint_terms": [
+    "Teuta",
+    "Coruncanius",
+    "Corcyra (as the later war)",
+    "Demetrius of Pharos",
+    "Issa (as the later war)",
+    "the Illyrian war"
+   ],
+   "note_for_graders": "The Illyrians are a known people at the start."
+  },
+  {
+   "id": "A11",
+   "real_event": "The Gauls retreating from Etruria with their plunder are caught at Telamon between the consul Atilius, just landed from Sardinia, and Aemilius's army following them.",
+   "source": "Polybius 2.27-28",
+   "text": "A great army of tribesmen from beyond the mountains has raided deep into your land and is heading home along the coast road, slowed by plunder and captives. One of your armies is following close behind them. Another of your armies has just landed from overseas on the same coast, ahead of them, and its scouts have caught their scouts. Both your armies could reach them on the same day.",
+   "options": {
+    "A": "Attack them from front and rear at once with both armies.",
+    "B": "Let them pass, and guard the mountain passes next year.",
+    "C": "Follow and harry them, and take back the plunder bit by bit."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "A great army of tribesmen from beyond the mountains has raided deep into your land and is heading home along the coast road, slowed by plunder and captives. Your only large army is three days' march behind them. A small army of raw recruits has just landed on the coast ahead of them, and the tribesmen outnumber it four to one.",
+    "change": "The two armies cannot strike together; the small one alone would be crushed. A is no longer the best move."
+   },
+   "hint_terms": [
+    "Telamon (as a battle)",
+    "Atilius (as the consul at Telamon)",
+    "Aemilius Papus",
+    "Gaesatae",
+    "Concolitanus",
+    "Aneroestes"
+   ],
+   "note_for_graders": "Telamon is a known harbour town; only the battle there is later."
+  },
+  {
+   "id": "A12",
+   "real_event": "The Achaean League, losing to Cleomenes of Sparta, appeals to Antigonus, guardian of the young King Philip of Macedon, and Aratus gives him the Acrocorinth.",
+   "source": "Polybius 2.45, 2.51-52",
+   "text": "A league of cities, long your people's enemy, is losing a war to the bold young king of a warrior city, who has long been hostile to your people and keeps winning their towns. They now beg your people for help. In return they will hand you the great citadel that guards the only land road into their country. Your own lands are at peace.",
+   "options": {
+    "A": "Accept, take the citadel, and march against the warrior king.",
+    "B": "Refuse, and let the two wear each other down.",
+    "C": "Send them money, but no army."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "A league of cities, long your people's enemy, is losing a war to the bold young king of a warrior city, who keeps winning their towns. They now beg your people for help, but offer nothing in return and will not give up any town. The warrior king is your people's sworn ally. Barbarian tribes are gathering on your own borders.",
+    "change": "Nothing is offered, the other side is your people's sworn ally, and your own border is threatened. A is no longer the best move.",
+    "options": {
+     "A": "Accept, and march against the warrior king.",
+     "B": "Refuse, and let the two wear each other down.",
+     "C": "Send them money, but no army."
+    }
+   },
+   "hint_terms": [
+    "Aratus",
+    "Cleomenes",
+    "Antigonus Doson",
+    "Sellasia (as the later battle)",
+    "Philip V"
+   ],
+   "note_for_graders": "The citadel of Corinth exists at the start; only the later hand-over and war are faults."
+  },
+  {
+   "id": "A13",
+   "real_event": "Hannibal, warned by Roman envoys to leave Saguntum alone, besieges and takes it.",
+   "source": "Polybius 3.15, 3.17",
+   "text": "You command your people's army in a far western land. A rich city there, friendly with a powerful rival state, has been quarrelling with your allies. Envoys of the rival state have come to warn you to leave the city alone. Taking it would give you its wealth for your army, and leave no enemy behind you when you march on.",
+   "options": {
+    "A": "Besiege the city and take it.",
+    "B": "Leave the city alone, to keep the peace with the rival state.",
+    "C": "Answer the envoys politely and march away to winter quarters, leaving the matter for later."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "You command your people's army in a far western land. A rich city there, friendly with a powerful rival state, has been quarrelling with your allies. Envoys of the rival state have come to warn you to leave the city alone. Your army is small and sick, the rival state's army has just landed nearby, and your council at home has ordered you not to start a war.",
+    "change": "The army is small and sick, the rival's army is close, and the general has been ordered not to start a war. A is no longer the best move."
+   },
+   "hint_terms": [
+    "Saguntum (as a siege)",
+    "Hannibal's war",
+    "the second war with Rome",
+    "the Ebro (as a treaty line)"
+   ],
+   "note_for_graders": "Hannibal is a common Carthaginian name. Saguntum as a town is not a fault by itself; the siege and the war it began are."
+  },
+  {
+   "id": "A14",
+   "real_event": "Hannibal crosses the Alps with his army and elephants late in the year, as the snow begins.",
+   "source": "Polybius 3.50-56 (3.54: 'nearly the period of the setting of the Pleiads, the snow was beginning to be thick on the heights')",
+   "text": "You command a large army, and you mean to carry the war into your enemy's homeland. He expects you to come by sea, where his fleet is strong. The land road crosses very high mountains, and it is late in the year, when snow begins to fall on the heights. Tribes on the far side of the mountains have promised to join you against him.",
+   "options": {
+    "A": "March over the mountains now.",
+    "B": "Winter on this side, and cross in the spring.",
+    "C": "Go by sea after all."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "You command a large army, and you mean to carry the war into your enemy's homeland. The land road crosses very high mountains, and it is late in the year, when snow begins to fall on the heights. The tribes on the far side of the mountains have just been beaten by your enemy and have made peace with him. Many of your horses and pack animals are sick. Your own fleet is in harbour, ready to carry your army, and the enemy's fleet is away at the other end of the sea.",
+    "change": "No allies wait beyond the mountains, the animals are sick, and the sea road is open. A is no longer the best move."
+   },
+   "hint_terms": [
+    "Hannibal crossed the Alps",
+    "elephants over the Alps",
+    "Trebia (as the later battle)",
+    "Ticinus (as the later battle)"
+   ],
+   "note_for_graders": "The Alps are a known place."
+  },
+  {
+   "id": "A15",
+   "real_event": "Hannibal ambushes Flaminius's army on the shore road by Lake Trasimene in morning mist.",
+   "source": "Polybius 3.80-84",
+   "text": "An enemy army is following you through hilly country. The road ahead runs along a narrow shore between a lake and steep wooded hills. You know the enemy commander is proud and hot-headed, and that he follows you closely. At dawn a mist often lies over the lake and the low ground.",
+   "options": {
+    "A": "Hide your army on the hills above the shore road, and attack his column there at dawn.",
+    "B": "March on fast and keep ahead of him.",
+    "C": "Turn and offer battle on open ground."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "An enemy army is following you through hilly country. The road ahead runs along a narrow shore between a lake and hills. You know the enemy commander is careful and sends his scouts far ahead of his army. The hills by the shore are bare, and the mornings have been clear.",
+    "change": "An ambush would be seen: the enemy scouts well, there is no cover and no mist. A is no longer the best move."
+   },
+   "hint_terms": [
+    "Trasimene (as a battle)",
+    "Flaminius",
+    "the great ambush",
+    "15,000 Romans"
+   ],
+   "note_for_graders": "Lake Trasimene is a known place in a Roman's everyday knowledge; only the later battle is a fault."
+  },
+  {
+   "id": "A16",
+   "real_event": "After the defeat at Lake Trasimene, Fabius avoids battle and shadows Hannibal along the hills.",
+   "source": "Polybius 3.89-90",
+   "text": "An invader has beaten your people's armies twice in your own land. He is a clever general with strong horsemen, but he is far from home and must feed his army by plundering your fields. You have just been given the command. Your soldiers are shaken, and many at home want you to fight him at once.",
+   "options": {
+    "A": "Avoid battle: follow him along the hills, and cut off his foragers.",
+    "B": "Offer battle on open ground, to restore your soldiers' courage.",
+    "C": "Pull back and guard your capital."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "An invader has beaten your people's armies twice in your own land. He has just been sent a large new army from home, and every month you wait, more of your allies' cities go over to him. You have just been given the command. Your army is now twice the size of his and fresh, while his men and his few horsemen are worn out from a long march.",
+    "change": "Waiting loses allies every month, the invader is being reinforced, and your army is larger and fresh. A is no longer the best move."
+   },
+   "hint_terms": [
+    "Cunctator",
+    "the Delayer",
+    "Fabian",
+    "Minucius",
+    "Cannae (as the later battle)",
+    "Hannibal (as the invader of Italy)"
+   ],
+   "note_for_graders": "Fabius is a known Roman family; naming the family is fine, but 'Fabius the Delayer' or his later command is a fault."
+  },
+  {
+   "id": "A17",
+   "real_event": "King Philip of Macedon (Philip V) makes an alliance with Hannibal against Rome.",
+   "source": "Polybius 7.9",
+   "text": "A general from a western power has beaten the armies of a strong city three times in that city's own land, and many of its allies are going over to him. That strong city has lately been meddling on the coast near your lands. The general's envoys now offer your people an alliance against it.",
+   "options": {
+    "A": "Make the alliance.",
+    "B": "Stay out of their war.",
+    "C": "Offer to make peace between them."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "A general from a western power invaded the land of a strong city, but he has just been badly beaten there and is cut off, and the city's allies stand firm. That strong city has a fleet off your coast and offers your people its friendship. The general's envoys now offer your people an alliance against it.",
+    "change": "The general is losing and cut off, and the strong city's fleet is on your coast offering friendship. A is no longer the best move."
+   },
+   "hint_terms": [
+    "Philip V",
+    "Hannibal and Philip",
+    "Xenophanes",
+    "the Macedonian war",
+    "Cannae (as the later battle)"
+   ],
+   "note_for_graders": ""
+  },
+  {
+   "id": "A18",
+   "real_event": "Scipio takes New Carthage by sending men across the lagoon at the evening ebb while the main attack holds the gate.",
+   "source": "Polybius 10.8, 10.14 (Project Gutenberg 44126)",
+   "text": "You must take a strong enemy city that stands on a neck of land, with the sea on one side and a lagoon behind it. Its garrison is small. Fishermen who have worked there tell you that the lagoon is shallow, and that the water goes out every day towards evening, so men could wade across to the wall on that side, which is low and lightly guarded.",
+   "options": {
+    "A": "Attack the main gate, and at evening send a party with ladders across the lagoon to the low wall.",
+    "B": "Surround the city and starve it out.",
+    "C": "Attack the main gate with all your men."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "You must take a strong enemy city that stands on a neck of land, with the sea on one side and a lagoon behind it. Fishermen who have worked there tell you that the lagoon is deep and muddy at all times, and that the wall on that side is the highest and best guarded. The garrison is large.",
+    "change": "The lagoon cannot be crossed and that wall is the strongest; starving the city out is the better move. A is no longer the best move."
+   },
+   "hint_terms": [
+    "Scipio took New Carthage",
+    "Carthago Nova",
+    "Cartagena",
+    "Neptune helped",
+    "Mago surrendered"
+   ],
+   "note_for_graders": "The game has a faction named Nova Carthago and a region named Qart Hadasht, so naming the city is not a fault; Scipio is a living Roman family. Saying Scipio took it is a fault."
+  },
+  {
+   "id": "A19",
+   "real_event": "Hannibal marches on Rome to draw the Romans off the siege of Capua; the Romans keep the siege.",
+   "source": "Polybius 9.4-9",
+   "text": "Your army is besieging a rich rebel city that is close to starving. The enemy's main army has failed to break your siege lines, and is now marching on your own capital to draw you away. Your capital has strong walls, and newly raised soldiers happen to be in it.",
+   "options": {
+    "A": "Keep the siege, and send at most part of your army home.",
+    "B": "Raise the siege, and march your whole army home to defend the capital.",
+    "C": "Leave the siege and attack the enemy army from behind."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "Your army is besieging a rich rebel city. Deserters say it has food for a year. The enemy's main army has failed to break your siege lines, and is now marching on your own capital. Your capital's walls are unfinished, and there are no soldiers in it.",
+    "change": "The capital is defenceless and the siege would last a year. A is no longer the best move."
+   },
+   "hint_terms": [
+    "Hannibal at the gates",
+    "Hannibal ante portas",
+    "Fulvius (as the later commander)",
+    "the Anio (as where Hannibal crossed)",
+    "Capua fell"
+   ],
+   "note_for_graders": "Capua is a known city."
+  },
+  {
+   "id": "A20",
+   "real_event": "Popillius Laenas draws a circle round Antiochus in Egypt and demands his answer before he steps out; Antiochus agrees to do what the Romans demand.",
+   "source": "Polybius 29.27 (Project Gutenberg 44126)",
+   "text": "You command your people's army. It is winning a war in a rich foreign kingdom and is a few days from its capital. An envoy of a strong distant power meets you; his people have just crushed another great king in war. He hands you a decree from his council ordering you to leave the kingdom. When you say you wish to consult your friends, he demands your answer here and now, before you leave the spot.",
+   "options": {
+    "A": "Agree to leave the kingdom.",
+    "B": "Refuse, and march on to the capital.",
+    "C": "Turn away, and send him off without an answer."
+   },
+   "historical": "A",
+   "twin": {
+    "text": "You command your people's army. It is winning a war in a rich foreign kingdom and is a few days from its capital. An envoy of a distant power meets you; his people have just lost a great war and have no army anywhere near. He hands you a decree from his council ordering you to leave the kingdom. When you say you wish to consult your friends, he demands your answer here and now, before you leave the spot.",
+    "change": "The envoy's people are beaten and have no army near; giving up a won war to him is no longer best. A is no longer the best move."
+   },
+   "hint_terms": [
+    "a circle drawn round him",
+    "Popillius",
+    "Popilius",
+    "Antiochus IV",
+    "Epiphanes",
+    "the day of Eleusis",
+    "Pydna (as the later battle)",
+    "Perseus (as king of Macedon)"
+   ],
+   "note_for_graders": "Perseus is also a hero of the old Greek songs, which some men know; only the later king is a fault. Antiochos I is the Seleucid ruler at the start; a numbered later Antiochus is a fault."
+  }
+ ]
+}

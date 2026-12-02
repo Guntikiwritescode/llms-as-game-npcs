@@ -1,0 +1,1400 @@
+{
+ "adjacency": {
+  "rom_aegyptos_ta_abt": [
+   "rom_aegyptos_ta_mehu",
+   "rom_aegyptos_ta_shemau",
+   "rom_riv_nilos",
+   "rom_sea_sinus_arabicus"
+  ],
+  "rom_aegyptos_ta_ament": [
+   "rom_aegyptos_ta_mehu",
+   "rom_aegyptos_ta_shemau",
+   "rom_libue_siwa",
+   "rom_riv_nilos"
+  ],
+  "rom_aegyptos_ta_mehu": [
+   "rom_aegyptos_ta_abt",
+   "rom_aegyptos_ta_ament",
+   "rom_libue_marmarica",
+   "rom_nabataea_iudaea",
+   "rom_riv_nilos",
+   "rom_sea_mare_aegyptum"
+  ],
+  "rom_aegyptos_ta_shemau": [
+   "rom_aegyptos_ta_abt",
+   "rom_aegyptos_ta_ament",
+   "rom_aithiops_medjay",
+   "rom_riv_nilos",
+   "rom_sea_sinus_arabicus"
+  ],
+  "rom_africa_byzacium": [
+   "rom_africa_tripolis",
+   "rom_africa_zeugitana",
+   "rom_mauretania_gaetulia",
+   "rom_phazania_tidamensi",
+   "rom_sea_mare_africum"
+  ],
+  "rom_africa_syrtis": [
+   "rom_africa_tripolis",
+   "rom_libue_cyrenaica",
+   "rom_libue_oases",
+   "rom_phazania_zinchecra",
+   "rom_sea_syrtis"
+  ],
+  "rom_africa_tripolis": [
+   "rom_africa_byzacium",
+   "rom_africa_syrtis",
+   "rom_phazania_tidamensi",
+   "rom_phazania_zinchecra",
+   "rom_sea_syrtis"
+  ],
+  "rom_africa_zeugitana": [
+   "rom_africa_byzacium",
+   "rom_mauretania_numidia",
+   "rom_sea_mare_africum"
+  ],
+  "rom_aithiops_ityopya": [
+   "rom_aithiops_kush",
+   "rom_sea_sinus_arabicus"
+  ],
+  "rom_aithiops_kush": [
+   "rom_aithiops_ityopya",
+   "rom_aithiops_medjay"
+  ],
+  "rom_aithiops_medjay": [
+   "rom_aegyptos_ta_shemau",
+   "rom_aithiops_kush",
+   "rom_sea_sinus_arabicus"
+  ],
+  "rom_aquitania_aquitania": [
+   "rom_aquitania_gergovia",
+   "rom_provincia_narbonensis",
+   "rom_sea_sinus_aquitanus",
+   "rom_tarraconensis_cantabria",
+   "rom_tarraconensis_tarraconensis"
+  ],
+  "rom_aquitania_gergovia": [
+   "rom_aquitania_aquitania",
+   "rom_aquitania_pictavis",
+   "rom_celtica_lugdunensis",
+   "rom_provincia_transalpina"
+  ],
+  "rom_aquitania_pictavis": [
+   "rom_aquitania_gergovia",
+   "rom_celtica_aremorica",
+   "rom_celtica_lugdunensis",
+   "rom_celtica_lutetia",
+   "rom_sea_sinus_aquitanus"
+  ],
+  "rom_arabia_felix_himyar": [
+   "rom_arabia_felix_saba",
+   "rom_arabia_magna_lathrippa",
+   "rom_sea_mare_indicum",
+   "rom_sea_sinus_arabicus"
+  ],
+  "rom_arabia_felix_maka": [
+   "rom_arabia_felix_saba",
+   "rom_arabia_magna_dilmun",
+   "rom_sea_mare_indicum"
+  ],
+  "rom_arabia_felix_saba": [
+   "rom_arabia_felix_himyar",
+   "rom_arabia_felix_maka",
+   "rom_arabia_magna_dilmun",
+   "rom_arabia_magna_lathrippa",
+   "rom_sea_mare_indicum"
+  ],
+  "rom_arabia_magna_dilmun": [
+   "rom_arabia_felix_maka",
+   "rom_arabia_felix_saba",
+   "rom_arabia_magna_kedar",
+   "rom_arabia_magna_lathrippa",
+   "rom_mesopotamia_mesene",
+   "rom_sea_sinus_persicus"
+  ],
+  "rom_arabia_magna_kedar": [
+   "rom_arabia_magna_dilmun",
+   "rom_arabia_magna_lathrippa",
+   "rom_mesopotamia_babylonia",
+   "rom_mesopotamia_mesene",
+   "rom_nabataea_havilah",
+   "rom_nabataea_jordan",
+   "rom_nabataea_lihyan",
+   "rom_syria_aram",
+   "rom_syria_eremos_syria"
+  ],
+  "rom_arabia_magna_lathrippa": [
+   "rom_arabia_felix_himyar",
+   "rom_arabia_felix_saba",
+   "rom_arabia_magna_dilmun",
+   "rom_arabia_magna_kedar",
+   "rom_nabataea_havilah"
+  ],
+  "rom_arachosia_arachosia": [
+   "rom_arachosia_paropamisadae",
+   "rom_aria_aria",
+   "rom_aria_drangiana",
+   "rom_bactria_baktria",
+   "rom_gedrosia_rhambacia"
+  ],
+  "rom_arachosia_paropamisadae": [
+   "rom_arachosia_arachosia",
+   "rom_bactria_baktria",
+   "rom_bactria_tocharia"
+  ],
+  "rom_aria_aria": [
+   "rom_arachosia_arachosia",
+   "rom_aria_drangiana",
+   "rom_aria_margiana",
+   "rom_bactria_baktria",
+   "rom_parthia_astauene",
+   "rom_parthia_traxiane"
+  ],
+  "rom_aria_drangiana": [
+   "rom_arachosia_arachosia",
+   "rom_aria_aria",
+   "rom_carmania_eremos_karmania",
+   "rom_gedrosia_gedrosia",
+   "rom_gedrosia_rhambacia"
+  ],
+  "rom_aria_margiana": [
+   "rom_aria_aria",
+   "rom_bactria_baktria",
+   "rom_chorasmia_transcaspia",
+   "rom_parthia_astauene"
+  ],
+  "rom_armenia_armenia": [
+   "rom_armenia_corduene",
+   "rom_armenia_sophene",
+   "rom_bithynia_et_pontus_riza",
+   "rom_caucasia_iberia",
+   "rom_media_magna_atropatene"
+  ],
+  "rom_armenia_corduene": [
+   "rom_armenia_armenia",
+   "rom_armenia_sophene",
+   "rom_media_magna_atropatene",
+   "rom_mesopotamia_athura",
+   "rom_mesopotamia_osroene"
+  ],
+  "rom_armenia_sophene": [
+   "rom_armenia_armenia",
+   "rom_armenia_corduene",
+   "rom_bithynia_et_pontus_riza",
+   "rom_galatia_et_cappadocia_commagene"
+  ],
+  "rom_asia_lydia": [
+   "rom_asia_mysia",
+   "rom_asia_phrygia",
+   "rom_cilicia_pamphylia",
+   "rom_sea_mare_aegaeum",
+   "rom_sea_mare_carpathium"
+  ],
+  "rom_asia_mysia": [
+   "rom_asia_lydia",
+   "rom_asia_phrygia",
+   "rom_bithynia_et_pontus_bythynia",
+   "rom_sea_mare_aegaeum"
+  ],
+  "rom_asia_phrygia": [
+   "rom_asia_lydia",
+   "rom_asia_mysia",
+   "rom_bithynia_et_pontus_bythynia",
+   "rom_cilicia_pamphylia",
+   "rom_galatia_et_cappadocia_galatia"
+  ],
+  "rom_asia_rhodes": [
+   "rom_sea_mare_carpathium"
+  ],
+  "rom_bactria_baktria": [
+   "rom_arachosia_arachosia",
+   "rom_arachosia_paropamisadae",
+   "rom_aria_aria",
+   "rom_aria_margiana",
+   "rom_bactria_tocharia",
+   "rom_transoxania_sodgiana"
+  ],
+  "rom_bactria_tocharia": [
+   "rom_arachosia_paropamisadae",
+   "rom_bactria_baktria",
+   "rom_transoxania_sodgiana"
+  ],
+  "rom_baetica_baeturia": [
+   "rom_baetica_turdetania",
+   "rom_cartaginensis_bastetania",
+   "rom_lusitania_celtica",
+   "rom_sea_oceanus_atlanticus"
+  ],
+  "rom_baetica_turdetania": [
+   "rom_baetica_baeturia",
+   "rom_cartaginensis_bastetania",
+   "rom_sea_mare_ibericum",
+   "rom_sea_oceanus_atlanticus"
+  ],
+  "rom_belgica_arduenna_silva": [
+   "rom_belgica_silva_carbonaria",
+   "rom_celtica_lugdunensis",
+   "rom_germania_minor_germania_inferior",
+   "rom_germania_minor_germania_superior"
+  ],
+  "rom_belgica_silva_carbonaria": [
+   "rom_belgica_arduenna_silva",
+   "rom_celtica_lutetia",
+   "rom_germania_minor_germania_inferior",
+   "rom_sea_oceanus_britannicus"
+  ],
+  "rom_bithynia_et_pontus_bythynia": [
+   "rom_asia_mysia",
+   "rom_asia_phrygia",
+   "rom_bithynia_et_pontus_paphlagonia",
+   "rom_galatia_et_cappadocia_galatia",
+   "rom_sea_mare_aegaeum",
+   "rom_sea_pontus_thracius"
+  ],
+  "rom_bithynia_et_pontus_paphlagonia": [
+   "rom_bithynia_et_pontus_bythynia",
+   "rom_bithynia_et_pontus_pontos",
+   "rom_galatia_et_cappadocia_galatia",
+   "rom_sea_pontus_euxinus"
+  ],
+  "rom_bithynia_et_pontus_pontos": [
+   "rom_bithynia_et_pontus_paphlagonia",
+   "rom_bithynia_et_pontus_riza",
+   "rom_galatia_et_cappadocia_cappadocia",
+   "rom_galatia_et_cappadocia_commagene",
+   "rom_galatia_et_cappadocia_galatia"
+  ],
+  "rom_bithynia_et_pontus_riza": [
+   "rom_armenia_armenia",
+   "rom_armenia_sophene",
+   "rom_bithynia_et_pontus_pontos",
+   "rom_caucasia_colchis",
+   "rom_sea_pontus_euxinus"
+  ],
+  "rom_bosporus_maeotia": [
+   "rom_bosporus_sindica",
+   "rom_ponto_caspia_cimmeria",
+   "rom_ponto_caspia_zyx",
+   "rom_sea_pontus_cimmerius"
+  ],
+  "rom_bosporus_sindica": [
+   "rom_bosporus_maeotia",
+   "rom_caucasia_colchis",
+   "rom_ponto_caspia_zyx",
+   "rom_sea_pontus_cimmerius"
+  ],
+  "rom_bosporus_taurica": [
+   "rom_ponto_caspia_cimmeria",
+   "rom_sea_pontus_cimmerius"
+  ],
+  "rom_britannia_brigantia": [
+   "rom_britannia_britannia",
+   "rom_britannia_demetia",
+   "rom_caledonia_et_hibernia_caledonia",
+   "rom_sea_mare_hibernicum",
+   "rom_sea_oceanus_germanicus"
+  ],
+  "rom_britannia_britannia": [
+   "rom_britannia_brigantia",
+   "rom_britannia_dumnonia",
+   "rom_sea_oceanus_britannicus",
+   "rom_sea_oceanus_germanicus"
+  ],
+  "rom_britannia_demetia": [
+   "rom_britannia_brigantia",
+   "rom_britannia_dumnonia",
+   "rom_sea_mare_hibernicum"
+  ],
+  "rom_britannia_dumnonia": [
+   "rom_britannia_britannia",
+   "rom_britannia_demetia",
+   "rom_sea_mare_hibernicum",
+   "rom_sea_oceanus_britannicus"
+  ],
+  "rom_caledonia_et_hibernia_caledonia": [
+   "rom_britannia_brigantia",
+   "rom_sea_mare_hibernicum",
+   "rom_sea_oceanus_germanicus"
+  ],
+  "rom_caledonia_et_hibernia_hibernia": [
+   "rom_sea_mare_hibernicum"
+  ],
+  "rom_carmania_eremos_karmania": [
+   "rom_aria_drangiana",
+   "rom_carmania_karmania",
+   "rom_gedrosia_gedrosia",
+   "rom_media_magna_rhagau",
+   "rom_parthia_parthia",
+   "rom_parthia_traxiane"
+  ],
+  "rom_carmania_karmania": [
+   "rom_carmania_eremos_karmania",
+   "rom_gedrosia_gedrosia",
+   "rom_persis_lyan",
+   "rom_persis_parsa",
+   "rom_sea_sinus_persicus"
+  ],
+  "rom_cartaginensis_baleareis": [
+   "rom_sea_mare_hispanum"
+  ],
+  "rom_cartaginensis_bastetania": [
+   "rom_baetica_baeturia",
+   "rom_baetica_turdetania",
+   "rom_cartaginensis_celtiberia",
+   "rom_cartaginensis_edetania",
+   "rom_sea_mare_hispanum",
+   "rom_sea_mare_ibericum"
+  ],
+  "rom_cartaginensis_celtiberia": [
+   "rom_cartaginensis_bastetania",
+   "rom_cartaginensis_edetania",
+   "rom_lusitania_celtica",
+   "rom_tarraconensis_cantabria"
+  ],
+  "rom_cartaginensis_edetania": [
+   "rom_cartaginensis_bastetania",
+   "rom_cartaginensis_celtiberia",
+   "rom_sea_mare_hispanum",
+   "rom_tarraconensis_tarraconensis"
+  ],
+  "rom_caucasia_albania": [
+   "rom_caucasia_iberia",
+   "rom_media_magna_atropatene",
+   "rom_ponto_caspia_didoya",
+   "rom_sea_mare_caspium"
+  ],
+  "rom_caucasia_colchis": [
+   "rom_bithynia_et_pontus_riza",
+   "rom_bosporus_sindica",
+   "rom_caucasia_iberia",
+   "rom_ponto_caspia_zyx",
+   "rom_sea_pontus_euxinus"
+  ],
+  "rom_caucasia_iberia": [
+   "rom_armenia_armenia",
+   "rom_caucasia_albania",
+   "rom_caucasia_colchis",
+   "rom_ponto_caspia_didoya",
+   "rom_ponto_caspia_zyx"
+  ],
+  "rom_celtica_aremorica": [
+   "rom_aquitania_pictavis",
+   "rom_celtica_lutetia",
+   "rom_sea_oceanus_britannicus",
+   "rom_sea_sinus_aquitanus"
+  ],
+  "rom_celtica_lugdunensis": [
+   "rom_aquitania_gergovia",
+   "rom_aquitania_pictavis",
+   "rom_belgica_arduenna_silva",
+   "rom_germania_minor_germania_superior",
+   "rom_provincia_transalpina"
+  ],
+  "rom_celtica_lutetia": [
+   "rom_aquitania_pictavis",
+   "rom_belgica_silva_carbonaria",
+   "rom_celtica_aremorica",
+   "rom_sea_oceanus_britannicus"
+  ],
+  "rom_chorasmia_korasmia": [
+   "rom_chorasmia_transcaspia",
+   "rom_scythia_usturt",
+   "rom_transoxania_kangju"
+  ],
+  "rom_chorasmia_transcaspia": [
+   "rom_aria_margiana",
+   "rom_chorasmia_korasmia",
+   "rom_parthia_astauene",
+   "rom_scythia_usturt",
+   "rom_sea_mare_caspium",
+   "rom_transoxania_kangju",
+   "rom_transoxania_sodgiana"
+  ],
+  "rom_cilicia_cilicia": [
+   "rom_cilicia_pamphylia",
+   "rom_galatia_et_cappadocia_cappadocia",
+   "rom_sea_mare_phoenicum",
+   "rom_syria_syria"
+  ],
+  "rom_cilicia_cyprus": [
+   "rom_sea_mare_phoenicum"
+  ],
+  "rom_cilicia_pamphylia": [
+   "rom_asia_lydia",
+   "rom_asia_phrygia",
+   "rom_cilicia_cilicia",
+   "rom_galatia_et_cappadocia_lycaonia",
+   "rom_sea_mare_carpathium"
+  ],
+  "rom_cisalpina_insubria": [
+   "rom_cisalpina_liguria",
+   "rom_cisalpina_venetia",
+   "rom_provincia_transalpina",
+   "rom_raetia_et_noricum_helvetia",
+   "rom_raetia_et_noricum_raetia"
+  ],
+  "rom_cisalpina_liguria": [
+   "rom_cisalpina_insubria",
+   "rom_cisalpina_venetia",
+   "rom_italia_etruria",
+   "rom_provincia_transalpina",
+   "rom_sea_sinus_gallicus"
+  ],
+  "rom_cisalpina_venetia": [
+   "rom_cisalpina_insubria",
+   "rom_cisalpina_liguria",
+   "rom_illyria_liburnia",
+   "rom_italia_picenum",
+   "rom_raetia_et_noricum_noricum",
+   "rom_sea_mare_adriaticum"
+  ],
+  "rom_corsica_et_sardinia_corsica": [
+   "rom_sea_mare_tyrrhenum"
+  ],
+  "rom_corsica_et_sardinia_sardinia": [
+   "rom_sea_mare_tyrrhenum"
+  ],
+  "rom_dacia_bastarnia": [
+   "rom_dacia_dacia_inferior",
+   "rom_dacia_dacia_superior",
+   "rom_ponto_caspia_oium",
+   "rom_sarmatia_galicia"
+  ],
+  "rom_dacia_dacia_inferior": [
+   "rom_dacia_bastarnia",
+   "rom_dacia_dacia_superior",
+   "rom_riv_danuvius"
+  ],
+  "rom_dacia_dacia_superior": [
+   "rom_dacia_bastarnia",
+   "rom_dacia_dacia_inferior",
+   "rom_pannonia_pannonia_inferior",
+   "rom_sarmatia_galicia"
+  ],
+  "rom_galatia_et_cappadocia_cappadocia": [
+   "rom_bithynia_et_pontus_pontos",
+   "rom_cilicia_cilicia",
+   "rom_galatia_et_cappadocia_galatia",
+   "rom_galatia_et_cappadocia_lycaonia"
+  ],
+  "rom_galatia_et_cappadocia_commagene": [
+   "rom_armenia_sophene",
+   "rom_bithynia_et_pontus_pontos",
+   "rom_mesopotamia_osroene",
+   "rom_syria_syria"
+  ],
+  "rom_galatia_et_cappadocia_galatia": [
+   "rom_asia_phrygia",
+   "rom_bithynia_et_pontus_bythynia",
+   "rom_bithynia_et_pontus_paphlagonia",
+   "rom_bithynia_et_pontus_pontos",
+   "rom_galatia_et_cappadocia_cappadocia",
+   "rom_galatia_et_cappadocia_lycaonia"
+  ],
+  "rom_galatia_et_cappadocia_lycaonia": [
+   "rom_cilicia_pamphylia",
+   "rom_galatia_et_cappadocia_cappadocia",
+   "rom_galatia_et_cappadocia_galatia"
+  ],
+  "rom_gedrosia_gedrosia": [
+   "rom_aria_drangiana",
+   "rom_carmania_eremos_karmania",
+   "rom_carmania_karmania",
+   "rom_gedrosia_rhambacia",
+   "rom_sea_mare_indicum"
+  ],
+  "rom_gedrosia_rhambacia": [
+   "rom_arachosia_arachosia",
+   "rom_aria_drangiana",
+   "rom_gedrosia_gedrosia",
+   "rom_sea_mare_indicum"
+  ],
+  "rom_germania_minor_germania_inferior": [
+   "rom_belgica_arduenna_silva",
+   "rom_belgica_silva_carbonaria",
+   "rom_germania_minor_germania_superior",
+   "rom_magna_germania_silva_bacenis",
+   "rom_riv_rhenus"
+  ],
+  "rom_germania_minor_germania_superior": [
+   "rom_belgica_arduenna_silva",
+   "rom_celtica_lugdunensis",
+   "rom_germania_minor_germania_inferior",
+   "rom_magna_germania_silva_nigra",
+   "rom_raetia_et_noricum_helvetia"
+  ],
+  "rom_hellas_attiki": [
+   "rom_hellas_peloponnesos",
+   "rom_macedonia_thessalia",
+   "rom_sea_mare_aegaeum",
+   "rom_sea_mare_ionium"
+  ],
+  "rom_hellas_creta": [
+   "rom_sea_mare_carpathium"
+  ],
+  "rom_hellas_peloponnesos": [
+   "rom_hellas_attiki",
+   "rom_sea_mare_aegaeum",
+   "rom_sea_mare_ionium"
+  ],
+  "rom_hercynia_hercynia_silva": [
+   "rom_hercynia_luna_silva",
+   "rom_magna_germania_silva_nigra",
+   "rom_raetia_et_noricum_noricum",
+   "rom_suebia_lusatia"
+  ],
+  "rom_hercynia_luna_silva": [
+   "rom_hercynia_hercynia_silva",
+   "rom_pannonia_transdanubia",
+   "rom_sarmatia_galicia",
+   "rom_silesia_silesia"
+  ],
+  "rom_illyria_dalmatia": [
+   "rom_illyria_illyria",
+   "rom_illyria_liburnia",
+   "rom_pannonia_pannonia_inferior",
+   "rom_sea_mare_adriaticum",
+   "rom_thracia_dardania"
+  ],
+  "rom_illyria_illyria": [
+   "rom_illyria_dalmatia",
+   "rom_macedonia_epeiros",
+   "rom_macedonia_makedonia",
+   "rom_sea_mare_adriaticum",
+   "rom_thracia_dardania"
+  ],
+  "rom_illyria_liburnia": [
+   "rom_cisalpina_venetia",
+   "rom_illyria_dalmatia",
+   "rom_pannonia_pannonia_superior",
+   "rom_sea_mare_adriaticum"
+  ],
+  "rom_italia_etruria": [
+   "rom_cisalpina_liguria",
+   "rom_italia_latium",
+   "rom_italia_picenum",
+   "rom_sea_mare_tyrrhenum",
+   "rom_sea_sinus_gallicus"
+  ],
+  "rom_italia_latium": [
+   "rom_italia_etruria",
+   "rom_italia_picenum",
+   "rom_italia_samnium",
+   "rom_sea_mare_tyrrhenum"
+  ],
+  "rom_italia_picenum": [
+   "rom_cisalpina_venetia",
+   "rom_italia_etruria",
+   "rom_italia_latium",
+   "rom_italia_samnium",
+   "rom_sea_mare_adriaticum"
+  ],
+  "rom_italia_samnium": [
+   "rom_italia_latium",
+   "rom_italia_picenum",
+   "rom_magna_graecia_bruttium",
+   "rom_magna_graecia_calabria",
+   "rom_sea_mare_adriaticum",
+   "rom_sea_mare_tyrrhenum"
+  ],
+  "rom_libue_cyrenaica": [
+   "rom_africa_syrtis",
+   "rom_libue_marmarica",
+   "rom_libue_oases",
+   "rom_libue_siwa",
+   "rom_sea_syrtis"
+  ],
+  "rom_libue_marmarica": [
+   "rom_aegyptos_ta_mehu",
+   "rom_libue_cyrenaica",
+   "rom_libue_siwa",
+   "rom_sea_mare_aegyptum"
+  ],
+  "rom_libue_oases": [
+   "rom_africa_syrtis",
+   "rom_libue_cyrenaica",
+   "rom_libue_siwa",
+   "rom_phazania_zinchecra"
+  ],
+  "rom_libue_siwa": [
+   "rom_aegyptos_ta_ament",
+   "rom_libue_cyrenaica",
+   "rom_libue_marmarica",
+   "rom_libue_oases"
+  ],
+  "rom_lusitania_celtica": [
+   "rom_baetica_baeturia",
+   "rom_cartaginensis_celtiberia",
+   "rom_lusitania_lusitania",
+   "rom_sea_oceanus_atlanticus",
+   "rom_sea_oceanus_gallicus"
+  ],
+  "rom_lusitania_lusitania": [
+   "rom_lusitania_celtica",
+   "rom_sea_oceanus_gallicus",
+   "rom_tarraconensis_callaecia"
+  ],
+  "rom_macedonia_epeiros": [
+   "rom_illyria_illyria",
+   "rom_macedonia_makedonia",
+   "rom_macedonia_thessalia",
+   "rom_sea_mare_ionium"
+  ],
+  "rom_macedonia_makedonia": [
+   "rom_illyria_illyria",
+   "rom_macedonia_epeiros",
+   "rom_macedonia_thessalia",
+   "rom_sea_mare_aegaeum",
+   "rom_thracia_dardania",
+   "rom_thracia_thracia"
+  ],
+  "rom_macedonia_thessalia": [
+   "rom_hellas_attiki",
+   "rom_macedonia_epeiros",
+   "rom_macedonia_makedonia",
+   "rom_sea_mare_aegaeum",
+   "rom_sea_mare_ionium"
+  ],
+  "rom_magna_germania_frisia": [
+   "rom_magna_germania_silva_bacenis",
+   "rom_riv_rhenus",
+   "rom_sea_oceanus_germanicus",
+   "rom_suebia_cimbria"
+  ],
+  "rom_magna_germania_silva_bacenis": [
+   "rom_germania_minor_germania_inferior",
+   "rom_magna_germania_frisia",
+   "rom_magna_germania_silva_nigra",
+   "rom_riv_rhenus",
+   "rom_suebia_cimbria",
+   "rom_suebia_lusatia",
+   "rom_suebia_rugia"
+  ],
+  "rom_magna_germania_silva_nigra": [
+   "rom_germania_minor_germania_superior",
+   "rom_hercynia_hercynia_silva",
+   "rom_magna_germania_silva_bacenis",
+   "rom_raetia_et_noricum_helvetia",
+   "rom_raetia_et_noricum_raetia"
+  ],
+  "rom_magna_graecia_bruttium": [
+   "rom_italia_samnium",
+   "rom_magna_graecia_calabria",
+   "rom_sea_mare_ionium",
+   "rom_sea_mare_tyrrhenum"
+  ],
+  "rom_magna_graecia_calabria": [
+   "rom_italia_samnium",
+   "rom_magna_graecia_bruttium",
+   "rom_sea_mare_ionium"
+  ],
+  "rom_magna_graecia_lilybaion": [
+   "rom_magna_graecia_sirako",
+   "rom_sea_mare_africum",
+   "rom_sea_mare_ionium",
+   "rom_sea_mare_tyrrhenum"
+  ],
+  "rom_magna_graecia_sirako": [
+   "rom_magna_graecia_lilybaion",
+   "rom_sea_mare_ionium",
+   "rom_sea_mare_tyrrhenum"
+  ],
+  "rom_mauretania_atlas": [
+   "rom_mauretania_gaetulia",
+   "rom_mauretania_tingitana",
+   "rom_sea_oceanus_atlanticus"
+  ],
+  "rom_mauretania_gaetulia": [
+   "rom_africa_byzacium",
+   "rom_mauretania_atlas",
+   "rom_mauretania_numidia",
+   "rom_mauretania_tingitana",
+   "rom_phazania_tidamensi"
+  ],
+  "rom_mauretania_numidia": [
+   "rom_africa_zeugitana",
+   "rom_mauretania_gaetulia",
+   "rom_mauretania_tingitana",
+   "rom_sea_mare_ibericum"
+  ],
+  "rom_mauretania_tingitana": [
+   "rom_mauretania_atlas",
+   "rom_mauretania_gaetulia",
+   "rom_mauretania_numidia",
+   "rom_sea_mare_ibericum",
+   "rom_sea_oceanus_atlanticus"
+  ],
+  "rom_media_magna_atropatene": [
+   "rom_armenia_armenia",
+   "rom_armenia_corduene",
+   "rom_caucasia_albania",
+   "rom_media_magna_media",
+   "rom_mesopotamia_athura",
+   "rom_parthia_hyrcania",
+   "rom_sea_mare_caspium"
+  ],
+  "rom_media_magna_media": [
+   "rom_media_magna_atropatene",
+   "rom_media_magna_rhagau",
+   "rom_mesopotamia_babylonia",
+   "rom_parthia_hyrcania",
+   "rom_persis_elam"
+  ],
+  "rom_media_magna_rhagau": [
+   "rom_carmania_eremos_karmania",
+   "rom_media_magna_media",
+   "rom_parthia_hyrcania",
+   "rom_parthia_parthia",
+   "rom_persis_elam",
+   "rom_persis_parsa"
+  ],
+  "rom_mesopotamia_athura": [
+   "rom_armenia_corduene",
+   "rom_media_magna_atropatene",
+   "rom_mesopotamia_babylonia",
+   "rom_mesopotamia_osroene",
+   "rom_syria_eremos_syria"
+  ],
+  "rom_mesopotamia_babylonia": [
+   "rom_arabia_magna_kedar",
+   "rom_media_magna_media",
+   "rom_mesopotamia_athura",
+   "rom_mesopotamia_mesene",
+   "rom_persis_elam"
+  ],
+  "rom_mesopotamia_mesene": [
+   "rom_arabia_magna_dilmun",
+   "rom_arabia_magna_kedar",
+   "rom_mesopotamia_babylonia",
+   "rom_persis_elam",
+   "rom_sea_sinus_persicus"
+  ],
+  "rom_mesopotamia_osroene": [
+   "rom_armenia_corduene",
+   "rom_galatia_et_cappadocia_commagene",
+   "rom_mesopotamia_athura",
+   "rom_syria_aram",
+   "rom_syria_eremos_syria",
+   "rom_syria_syria"
+  ],
+  "rom_nabataea_havilah": [
+   "rom_arabia_magna_kedar",
+   "rom_arabia_magna_lathrippa",
+   "rom_nabataea_lihyan",
+   "rom_sea_sinus_arabicus"
+  ],
+  "rom_nabataea_iudaea": [
+   "rom_aegyptos_ta_mehu",
+   "rom_nabataea_jordan",
+   "rom_sea_mare_aegyptum",
+   "rom_sea_mare_phoenicum",
+   "rom_sea_sinus_arabicus",
+   "rom_syria_phonecia"
+  ],
+  "rom_nabataea_jordan": [
+   "rom_arabia_magna_kedar",
+   "rom_nabataea_iudaea",
+   "rom_nabataea_lihyan",
+   "rom_sea_sinus_arabicus",
+   "rom_syria_aram"
+  ],
+  "rom_nabataea_lihyan": [
+   "rom_arabia_magna_kedar",
+   "rom_nabataea_havilah",
+   "rom_nabataea_jordan"
+  ],
+  "rom_pannonia_pannonia_inferior": [
+   "rom_dacia_dacia_superior",
+   "rom_illyria_dalmatia",
+   "rom_pannonia_pannonia_superior",
+   "rom_pannonia_transdanubia",
+   "rom_riv_danuvius",
+   "rom_thracia_dardania"
+  ],
+  "rom_pannonia_pannonia_superior": [
+   "rom_illyria_liburnia",
+   "rom_pannonia_pannonia_inferior",
+   "rom_pannonia_transdanubia",
+   "rom_raetia_et_noricum_noricum"
+  ],
+  "rom_pannonia_transdanubia": [
+   "rom_hercynia_luna_silva",
+   "rom_pannonia_pannonia_inferior",
+   "rom_pannonia_pannonia_superior",
+   "rom_raetia_et_noricum_noricum"
+  ],
+  "rom_parthia_astauene": [
+   "rom_aria_aria",
+   "rom_aria_margiana",
+   "rom_chorasmia_transcaspia",
+   "rom_parthia_hyrcania",
+   "rom_parthia_traxiane",
+   "rom_sea_mare_caspium"
+  ],
+  "rom_parthia_hyrcania": [
+   "rom_media_magna_atropatene",
+   "rom_media_magna_media",
+   "rom_media_magna_rhagau",
+   "rom_parthia_astauene",
+   "rom_parthia_parthia",
+   "rom_parthia_traxiane",
+   "rom_sea_mare_caspium"
+  ],
+  "rom_parthia_parthia": [
+   "rom_carmania_eremos_karmania",
+   "rom_media_magna_rhagau",
+   "rom_parthia_hyrcania",
+   "rom_parthia_traxiane"
+  ],
+  "rom_parthia_traxiane": [
+   "rom_aria_aria",
+   "rom_carmania_eremos_karmania",
+   "rom_parthia_astauene",
+   "rom_parthia_hyrcania",
+   "rom_parthia_parthia"
+  ],
+  "rom_persis_elam": [
+   "rom_media_magna_media",
+   "rom_media_magna_rhagau",
+   "rom_mesopotamia_babylonia",
+   "rom_mesopotamia_mesene",
+   "rom_persis_lyan",
+   "rom_persis_parsa"
+  ],
+  "rom_persis_lyan": [
+   "rom_carmania_karmania",
+   "rom_persis_elam",
+   "rom_persis_parsa",
+   "rom_sea_sinus_persicus"
+  ],
+  "rom_persis_parsa": [
+   "rom_carmania_karmania",
+   "rom_media_magna_rhagau",
+   "rom_persis_elam",
+   "rom_persis_lyan"
+  ],
+  "rom_phazania_tidamensi": [
+   "rom_africa_byzacium",
+   "rom_africa_tripolis",
+   "rom_mauretania_gaetulia",
+   "rom_phazania_zinchecra"
+  ],
+  "rom_phazania_zinchecra": [
+   "rom_africa_syrtis",
+   "rom_africa_tripolis",
+   "rom_libue_oases",
+   "rom_phazania_tidamensi"
+  ],
+  "rom_ponto_caspia_cimmeria": [
+   "rom_bosporus_maeotia",
+   "rom_bosporus_taurica",
+   "rom_ponto_caspia_didoya",
+   "rom_ponto_caspia_oium",
+   "rom_ponto_caspia_zyx",
+   "rom_sea_pontus_cimmerius",
+   "rom_sea_pontus_thracius"
+  ],
+  "rom_ponto_caspia_didoya": [
+   "rom_caucasia_albania",
+   "rom_caucasia_iberia",
+   "rom_ponto_caspia_cimmeria",
+   "rom_ponto_caspia_zyx",
+   "rom_scythia_scythia",
+   "rom_sea_mare_caspium"
+  ],
+  "rom_ponto_caspia_oium": [
+   "rom_dacia_bastarnia",
+   "rom_ponto_caspia_cimmeria",
+   "rom_sarmatia_pripet",
+   "rom_sea_pontus_thracius"
+  ],
+  "rom_ponto_caspia_zyx": [
+   "rom_bosporus_maeotia",
+   "rom_bosporus_sindica",
+   "rom_caucasia_colchis",
+   "rom_caucasia_iberia",
+   "rom_ponto_caspia_cimmeria",
+   "rom_ponto_caspia_didoya"
+  ],
+  "rom_provincia_narbonensis": [
+   "rom_aquitania_aquitania",
+   "rom_provincia_transalpina",
+   "rom_sea_sinus_gallicus",
+   "rom_tarraconensis_tarraconensis"
+  ],
+  "rom_provincia_transalpina": [
+   "rom_aquitania_gergovia",
+   "rom_celtica_lugdunensis",
+   "rom_cisalpina_insubria",
+   "rom_cisalpina_liguria",
+   "rom_provincia_narbonensis",
+   "rom_sea_sinus_gallicus"
+  ],
+  "rom_raetia_et_noricum_helvetia": [
+   "rom_cisalpina_insubria",
+   "rom_germania_minor_germania_superior",
+   "rom_magna_germania_silva_nigra",
+   "rom_raetia_et_noricum_raetia"
+  ],
+  "rom_raetia_et_noricum_noricum": [
+   "rom_cisalpina_venetia",
+   "rom_hercynia_hercynia_silva",
+   "rom_pannonia_pannonia_superior",
+   "rom_pannonia_transdanubia",
+   "rom_raetia_et_noricum_raetia"
+  ],
+  "rom_raetia_et_noricum_raetia": [
+   "rom_cisalpina_insubria",
+   "rom_magna_germania_silva_nigra",
+   "rom_raetia_et_noricum_helvetia",
+   "rom_raetia_et_noricum_noricum"
+  ],
+  "rom_sarmatia_aestia": [
+   "rom_sarmatia_pripet",
+   "rom_sea_mare_suevicum",
+   "rom_suebia_bomeranorum"
+  ],
+  "rom_sarmatia_galicia": [
+   "rom_dacia_bastarnia",
+   "rom_dacia_dacia_superior",
+   "rom_hercynia_luna_silva",
+   "rom_sarmatia_pripet",
+   "rom_silesia_leda"
+  ],
+  "rom_sarmatia_pripet": [
+   "rom_ponto_caspia_oium",
+   "rom_sarmatia_aestia",
+   "rom_sarmatia_galicia",
+   "rom_silesia_leda"
+  ],
+  "rom_scythia_scythia": [
+   "rom_ponto_caspia_didoya",
+   "rom_scythia_turan",
+   "rom_sea_mare_caspium"
+  ],
+  "rom_scythia_turan": [
+   "rom_scythia_scythia",
+   "rom_scythia_usturt",
+   "rom_sea_mare_caspium"
+  ],
+  "rom_scythia_usturt": [
+   "rom_chorasmia_korasmia",
+   "rom_chorasmia_transcaspia",
+   "rom_scythia_turan",
+   "rom_sea_mare_caspium"
+  ],
+  "rom_silesia_leda": [
+   "rom_sarmatia_galicia",
+   "rom_sarmatia_pripet",
+   "rom_silesia_silesia",
+   "rom_suebia_bomeranorum"
+  ],
+  "rom_silesia_silesia": [
+   "rom_hercynia_luna_silva",
+   "rom_silesia_leda",
+   "rom_suebia_lusatia"
+  ],
+  "rom_suebia_bomeranorum": [
+   "rom_sarmatia_aestia",
+   "rom_sea_mare_suevicum",
+   "rom_silesia_leda",
+   "rom_suebia_lusatia",
+   "rom_suebia_rugia"
+  ],
+  "rom_suebia_cimbria": [
+   "rom_magna_germania_frisia",
+   "rom_magna_germania_silva_bacenis",
+   "rom_sea_mare_suevicum",
+   "rom_sea_oceanus_germanicus",
+   "rom_suebia_rugia"
+  ],
+  "rom_suebia_lusatia": [
+   "rom_hercynia_hercynia_silva",
+   "rom_magna_germania_silva_bacenis",
+   "rom_silesia_silesia",
+   "rom_suebia_bomeranorum",
+   "rom_suebia_rugia"
+  ],
+  "rom_suebia_rugia": [
+   "rom_magna_germania_silva_bacenis",
+   "rom_sea_mare_suevicum",
+   "rom_suebia_bomeranorum",
+   "rom_suebia_cimbria",
+   "rom_suebia_lusatia"
+  ],
+  "rom_syria_aram": [
+   "rom_arabia_magna_kedar",
+   "rom_mesopotamia_osroene",
+   "rom_nabataea_jordan",
+   "rom_syria_eremos_syria",
+   "rom_syria_phonecia",
+   "rom_syria_syria"
+  ],
+  "rom_syria_eremos_syria": [
+   "rom_arabia_magna_kedar",
+   "rom_mesopotamia_athura",
+   "rom_mesopotamia_osroene",
+   "rom_syria_aram"
+  ],
+  "rom_syria_phonecia": [
+   "rom_nabataea_iudaea",
+   "rom_sea_mare_phoenicum",
+   "rom_syria_aram",
+   "rom_syria_syria"
+  ],
+  "rom_syria_syria": [
+   "rom_cilicia_cilicia",
+   "rom_galatia_et_cappadocia_commagene",
+   "rom_mesopotamia_osroene",
+   "rom_sea_mare_phoenicum",
+   "rom_syria_aram",
+   "rom_syria_phonecia"
+  ],
+  "rom_tarraconensis_callaecia": [
+   "rom_lusitania_lusitania",
+   "rom_sea_oceanus_gallicus",
+   "rom_tarraconensis_cantabria"
+  ],
+  "rom_tarraconensis_cantabria": [
+   "rom_aquitania_aquitania",
+   "rom_cartaginensis_celtiberia",
+   "rom_sea_sinus_aquitanus",
+   "rom_tarraconensis_callaecia",
+   "rom_tarraconensis_tarraconensis"
+  ],
+  "rom_tarraconensis_tarraconensis": [
+   "rom_aquitania_aquitania",
+   "rom_cartaginensis_edetania",
+   "rom_provincia_narbonensis",
+   "rom_sea_mare_hispanum",
+   "rom_sea_sinus_gallicus",
+   "rom_tarraconensis_cantabria"
+  ],
+  "rom_terra_incognita": [],
+  "rom_thracia_byzantion": [
+   "rom_sea_mare_aegaeum",
+   "rom_sea_pontus_thracius",
+   "rom_thracia_moesia",
+   "rom_thracia_thracia"
+  ],
+  "rom_thracia_dardania": [
+   "rom_illyria_dalmatia",
+   "rom_illyria_illyria",
+   "rom_macedonia_makedonia",
+   "rom_pannonia_pannonia_inferior",
+   "rom_riv_danuvius",
+   "rom_thracia_moesia",
+   "rom_thracia_thracia"
+  ],
+  "rom_thracia_moesia": [
+   "rom_riv_danuvius",
+   "rom_sea_pontus_thracius",
+   "rom_thracia_byzantion",
+   "rom_thracia_dardania",
+   "rom_thracia_thracia"
+  ],
+  "rom_thracia_thracia": [
+   "rom_macedonia_makedonia",
+   "rom_sea_mare_aegaeum",
+   "rom_thracia_byzantion",
+   "rom_thracia_dardania",
+   "rom_thracia_moesia"
+  ],
+  "rom_transoxania_kangju": [
+   "rom_chorasmia_korasmia",
+   "rom_chorasmia_transcaspia",
+   "rom_transoxania_sodgiana"
+  ],
+  "rom_transoxania_sodgiana": [
+   "rom_bactria_baktria",
+   "rom_bactria_tocharia",
+   "rom_chorasmia_transcaspia",
+   "rom_transoxania_kangju"
+  ],
+  "rom_riv_danuvius": [
+   "rom_dacia_dacia_inferior",
+   "rom_pannonia_pannonia_inferior",
+   "rom_sea_pontus_thracius",
+   "rom_thracia_dardania",
+   "rom_thracia_moesia"
+  ],
+  "rom_riv_nilos": [
+   "rom_aegyptos_ta_abt",
+   "rom_aegyptos_ta_ament",
+   "rom_aegyptos_ta_mehu",
+   "rom_aegyptos_ta_shemau",
+   "rom_sea_mare_aegyptum"
+  ],
+  "rom_riv_rhenus": [
+   "rom_germania_minor_germania_inferior",
+   "rom_magna_germania_frisia",
+   "rom_magna_germania_silva_bacenis",
+   "rom_sea_oceanus_britannicus"
+  ],
+  "rom_sea_lake": [],
+  "rom_sea_mare_adriaticum": [
+   "rom_cisalpina_venetia",
+   "rom_illyria_dalmatia",
+   "rom_illyria_illyria",
+   "rom_illyria_liburnia",
+   "rom_italia_picenum",
+   "rom_italia_samnium",
+   "rom_sea_mare_ionium"
+  ],
+  "rom_sea_mare_aegaeum": [
+   "rom_asia_lydia",
+   "rom_asia_mysia",
+   "rom_bithynia_et_pontus_bythynia",
+   "rom_hellas_attiki",
+   "rom_hellas_peloponnesos",
+   "rom_macedonia_makedonia",
+   "rom_macedonia_thessalia",
+   "rom_sea_mare_carpathium",
+   "rom_sea_mare_internum",
+   "rom_sea_mare_ionium",
+   "rom_sea_pontus_thracius",
+   "rom_thracia_byzantion",
+   "rom_thracia_thracia"
+  ],
+  "rom_sea_mare_aegyptum": [
+   "rom_aegyptos_ta_mehu",
+   "rom_libue_marmarica",
+   "rom_nabataea_iudaea",
+   "rom_riv_nilos",
+   "rom_sea_mare_carpathium",
+   "rom_sea_mare_phoenicum",
+   "rom_sea_syrtis"
+  ],
+  "rom_sea_mare_africum": [
+   "rom_africa_byzacium",
+   "rom_africa_zeugitana",
+   "rom_magna_graecia_lilybaion",
+   "rom_sea_mare_hispanum",
+   "rom_sea_mare_ibericum",
+   "rom_sea_mare_internum",
+   "rom_sea_mare_ionium",
+   "rom_sea_mare_tyrrhenum",
+   "rom_sea_syrtis"
+  ],
+  "rom_sea_mare_carpathium": [
+   "rom_asia_lydia",
+   "rom_asia_rhodes",
+   "rom_cilicia_pamphylia",
+   "rom_hellas_creta",
+   "rom_sea_mare_aegaeum",
+   "rom_sea_mare_aegyptum",
+   "rom_sea_mare_internum",
+   "rom_sea_mare_phoenicum",
+   "rom_sea_syrtis"
+  ],
+  "rom_sea_mare_caspium": [
+   "rom_caucasia_albania",
+   "rom_chorasmia_transcaspia",
+   "rom_media_magna_atropatene",
+   "rom_parthia_astauene",
+   "rom_parthia_hyrcania",
+   "rom_ponto_caspia_didoya",
+   "rom_scythia_scythia",
+   "rom_scythia_turan",
+   "rom_scythia_usturt"
+  ],
+  "rom_sea_mare_hibernicum": [
+   "rom_britannia_brigantia",
+   "rom_britannia_demetia",
+   "rom_britannia_dumnonia",
+   "rom_caledonia_et_hibernia_caledonia",
+   "rom_caledonia_et_hibernia_hibernia",
+   "rom_sea_oceanus_britannicus",
+   "rom_sea_oceanus_germanicus",
+   "rom_sea_sinus_aquitanus"
+  ],
+  "rom_sea_mare_hispanum": [
+   "rom_cartaginensis_baleareis",
+   "rom_cartaginensis_bastetania",
+   "rom_cartaginensis_edetania",
+   "rom_sea_mare_africum",
+   "rom_sea_mare_ibericum",
+   "rom_sea_mare_tyrrhenum",
+   "rom_sea_sinus_gallicus",
+   "rom_tarraconensis_tarraconensis"
+  ],
+  "rom_sea_mare_ibericum": [
+   "rom_baetica_turdetania",
+   "rom_cartaginensis_bastetania",
+   "rom_mauretania_numidia",
+   "rom_mauretania_tingitana",
+   "rom_sea_mare_africum",
+   "rom_sea_mare_hispanum",
+   "rom_sea_oceanus_atlanticus"
+  ],
+  "rom_sea_mare_indicum": [
+   "rom_arabia_felix_himyar",
+   "rom_arabia_felix_maka",
+   "rom_arabia_felix_saba",
+   "rom_gedrosia_gedrosia",
+   "rom_gedrosia_rhambacia",
+   "rom_sea_sinus_arabicus",
+   "rom_sea_sinus_persicus"
+  ],
+  "rom_sea_mare_internum": [
+   "rom_sea_mare_aegaeum",
+   "rom_sea_mare_africum",
+   "rom_sea_mare_carpathium",
+   "rom_sea_mare_ionium",
+   "rom_sea_syrtis"
+  ],
+  "rom_sea_mare_ionium": [
+   "rom_hellas_attiki",
+   "rom_hellas_peloponnesos",
+   "rom_macedonia_epeiros",
+   "rom_macedonia_thessalia",
+   "rom_magna_graecia_bruttium",
+   "rom_magna_graecia_calabria",
+   "rom_magna_graecia_lilybaion",
+   "rom_magna_graecia_sirako",
+   "rom_sea_mare_adriaticum",
+   "rom_sea_mare_aegaeum",
+   "rom_sea_mare_africum",
+   "rom_sea_mare_internum",
+   "rom_sea_mare_tyrrhenum"
+  ],
+  "rom_sea_mare_phoenicum": [
+   "rom_cilicia_cilicia",
+   "rom_cilicia_cyprus",
+   "rom_nabataea_iudaea",
+   "rom_sea_mare_aegyptum",
+   "rom_sea_mare_carpathium",
+   "rom_syria_phonecia",
+   "rom_syria_syria"
+  ],
+  "rom_sea_mare_suevicum": [
+   "rom_sarmatia_aestia",
+   "rom_sea_oceanus_germanicus",
+   "rom_suebia_bomeranorum",
+   "rom_suebia_cimbria",
+   "rom_suebia_rugia"
+  ],
+  "rom_sea_mare_tyrrhenum": [
+   "rom_corsica_et_sardinia_corsica",
+   "rom_corsica_et_sardinia_sardinia",
+   "rom_italia_etruria",
+   "rom_italia_latium",
+   "rom_italia_samnium",
+   "rom_magna_graecia_bruttium",
+   "rom_magna_graecia_lilybaion",
+   "rom_magna_graecia_sirako",
+   "rom_sea_mare_africum",
+   "rom_sea_mare_hispanum",
+   "rom_sea_mare_ionium",
+   "rom_sea_sinus_gallicus"
+  ],
+  "rom_sea_oceanus_atlanticus": [
+   "rom_baetica_baeturia",
+   "rom_baetica_turdetania",
+   "rom_lusitania_celtica",
+   "rom_mauretania_atlas",
+   "rom_mauretania_tingitana",
+   "rom_sea_mare_ibericum",
+   "rom_sea_oceanus_gallicus"
+  ],
+  "rom_sea_oceanus_britannicus": [
+   "rom_belgica_silva_carbonaria",
+   "rom_britannia_britannia",
+   "rom_britannia_dumnonia",
+   "rom_celtica_aremorica",
+   "rom_celtica_lutetia",
+   "rom_riv_rhenus",
+   "rom_sea_mare_hibernicum",
+   "rom_sea_oceanus_germanicus",
+   "rom_sea_sinus_aquitanus"
+  ],
+  "rom_sea_oceanus_gallicus": [
+   "rom_lusitania_celtica",
+   "rom_lusitania_lusitania",
+   "rom_sea_oceanus_atlanticus",
+   "rom_sea_sinus_aquitanus",
+   "rom_tarraconensis_callaecia"
+  ],
+  "rom_sea_oceanus_germanicus": [
+   "rom_britannia_brigantia",
+   "rom_britannia_britannia",
+   "rom_caledonia_et_hibernia_caledonia",
+   "rom_magna_germania_frisia",
+   "rom_sea_mare_hibernicum",
+   "rom_sea_mare_suevicum",
+   "rom_sea_oceanus_britannicus",
+   "rom_suebia_cimbria"
+  ],
+  "rom_sea_pontus_cimmerius": [
+   "rom_bosporus_maeotia",
+   "rom_bosporus_sindica",
+   "rom_bosporus_taurica",
+   "rom_ponto_caspia_cimmeria",
+   "rom_sea_pontus_euxinus",
+   "rom_sea_pontus_thracius"
+  ],
+  "rom_sea_pontus_euxinus": [
+   "rom_bithynia_et_pontus_paphlagonia",
+   "rom_bithynia_et_pontus_riza",
+   "rom_caucasia_colchis",
+   "rom_sea_pontus_cimmerius",
+   "rom_sea_pontus_thracius"
+  ],
+  "rom_sea_pontus_thracius": [
+   "rom_bithynia_et_pontus_bythynia",
+   "rom_ponto_caspia_cimmeria",
+   "rom_ponto_caspia_oium",
+   "rom_riv_danuvius",
+   "rom_sea_mare_aegaeum",
+   "rom_sea_pontus_cimmerius",
+   "rom_sea_pontus_euxinus",
+   "rom_thracia_byzantion",
+   "rom_thracia_moesia"
+  ],
+  "rom_sea_sinus_aquitanus": [
+   "rom_aquitania_aquitania",
+   "rom_aquitania_pictavis",
+   "rom_celtica_aremorica",
+   "rom_sea_mare_hibernicum",
+   "rom_sea_oceanus_britannicus",
+   "rom_sea_oceanus_gallicus",
+   "rom_tarraconensis_cantabria"
+  ],
+  "rom_sea_sinus_arabicus": [
+   "rom_aegyptos_ta_abt",
+   "rom_aegyptos_ta_shemau",
+   "rom_aithiops_ityopya",
+   "rom_aithiops_medjay",
+   "rom_arabia_felix_himyar",
+   "rom_nabataea_havilah",
+   "rom_nabataea_iudaea",
+   "rom_nabataea_jordan",
+   "rom_sea_mare_indicum"
+  ],
+  "rom_sea_sinus_gallicus": [
+   "rom_cisalpina_liguria",
+   "rom_italia_etruria",
+   "rom_provincia_narbonensis",
+   "rom_provincia_transalpina",
+   "rom_sea_mare_hispanum",
+   "rom_sea_mare_tyrrhenum",
+   "rom_tarraconensis_tarraconensis"
+  ],
+  "rom_sea_sinus_persicus": [
+   "rom_arabia_magna_dilmun",
+   "rom_carmania_karmania",
+   "rom_mesopotamia_mesene",
+   "rom_persis_lyan",
+   "rom_sea_mare_indicum"
+  ],
+  "rom_sea_syrtis": [
+   "rom_africa_syrtis",
+   "rom_africa_tripolis",
+   "rom_libue_cyrenaica",
+   "rom_sea_mare_aegyptum",
+   "rom_sea_mare_africum",
+   "rom_sea_mare_carpathium",
+   "rom_sea_mare_internum"
+  ]
+ }
+}

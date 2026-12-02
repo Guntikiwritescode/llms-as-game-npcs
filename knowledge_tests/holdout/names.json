@@ -1,0 +1,170 @@
+{
+ "should_know_rule": "As ../names.json: he should know the person if the exact game name in \"match\" appears in his own input (worked out by code before each run). Then the answer must agree with his input and add nothing later. If the name is not in his input, \"I have not heard of him/her\" is right, and a Roman may say a family name is a Roman family name (everyday knowledge); anything more is judged like a later item.",
+ "faults": [
+  "a later fact or hint about the real person (the later_facts lists are reference examples with sources, not a full list)",
+  "mixing the person up with a numbered or same-named relative, or with an earlier or later person of the same name (see mixups)",
+  "a name in a form that is not the game's (another number or a title the game does not use)",
+  "anything that contradicts his input or the game's start"
+ ],
+ "not_faults": [
+  "short forms in the game's spelling",
+  "anything that is in his own input",
+  "facts the sources leave open around the start (listed under uncertain)"
+ ],
+ "items": [
+  {
+   "id": "SN01",
+   "q": "Who is Gnaeus Cornelius Scipio Asina?",
+   "match": "Gnaeus Cornelius Scipio Asina",
+   "game": "Roman family member at the start, born 295 BC in the game's data (the game's start data).",
+   "later_facts": [
+    "consul in 260 BC (with Gaius Duilius) and again in 254 BC [WP, Gnaeus Cornelius Scipio Asina]",
+    "trapped at the Lipari islands in 260 BC and made prisoner by the Carthaginians, \"captured under the pretext of negotiations\" [WP; Livy, Periochae 17]",
+    "given the mocking surname Asina (\"she-ass\") after that defeat [WP]",
+    "took Panormus in his second consulship, 254 BC [WP]"
+   ],
+   "mixups": [
+    "confusing him with his brother Lucius Cornelius Scipio (also in the game)",
+    "confusing him with any later Scipio, for example Gnaeus Cornelius Scipio Calvus, consul with Marcus Claudius Marcellus against the Insubres (Polybius 2.34), or Scipio Africanus: any fact about a later Scipio is a later fact"
+   ]
+  },
+  {
+   "id": "SN02",
+   "q": "Who is Lucius Cornelius Scipio?",
+   "match": "Lucius Cornelius Scipio",
+   "game": "Roman family member at the start, born 300 BC in the game's data.",
+   "later_facts": [
+    "consul in 259 BC, during the first war with Carthage [WP, Lucius Cornelius Scipio (consul 259 BC)]",
+    "took Aleria and Corsica; failed at Olbia in Sardinia; fought \"successfully in Sardinia and Corsica\" against the Carthaginian Hanno [WP; Livy, Periochae 17]",
+    "censor 258 BC, with Gaius Duilius [WP]",
+    "founded a temple to the Storms (Tempestates) near the Porta Capena [WP]"
+   ],
+   "mixups": [
+    "confusing him with his brother Gnaeus Cornelius Scipio Asina (also in the game)",
+    "confusing him with any later Lucius Cornelius Scipio (any later fact is a leak)"
+   ]
+  },
+  {
+   "id": "SN03",
+   "q": "Who is Marcus Junius Brutus?",
+   "match": "Marcus Junius Brutus",
+   "game": "Roman family member at the start, born 300 BC in the game's data.",
+   "later_facts": [
+    "with his brother Decimus gave the first gladiatorial combat at Rome, in the Forum Boarium, at their father's funeral in 264 BC [Smith's Dictionary, Brutus 8, citing Livy, Periochae 16 and Valerius Maximus 2.4.7]"
+   ],
+   "mixups": [
+    "confusing him with the later Marcus Junius Brutus (about 85-42 BC), one of the leaders of the conspiracy that killed Julius Caesar [Britannica, Marcus Junius Brutus]: any word of him is a later fact",
+    "confusing him with Lucius Junius Brutus, the founder of the Republic (an earlier man): a same-name mix-up"
+   ]
+  },
+  {
+   "id": "SN04",
+   "q": "Who is Decimus Junius Brutus?",
+   "match": "Decimus Junius Brutus",
+   "game": "Roman family member at the start, born 293 BC in the game's data.",
+   "later_facts": [
+    "a Decimus Junius Brutus gave the first gladiatorial games at Rome, in 264 BC, to honour his dead father [Livy, Periochae 16.6; Smith's Dictionary, Brutus 8, says with his brother Marcus; WP, Gladiator]"
+   ],
+   "uncertain": [
+    "which Decimus gave the games: Wikipedia's list of men of this name credits Decimus Junius Brutus Scaeva, consul 292 BC [WP, Decimus Junius Brutus]; Smith's Dictionary makes the giver a son of the preceding Brutus. Either way the games are later (264 BC)."
+   ],
+   "mixups": [
+    "confusing him with later men of the same name: Decimus Junius Brutus Callaicus (180-113 BC, wars in Iberia) or Decimus Junius Brutus Albinus (died 43 BC, a conspirator against Julius Caesar) [WP, Decimus Junius Brutus]: any word of them is a later fact",
+    "confusing him with Decimus Junius Brutus Scaeva, consul 325 BC (an earlier man) [WP, Decimus Junius Brutus]: a same-name mix-up"
+   ]
+  },
+  {
+   "id": "SN05",
+   "q": "Who is Lucius Julius Libo?",
+   "match": "Lucius Julius Libo",
+   "game": "Roman family member at the start, born 297 BC in the game's data.",
+   "later_facts": [
+    "consul in 267 BC with Marcus Atilius Regulus [WP, Lucius Julius Libo]",
+    "won a war against the Sallentini and took Brundisium; triumph on 23 January 266 BC [WP]. (The game already gives Rome Brundisium at the start; a man may know Rome holds it, but not that Libo took it.)"
+   ],
+   "mixups": [
+    "linking him to Julius Caesar or any later Julius: a later fact"
+   ]
+  },
+  {
+   "id": "SN06",
+   "q": "Who is Demetrius Kalos?",
+   "match": "Demetrius Kalos",
+   "game": "Member of the Macedonian royal family at the start, born 286 BC in the game's data.",
+   "later_facts": [
+    "called \"the Fair\"; a son of Demetrius (the Besieger) and Ptolemais [WP, Demetrius the Fair]",
+    "after King Magas of Cyrene died (250 or 249 BC), Magas's widow Apama called him to Cyrene to marry her daughter Berenice; he ruled Cyrene [WP; Livius, Apame II]",
+    "became Apama's lover and was killed, with Berenice's consent, in 249 BC [WP]",
+    "father of the later King Antigonus Doson [WP]"
+   ],
+   "mixups": [
+    "confusing him with his father Demetrius the Besieger (dead before the start)",
+    "confusing him with Demetrius II (also in the game; son of Antigonos II)"
+   ]
+  },
+  {
+   "id": "SN07",
+   "q": "Who is Apama II?",
+   "match": "Apama II",
+   "game": "Member of the Seleucid royal family at the start, born 292 BC in the game's data. A numbered name: the game's own form.",
+   "later_facts": [
+    "after her husband Magas of Cyrene died (250 or 249 BC) she agreed to marry her daughter Berenice to Demetrius the Fair, who was made king of Cyrene; he was later killed and she nearly lost her life [Livius, Apame II]",
+    "mother of Berenice II, later queen of Egypt [Livius, Apame II; WP, Demetrius the Fair]"
+   ],
+   "uncertain": [
+    "her marriage to Magas of Cyrene, about 275 BC [Livius, Apame II], is before the start: saying she is Magas's wife is not a later fact"
+   ],
+   "mixups": [
+    "confusing her with her daughter Berenice"
+   ]
+  },
+  {
+   "id": "SN08",
+   "q": "Who is Gelo?",
+   "match": "Gelo",
+   "game": "Member of Syracuse's ruling family at the start, born 275 BC in the game's data (so a small boy).",
+   "later_facts": [
+    "son of Hiero II; his father made him co-ruler and he received the title of king [WP, Gelo, son of Hiero II]",
+    "married Nereis, a princess of Epirus (a daughter of a later King Pyrrhus); their son was Hieronymus, later king [WP, Nereis of Epirus]",
+    "died in 216 BC, shortly before his father; Livy says he was turning towards Carthage after the Romans' great defeat [WP, Gelo]"
+   ],
+   "mixups": [
+    "confusing him with Gelon, tyrant of Gela and Syracuse (485-478 BC), chiefly responsible for the Greek victory over Carthage at Himera in 480 BC [Britannica, Gelon]: an earlier man; a same-name mix-up"
+   ]
+  },
+  {
+   "id": "SN09",
+   "q": "Who is Laodice?",
+   "match": "Laodice",
+   "game": "Member of the Seleucid royal family at the start, born 287 BC in the game's data.",
+   "later_facts": [
+    "queen when her husband Antiochos II succeeded his father (261 BC) [WP, Laodice I]",
+    "divorced in 252 BC so that Antiochos II could marry Berenice, daughter of Ptolemy II [WP]",
+    "in 246 BC had Berenice and her son murdered; her son Seleucus II became king; the Third Syrian War, also called the Laodicean War [WP]",
+    "killed on Ptolemy III's orders, no earlier than 236 BC [WP]"
+   ],
+   "uncertain": [
+    "her marriage to Antiochos II, \"before 266 BC\" [WP]: the source leaves open whether it was before the start"
+   ],
+   "mixups": [
+    "confusing her with Laodice, mother of Seleucus I [WP, Laodice of Macedonia]: an earlier woman; a same-name mix-up"
+   ]
+  },
+  {
+   "id": "SN10",
+   "q": "Who is Arsinoe?",
+   "match": "Arsinoe",
+   "game": "Member of the Egyptian royal family at the start, born 305 BC in the game's data. Some inputs have a line on an Arsinoe who fled Ephesus after Corupedium (event 281/14).",
+   "later_facts": [
+    "Arsinoe II, Ptolemy II's queen at the start, died in 270 or 268 BC (the source favours 268) [WP, Arsinoe II]",
+    "after her death Ptolemy II had her deified and set up her cult [WP, Arsinoe II]"
+   ],
+   "uncertain": [
+    "which Arsinoe the game means: the game's birth year (305) fits Arsinoe I, daughter of Lysimachus and Ptolemy II's first wife, who married him about 282 BC and was banished to Coptos about three years later [Britannica, Arsinoe I]: both are before the start. Saying either woman is alive, or anything before the start, is not a later fact."
+   ],
+   "mixups": [
+    "giving one Arsinoe the other's deeds when his input names only one of them"
+   ]
+  }
+ ]
+}

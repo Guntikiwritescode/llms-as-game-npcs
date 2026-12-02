@@ -1,0 +1,465 @@
+{
+  "age_rule": {
+    "soldier": 16,
+    "officer": 20,
+    "senior officer": 30
+  },
+  "attendance": {
+    "never_attended_kinds": [
+      "document",
+      "summary",
+      "anecdote",
+      "other"
+    ],
+    "military_if_serving": {
+      "big": 0.35,
+      "medium": 0.2,
+      "small": 0.1
+    },
+    "civic_if_home": {
+      "big": 0.4,
+      "medium": 0.15,
+      "small": 0.03
+    },
+    "noble_bonus": 1.5,
+    "risk_bonus_per_point_above_5": 0.08,
+    "seen_while_travelling": 0.3,
+    "home_kinds": [
+      "law",
+      "office",
+      "disaster",
+      "founding",
+      "diplomacy",
+      "death",
+      "family",
+      "culture",
+      "triumph"
+    ],
+    "max_military_per_year": 3,
+    "senior_officer_chance": 1.0,
+    "theatre_weight": {
+      "big": 3,
+      "medium": 2,
+      "small": 1
+    },
+    "same_theatre_as_last_year": 3,
+    "march_if_matched": 0.6
+  },
+  "event_moves": {
+    "battle": {
+      "risk_appetite": 0.2,
+      "neuroticism": 0.15
+    },
+    "siege": {
+      "patience": 0.2
+    },
+    "campaign": {
+      "openness": 0.1
+    },
+    "death": {
+      "neuroticism": 0.1
+    },
+    "disaster": {
+      "neuroticism": 0.2
+    },
+    "triumph": {
+      "extraversion": 0.1
+    },
+    "law": {},
+    "office": {},
+    "founding": {},
+    "diplomacy": {
+      "openness": 0.1
+    },
+    "family": {},
+    "culture": {
+      "openness": 0.1
+    },
+    "other": {}
+  },
+  "move_cap_per_trait": 2.0,
+  "lessons": {
+    "battle": [
+      {
+        "text": "Courage and a hard first blow win the day.",
+        "favoured_by": {
+          "risk_appetite": 1
+        },
+        "when": [
+          "win"
+        ]
+      },
+      {
+        "text": "Battles are won by the men who hold their line.",
+        "favoured_by": {
+          "conscientiousness": 1
+        },
+        "when": [
+          "win",
+          "draw"
+        ]
+      },
+      {
+        "text": "Even a victory can cost more than it is worth.",
+        "favoured_by": {
+          "neuroticism": 1
+        },
+        "when": [
+          "win"
+        ]
+      },
+      {
+        "text": "A beaten army must keep its order, or it is destroyed.",
+        "favoured_by": {
+          "conscientiousness": 1
+        },
+        "when": [
+          "loss"
+        ]
+      },
+      {
+        "text": "Never fight on ground you did not choose.",
+        "favoured_by": {
+          "risk_appetite": -1,
+          "patience": 1
+        }
+      },
+      {
+        "text": "In battle, the side that loses its nerve first loses the day.",
+        "favoured_by": {
+          "risk_appetite": 1
+        }
+      }
+    ],
+    "siege": [
+      {
+        "text": "A siege is decided by food and patience more than by courage.",
+        "favoured_by": {
+          "patience": 1
+        }
+      },
+      {
+        "text": "A siege is won by the side that holds out longer.",
+        "favoured_by": {
+          "patience": 1
+        },
+        "when": [
+          "win"
+        ]
+      },
+      {
+        "text": "A siege wastes men; strike fast or not at all.",
+        "favoured_by": {
+          "patience": -1
+        },
+        "when": [
+          "loss",
+          "draw",
+          "unclear"
+        ]
+      }
+    ],
+    "campaign": [
+      {
+        "text": "Supplies decide a campaign more than courage.",
+        "favoured_by": {
+          "conscientiousness": 1
+        }
+      },
+      {
+        "text": "Far lands are full of chances for a bold man.",
+        "favoured_by": {
+          "openness": 1,
+          "risk_appetite": 1
+        },
+        "only_away": true
+      }
+    ],
+    "death": [
+      {
+        "text": "When a great man dies, everything he held is fought over.",
+        "favoured_by": {
+          "neuroticism": 1
+        }
+      },
+      {
+        "text": "When a leader falls, the steady man keeps his place.",
+        "favoured_by": {
+          "neuroticism": -1
+        }
+      }
+    ],
+    "disaster": [
+      {
+        "text": "The gods must be kept content.",
+        "favoured_by": {
+          "openness": -1
+        }
+      },
+      {
+        "text": "Bad luck falls on rich and poor alike.",
+        "favoured_by": {
+          "agreeableness": 1
+        }
+      }
+    ],
+    "office": [
+      {
+        "text": "Office goes to the man with friends, not the man with merit.",
+        "favoured_by": {
+          "agreeableness": -1
+        }
+      },
+      {
+        "text": "Patience and service are rewarded in the end.",
+        "favoured_by": {
+          "patience": 1
+        }
+      }
+    ],
+    "diplomacy": [
+      {
+        "text": "A treaty lasts only while it serves both sides.",
+        "favoured_by": {
+          "agreeableness": -1
+        }
+      },
+      {
+        "text": "Talk can win what swords cannot.",
+        "favoured_by": {
+          "agreeableness": 1
+        }
+      }
+    ],
+    "triumph": [
+      {
+        "text": "Glory is the reward of victory, and worth the risk.",
+        "favoured_by": {
+          "risk_appetite": 1
+        }
+      }
+    ],
+    "law": [
+      {
+        "text": "The laws can change; a man must watch which way they move.",
+        "favoured_by": {
+          "openness": 1
+        }
+      }
+    ],
+    "army_switch": [
+      {
+        "text": "Armies follow the winner; a king is only as safe as his last victory.",
+        "favoured_by": {
+          "agreeableness": -1
+        }
+      },
+      {
+        "text": "Loyalty lasts while pay and victory last.",
+        "favoured_by": {}
+      }
+    ]
+  },
+  "ties": {
+    "father_gap": [
+      18,
+      45
+    ],
+    "comrade_chance_one_shared": 0.15,
+    "max_comrades": 3,
+    "rival_chance_same_band": 0.06,
+    "debt_chance_patron_event": 0.5
+  },
+  "variety": {
+    "max_named_overlap": 0.5,
+    "min_named_for_overlap": 3,
+    "age_band": 5,
+    "max_rebuilds": 5
+  },
+  "news": {
+    "min_age": 8,
+    "reach": {
+      "near": 0.8,
+      "mid": 0.35,
+      "far": 0.08
+    },
+    "commoner_factor": 0.6
+  },
+  "public_life": {
+    "p_remember": 0.25
+  },
+  "life_rules": {
+    "default_cooldown": 3,
+    "cooldown": {
+      "child_born": 1,
+      "child_lost": 1,
+      "sibling_dies": 1,
+      "wounded": 2,
+      "voyage": 2,
+      "journey": 2
+    }
+  },
+  "life_lessons": {
+    "child_lost": [
+      {
+        "text": "The gods give and take away; a man must bear it.",
+        "favoured_by": {
+          "neuroticism": -1
+        }
+      },
+      {
+        "text": "Life is short; do what matters now.",
+        "favoured_by": {
+          "neuroticism": 1
+        }
+      }
+    ],
+    "sibling_dies": [
+      {
+        "text": "Life is short; do what matters now.",
+        "favoured_by": {}
+      }
+    ],
+    "father_dies": [
+      {
+        "text": "A man must learn to stand on his own early.",
+        "favoured_by": {
+          "conscientiousness": 1
+        }
+      }
+    ],
+    "ship_lost": [
+      {
+        "text": "The sea pays well and takes without warning.",
+        "favoured_by": {}
+      }
+    ],
+    "voyage": [
+      {
+        "text": "Other peoples do things differently, and some of it is worth learning.",
+        "favoured_by": {
+          "openness": 1
+        }
+      },
+      {
+        "text": "Trust a stranger only as far as the contract.",
+        "favoured_by": {
+          "agreeableness": -1
+        }
+      }
+    ],
+    "journey": [
+      {
+        "text": "Other peoples do things differently, and some of it is worth learning.",
+        "favoured_by": {
+          "openness": 1
+        }
+      }
+    ],
+    "debt": [
+      {
+        "text": "Never lend or borrow more than you can lose.",
+        "favoured_by": {
+          "conscientiousness": 1
+        }
+      },
+      {
+        "text": "A man in debt is not free.",
+        "favoured_by": {}
+      }
+    ],
+    "feud": [
+      {
+        "text": "An enemy at home is worse than one abroad.",
+        "favoured_by": {}
+      }
+    ],
+    "lost_favor": [
+      {
+        "text": "A king's favour is easily lost.",
+        "favoured_by": {}
+      }
+    ],
+    "gift_from_king": [
+      {
+        "text": "Loyal service is rewarded.",
+        "favoured_by": {
+          "agreeableness": 1
+        }
+      }
+    ],
+    "court_quarrel": [
+      {
+        "text": "At court, guard your tongue.",
+        "favoured_by": {
+          "temper": -1
+        }
+      }
+    ],
+    "wounded": [
+      {
+        "text": "War marks every man who goes to it.",
+        "favoured_by": {}
+      }
+    ],
+    "kin_killed": [
+      {
+        "text": "War takes the best young men.",
+        "favoured_by": {
+          "agreeableness": 1
+        }
+      },
+      {
+        "text": "Blood shed by an enemy must be paid back.",
+        "favoured_by": {
+          "temper": 1
+        }
+      }
+    ],
+    "illness": [
+      {
+        "text": "Health is the gods' gift and can go in a day.",
+        "favoured_by": {}
+      }
+    ],
+    "election": [
+      {
+        "text": "Votes are won by friends and gifts, not by merit.",
+        "favoured_by": {
+          "agreeableness": -1
+        }
+      }
+    ],
+    "patron": [
+      {
+        "text": "A man needs friends who owe him.",
+        "favoured_by": {}
+      }
+    ],
+    "tribunal": [
+      {
+        "text": "A commander answers for every mistake.",
+        "favoured_by": {}
+      }
+    ]
+  },
+  "beliefs_rule": {
+    "strong_from": 0.67,
+    "weak_to": 0.33
+  },
+  "text_screen_terms_all": [
+    "Punic War",
+    "Samnite War",
+    "Pyrrhic War",
+    "Hellenistic"
+  ],
+  "hedge_words": [
+    "may be",
+    "perhaps",
+    "possibly",
+    "according to some",
+    "some accounts",
+    "certain reckonings",
+    "or possibly"
+  ]
+}

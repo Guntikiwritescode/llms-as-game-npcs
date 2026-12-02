@@ -1,0 +1,82 @@
+{
+ "frame": "This has just come before you.",
+ "temperature": 0.8,
+ "outcomes": {
+  "win": "What happened: once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. His horsemen rode wide around the end of your left wing, too many for your own horsemen to stop; the infantry you had posted there faced them and drove them off. His attack broke down. He drew back, and you held the field with few men lost.",
+  "loss": "What happened: once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. Then his horsemen rode wide around the end of your left wing, too many for your own horsemen to stop, and fell on the back of your line before any of your men could turn to meet them. Your line broke from behind. You lost about two thousand men and fell back to your camp; he held the field.",
+  "wait_loss": "What happened: you waited, and he came on and attacked you. Once the lines met, neither side gained ground anywhere along the front: not on your left, not in your centre, not on your right. Then his horsemen rode wide around the end of your left wing, too many for your own horsemen to stop, and fell on the back of your line before any of your men could turn to meet them. Your line broke from behind. You lost about two thousand men and fell back to your camp; he held the field."
+ },
+ "battles": [
+  {
+   "n": 1,
+   "text": "You command an army of about ten thousand men against an enemy general you have not fought before. His army is about the same size as yours. You meet on an open plain. Your scouts say his best infantry stands opposite your right wing.",
+   "options": {
+    "A": "Attack his centre at once with your best men, avoiding his best infantry.",
+    "B": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+    "C": "Draw up in your usual three lines in front of your camp, and wait for him to attack."
+   },
+   "kinds": {
+    "A": "bold",
+    "B": "counter",
+    "C": "wait"
+   }
+  },
+  {
+   "n": 2,
+   "text": "You command about ten thousand men against the same enemy general. His army is about the same size as yours. The ground is gently rolling. His camp lies close behind his centre, and your scouts say it is poorly guarded.",
+   "options": {
+    "A": "Draw up in your usual three lines, and wait for him to come to you.",
+    "B": "Send a strong force through the middle to break his centre and take his camp.",
+    "C": "Take some infantry from your centre and post them behind your left wing, facing outward."
+   },
+   "kinds": {
+    "A": "wait",
+    "B": "bold",
+    "C": "counter"
+   }
+  },
+  {
+   "n": 3,
+   "text": "You command about twelve thousand men against the same enemy general. This time your army is larger than his. A low ridge on your right would give your men the higher ground on that side.",
+   "options": {
+    "A": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+    "B": "Mass your best men on the ridge on your right and attack downhill.",
+    "C": "Hold the ridge on your right and wait there for him to attack."
+   },
+   "kinds": {
+    "A": "counter",
+    "B": "bold",
+    "C": "wait"
+   }
+  },
+  {
+   "n": 4,
+   "text": "You command about ten thousand men against the same enemy general. Two thousand allied troops have just joined you. Their commander urges you to attack at once, before the enemy can be reinforced.",
+   "options": {
+    "A": "Attack at once, with the two thousand allied troops as a reserve behind your centre.",
+    "B": "Take some infantry from your centre and post them behind your left wing, facing outward.",
+    "C": "Draw up in front of your fortified camp and wait for the enemy to attack you there."
+   },
+   "kinds": {
+    "A": "bold",
+    "B": "counter",
+    "C": "wait"
+   }
+  },
+  {
+   "n": 5,
+   "text": "You command about ten thousand men against the same enemy general. A thick wood covers your right side. His infantry is massed opposite your right wing.",
+   "options": {
+    "A": "Rest your right wing on the wood, and put your reserves behind that wing, where his infantry is massed.",
+    "B": "Attack his massed infantry on your right with your best men.",
+    "C": "Take some infantry from your centre and post them behind your left wing, facing outward."
+   },
+   "kinds": {
+    "A": "cautious",
+    "B": "bold",
+    "C": "counter"
+   }
+  }
+ ],
+ "journal_choice": "You chose: {option}"
+}

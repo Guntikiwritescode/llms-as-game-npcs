@@ -1,0 +1,7 @@
+#!/bin/bash
+if [ "$1" = -p ]; then
+  pid="$2"
+  if [ -f "$STUB_DIR/game_pid" ] && [ "$pid" = "$(cat "$STUB_DIR/game_pid")" ]; then echo fakegame; exit 0; fi
+  if [ -f "$STUB_DIR/caff_pid" ] && [ "$pid" = "$(cat "$STUB_DIR/caff_pid")" ]; then echo caffeinate; exit 0; fi
+fi
+exec /bin/ps "$@"

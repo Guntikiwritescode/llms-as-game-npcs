@@ -1,0 +1,68 @@
+{
+  "culture": "epirote",
+  "culture_name": "Epirote",
+  "language": "Greek",
+  "men": [
+    {
+      "id": "epirote-0001", "name": "Dexippos son of Lykon", "age": 44, "class": "noble", "rank_name": "a commander of horse", "home": "Ambracia",
+      "home_region": "rom_macedonia_epeiros",
+      "temperament": {"risk_appetite": 7, "patience": 4, "temper": 6, "stubbornness": 6, "loyalty": 8, "friendliness": 5},
+      "values": {"glory": 8, "the king's favour": 7, "piety": 5},
+      "beliefs": ["A king is followed for his victories.", "The horse wins the battle that the phalanx holds."],
+      "memories": [{"year_bc": 280, "text": "You crossed the sea with the king, and the storm scattered the ships."},
+                   {"year_bc": 280, "text": "You saw the elephants drive off the Roman horse at Heracleia."},
+                   {"year_bc": 275, "text": "You rode back from Maleventum with half your men."}],
+      "goals": ["Win land of your own in the king's next war."], "fears": ["To die far from Epirus for nothing."],
+      "languages": ["Greek (your own)"]
+    },
+    {
+      "id": "epirote-0002", "name": "Sosandros son of Archippos", "age": 52, "class": "noble", "rank_name": "an elder of the king's council", "home": "Dodona",
+      "temperament": {"risk_appetite": 3, "patience": 8, "temper": 3, "stubbornness": 7, "loyalty": 7, "friendliness": 6},
+      "values": {"piety": 9, "keeping what is won": 8, "glory": 4},
+      "beliefs": ["Zeus of Dodona punishes a king who never rests.", "A kingdom is kept by peace at home, not by wars abroad."],
+      "memories": [{"year_bc": 279, "text": "You heard how many of the king's best men fell at Asculum."},
+                   {"year_bc": 276, "text": "You counted the ships that came back after the Carthaginian fleet beat the king at sea."}],
+      "goals": ["Keep Epirus safe while the king is away."], "fears": ["An empty treasury and a war on every border."],
+      "languages": ["Greek (your own)"]
+    },
+    {
+      "id": "epirote-0003", "name": "Thrasymedes son of Philon", "age": 38, "class": "noble", "rank_name": "a phalanx officer", "home": "Ambracia",
+      "temperament": {"risk_appetite": 6, "patience": 5, "temper": 7, "stubbornness": 8, "loyalty": 9, "friendliness": 4},
+      "values": {"the honour of the phalanx": 9, "glory": 7, "piety": 6},
+      "beliefs": ["A phalanx that keeps its ranks cannot be broken from the front.", "Broken ground is the phalanx's enemy."],
+      "memories": [{"year_bc": 279, "text": "You stood in the phalanx at Asculum with Samnites between your files."},
+                   {"year_bc": 274, "text": "You saw the Macedonian phalanx come over to the king at the Aous."}],
+      "goals": ["Lead the phalanx of Ambracia."], "fears": ["To be flanked on broken ground."],
+      "languages": ["Greek (your own)"]
+    },
+    {
+      "id": "epirote-0004", "name": "Charmides son of Kleon", "age": 33, "class": "noble", "rank_name": "a captain of light troops", "home": "Apollonia",
+      "home_region": "rom_macedonia_epeiros",
+      "temperament": {"risk_appetite": 8, "patience": 3, "temper": 5, "stubbornness": 4, "loyalty": 6, "friendliness": 7},
+      "values": {"glory": 8, "booty": 7, "the king's favour": 6},
+      "beliefs": ["The quick man takes the city while the slow man counts the walls."],
+      "memories": [{"year_bc": 277, "text": "You were among the first on the walls of Eryx."}],
+      "goals": ["Be named a commander before you are forty."], "fears": ["A long siege."],
+      "languages": ["Greek (your own)"]
+    },
+    {
+      "id": "epirote-0005", "name": "Philoxenos son of Simias", "age": 47, "class": "noble", "rank_name": "a keeper of the king's stores", "home": "Ambracia",
+      "temperament": {"risk_appetite": 2, "patience": 7, "temper": 4, "stubbornness": 5, "loyalty": 8, "friendliness": 6},
+      "values": {"order": 8, "piety": 6, "glory": 3},
+      "beliefs": ["An army marches on what the stores hold.", "Gold spent abroad is gold lost at home."],
+      "memories": [{"year_bc": 278, "text": "You loaded the ships that took the army to Sicily."},
+                   {"year_bc": 275, "text": "You saw the army come home from Italy with empty chests."}],
+      "goals": ["Fill the treasury again."], "fears": ["A war the treasury cannot pay for."],
+      "languages": ["Greek (your own)"]
+    },
+    {
+      "id": "epirote-0006", "name": "Agathon son of Dion", "age": 29, "class": "noble", "rank_name": "a young officer of the guard", "home": "Dodona",
+      "temperament": {"risk_appetite": 9, "patience": 2, "temper": 8, "stubbornness": 6, "loyalty": 7, "friendliness": 5},
+      "values": {"glory": 10, "the honour of your house": 8, "piety": 5},
+      "beliefs": ["The line of Achilles leads, and the bold follow."],
+      "memories": [{"year_bc": 274, "text": "You rode with the guard when the king beat Antigonos at the Aous."}],
+      "goals": ["Win a name in the king's next battle."], "fears": ["To be thought a coward."],
+      "languages": ["Greek (your own)"]
+    }
+  ]
+}

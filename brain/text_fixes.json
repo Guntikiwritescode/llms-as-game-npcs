@@ -1,0 +1,59 @@
+{
+ "changed": {
+  "279/41": {
+   "old": "The Aetolians completed the Gauls' defeat, and the Gallic king Brennus was killed.",
+   "new": "The Aetolians completed the Gauls' defeat, and the Gallic king Brennus took his own life."
+  },
+  "278/7": {
+   "old": "Sosthenes died, and Macedonia then went through two years of anarchy.",
+   "new": "Sosthenes died, and Macedonia was left without a ruler."
+  },
+  "321/6": {
+   "old": "Dionysius of Heracleia married Amastris.",
+   "new": "Dionysius of Heracleia on the Black Sea married Amastris."
+  },
+  "305/4": {
+   "old": "Dionysius of Heracleia ruled prosperously, with help from his wife Amastris.",
+   "new": "Dionysius of Heracleia on the Black Sea ruled prosperously, with help from his wife Amastris."
+  },
+  "305/6": {
+   "old": "Dionysius, tyrant of Heracleia, died, and his sons Oxathras and Clearchus took over from him.",
+   "new": "Dionysius, tyrant of Heracleia on the Black Sea, died, and his sons Oxathras and Clearchus took over from him."
+  },
+  "302/7": {
+   "old": "Lysimachus wed Amastris, who had been married to Dionysius of Heracleia and was now a widow.",
+   "new": "Lysimachus wed Amastris, who had been married to Dionysius of Heracleia on the Black Sea and was now a widow."
+  },
+  "288/12": {
+   "old": "Amastris, mother of the Heracleian tyrants, established the city named after her.",
+   "new": "Amastris, mother of the tyrants of Heracleia on the Black Sea, established the city named after her."
+  },
+  "287/3": {
+   "old": "Lysimachus took Heracleia and put the tyrants Oxathras and Clearchus to death.",
+   "new": "Lysimachus took Heracleia on the Black Sea and put the tyrants Oxathras and Clearchus to death."
+  },
+  "287/4": {
+   "old": "Lysimachus presented Heracleia, Tius and Amastris to his wife Arsinoe.",
+   "new": "Lysimachus presented Heracleia on the Black Sea, Tius and Amastris to his wife Arsinoe."
+  },
+  "281/20": {
+   "old": "The people of Heracleia put their former governor Heracleides under arrest, and Seleucus warned them that he would attack.",
+   "new": "The people of Heracleia on the Black Sea put their former governor Heracleides under arrest, and Seleucus warned them that he would attack."
+  },
+  "279/27": {
+   "old": "Nicomedes of Bithynia allied with Heracleia to oppose the attacks of Antiochus.",
+   "new": "Nicomedes of Bithynia allied with Heracleia on the Black Sea to oppose the attacks of Antiochus."
+  },
+  "278/17": {
+   "old": "The fleets of Antiochus and Nicomedes, the latter supported by Heracleia, faced each other but did not fight.",
+   "new": "The fleets of Antiochus and Nicomedes, the latter supported by Heracleia on the Black Sea, faced each other but did not fight."
+  },
+  "304/21": {
+   "old": "Demetrius forced Cassander's troops out of Attica and chased them as far as Heracleia.",
+   "new": "Demetrius forced Cassander's troops out of Attica, chased them as far as Thermopylae, and took Heracleia near Thermopylae, which went over to him."
+  }
+ },
+ "dropped": [
+  "278/23"
+ ]
+}

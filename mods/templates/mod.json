@@ -1,0 +1,12 @@
+{
+  "name": "<a short name for this mod>",
+  "seat": "<rom_parthia: campaign/frontend_start.sh always starts the campaign as Parthia>",
+  "rulers": ["rom_<every faction the model plays, in the order they are asked each turn>"],
+  "include": {
+    "rulers_json": "<path to a rulers.json whose rulers this mod keeps, e.g. ../../characters/rulers/rulers.json, or leave out>",
+    "prompts_json": "<the prompts.json next to it>"
+  },
+  "factions": ["factions/<one faction.json per new ruler>.json"],
+  "culture_packs": ["cultures/pack_<culture>.json"],
+  "battle": "battle/battle_doctrine.json"
+}

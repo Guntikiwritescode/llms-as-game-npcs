@@ -1,0 +1,605 @@
+{
+  "culture": "carthaginian",
+  "label": "Carthaginian, 272 BC",
+  "classes": {
+    "noble": 0.6,
+    "citizen": 0.4
+  },
+  "rank_names": [
+    "noble with no office yet",
+    "council member or magistrate",
+    "suffete or senior commander"
+  ],
+  "war_regions": [
+    "AFR",
+    "SIC",
+    "SAR",
+    "ITA"
+  ],
+  "temperament_ranges": {
+    "openness": [
+      1,
+      9
+    ],
+    "conscientiousness": [
+      2,
+      9
+    ],
+    "extraversion": [
+      1,
+      9
+    ],
+    "agreeableness": [
+      1,
+      9
+    ],
+    "neuroticism": [
+      1,
+      8
+    ],
+    "stubbornness": [
+      1,
+      9
+    ],
+    "risk_appetite": [
+      1,
+      9
+    ],
+    "temper": [
+      1,
+      9
+    ],
+    "patience": [
+      1,
+      9
+    ]
+  },
+  "value_ranges": {
+    "family_standing": {
+      "noble": [
+        6,
+        10
+      ],
+      "citizen": [
+        4,
+        8
+      ]
+    },
+    "wealth_as_fitness": {
+      "noble": [
+        6,
+        10
+      ],
+      "citizen": [
+        4,
+        9
+      ]
+    },
+    "council_above_one_man": {
+      "noble": [
+        5,
+        9
+      ],
+      "citizen": [
+        4,
+        8
+      ]
+    },
+    "piety": {
+      "noble": [
+        5,
+        10
+      ],
+      "citizen": [
+        5,
+        10
+      ]
+    },
+    "prudence": {
+      "noble": [
+        5,
+        9
+      ],
+      "citizen": [
+        4,
+        8
+      ]
+    },
+    "personal_glory": {
+      "noble": [
+        2,
+        6
+      ],
+      "citizen": [
+        3,
+        7
+      ]
+    },
+    "keeping_deals": {
+      "noble": [
+        4,
+        8
+      ],
+      "citizen": [
+        4,
+        8
+      ]
+    }
+  },
+  "kind_value_moves": {
+    "battle": {
+      "prudence": 0.2
+    },
+    "disaster": {
+      "piety": 0.2
+    },
+    "death": {
+      "council_above_one_man": 0.1
+    }
+  },
+  "serving": {
+    "ages": [
+      18,
+      50
+    ],
+    "p_young": {
+      "noble": 0.3,
+      "citizen": 0.05
+    },
+    "p_older": {
+      "noble": 0.2,
+      "citizen": 0.03
+    },
+    "young_until": 30,
+    "war_multiplier": 2.5,
+    "home_war_min": 0.6
+  },
+  "life_table": [
+    {
+      "id": "sibling_dies",
+      "text": "a brother or sister died young",
+      "who": "all",
+      "ages": [
+        1,
+        15
+      ],
+      "p": 0.06,
+      "moves": {
+        "neuroticism": 0.2
+      }
+    },
+    {
+      "id": "father_dies",
+      "text": "his father died",
+      "who": "all",
+      "ages": [
+        0,
+        60
+      ],
+      "p": 0.024,
+      "once": true,
+      "moves": {
+        "conscientiousness": 0.3
+      }
+    },
+    {
+      "id": "marriage",
+      "text": "he married",
+      "who": "all",
+      "ages": [
+        20,
+        40
+      ],
+      "p": 0.1,
+      "once": true,
+      "moves": {
+        "agreeableness": 0.2
+      }
+    },
+    {
+      "id": "child_born",
+      "text": "a child was born to him",
+      "who": "married",
+      "ages": [
+        18,
+        50
+      ],
+      "p": 0.12,
+      "moves": {
+        "agreeableness": 0.1
+      }
+    },
+    {
+      "id": "child_lost",
+      "text": "one of his children died",
+      "who": "parent",
+      "ages": [
+        18,
+        70
+      ],
+      "p": 0.08,
+      "moves": {
+        "neuroticism": 0.3
+      }
+    },
+    {
+      "id": "voyage",
+      "text": "a trading voyage",
+      "who": "all",
+      "ages": [
+        16,
+        70
+      ],
+      "p": {
+        "noble": 0.08,
+        "citizen": 0.04
+      },
+      "moves": {
+        "openness": 0.3
+      },
+      "travel": true
+    },
+    {
+      "id": "ship_lost",
+      "text": "a ship or cargo of his was lost",
+      "who": "all",
+      "ages": [
+        20,
+        80
+      ],
+      "p": {
+        "noble": 0.03,
+        "citizen": 0.01
+      },
+      "moves": {
+        "neuroticism": 0.2,
+        "risk_appetite": -0.2
+      },
+      "cooldown": 4
+    },
+    {
+      "id": "tribunal",
+      "text": "he was called before the tribunal after a war",
+      "who": "serving_officer",
+      "ages": [
+        25,
+        80
+      ],
+      "p": 0.02,
+      "war_multiplier": 5,
+      "after_war": true,
+      "moves": {
+        "neuroticism": 0.3
+      },
+      "value_moves": {
+        "prudence": 0.3
+      }
+    },
+    {
+      "id": "debt",
+      "text": "a loan of his went bad",
+      "who": "all",
+      "ages": [
+        20,
+        80
+      ],
+      "p": 0.03,
+      "moves": {
+        "risk_appetite": 0.1,
+        "temper": 0.2
+      }
+    },
+    {
+      "id": "election",
+      "text": "he sought office and lost",
+      "who": "rank>=1",
+      "ages": [
+        27,
+        75
+      ],
+      "p": 0.05,
+      "moves_lost": {
+        "temper": 0.2
+      },
+      "moves": {
+        "temper": 0.2
+      }
+    },
+    {
+      "id": "feud",
+      "text": "a feud with another family",
+      "who": "noble",
+      "ages": [
+        20,
+        80
+      ],
+      "p": 0.02,
+      "moves": {
+        "agreeableness": -0.3,
+        "temper": 0.2
+      }
+    },
+    {
+      "id": "illness",
+      "text": "he fell seriously ill",
+      "who": "all",
+      "ages": [
+        0,
+        80
+      ],
+      "p": 0.03,
+      "plague_multiplier": 3,
+      "moves": {
+        "neuroticism": 0.2
+      },
+      "value_moves": {
+        "piety": 0.2
+      }
+    },
+    {
+      "id": "kin_killed",
+      "text": "a brother or cousin was killed in war",
+      "who": "all",
+      "ages": [
+        5,
+        80
+      ],
+      "p": 0.004,
+      "war_multiplier": 3,
+      "moves": {
+        "neuroticism": 0.3
+      },
+      "max_times": 2,
+      "cooldown": 5
+    }
+  ],
+  "local_events": [
+    {
+      "id": "port_guard",
+      "text": "guard duty at a port or trading post",
+      "who": "serving",
+      "ages": [
+        18,
+        50
+      ],
+      "p": 0.05
+    },
+    {
+      "id": "late_pay",
+      "text": "trouble with paid soldiers over late pay",
+      "who": "serving_officer",
+      "ages": [
+        20,
+        60
+      ],
+      "p": 0.04
+    },
+    {
+      "id": "storm",
+      "text": "a storm that damaged his ships",
+      "who": "noble",
+      "ages": [
+        20,
+        80
+      ],
+      "p": 0.03
+    },
+    {
+      "id": "village_dispute",
+      "text": "a dispute with a farming village on the family estates in Africa",
+      "who": "noble",
+      "ages": [
+        20,
+        80
+      ],
+      "p": 0.02,
+      "regions": [
+        "AFR"
+      ]
+    }
+  ],
+  "beliefs": [
+    {
+      "id": "gods",
+      "text": "War cannot be waged without the gods' approval; sacrifice and omens come before battle.",
+      "strength_from": "piety"
+    },
+    {
+      "id": "strongman",
+      "text": "A general who reaches for sole power ends on a cross, as Bomilcar did.",
+      "strength_from": "council_above_one_man"
+    },
+    {
+      "id": "tribunal",
+      "text": "Commanders answer to the tribunal after a war; do not give it a reason.",
+      "strength_from": "prudence"
+    },
+    {
+      "id": "sea",
+      "text": "The sea is Carthage's real strength.",
+      "strength_from": "prudence"
+    },
+    {
+      "id": "deals",
+      "text": "A trader's word matters, but a treaty serves the city.",
+      "strength_from": "keeping_deals"
+    }
+  ],
+  "goals_by_value": {
+    "family_standing": {
+      "noble": "Raise his family's standing in the city.",
+      "citizen": "Raise his family's standing in the city."
+    },
+    "wealth_as_fitness": "Grow the family's trade and estates.",
+    "personal_glory": "Command in a war that people will remember.",
+    "prudence": {
+      "noble": "Keep his name clean before the tribunal.",
+      "citizen": "Keep his family's name clean."
+    },
+    "council_above_one_man": "Keep any one man from growing too strong."
+  },
+  "fears_by_trait": {
+    "neuroticism": {
+      "noble": "The tribunal and the cross.",
+      "citizen": "Losing everything in one bad year."
+    },
+    "risk_appetite_low": "A battle lost through rashness.",
+    "family_standing": {
+      "noble": "His family losing its seat on the council.",
+      "citizen": "His family losing its wealth and good name."
+    }
+  },
+  "names": {
+    "given": [
+      "Hanno",
+      "Himilco",
+      "Mago",
+      "Bomilcar",
+      "Hamilcar",
+      "Hasdrubal",
+      "Bostar",
+      "Adherbal",
+      "Carthalo",
+      "Gisco"
+    ]
+  },
+  "text_screen_terms": [
+    "Punic War",
+    "Mercenary War"
+  ],
+  "news": {
+    "near": [
+      "AFR",
+      "SIC",
+      "SAR"
+    ],
+    "mid": [
+      "ITA",
+      "ROM",
+      "ETR",
+      "GRE",
+      "PEL",
+      "EGY",
+      "CYR",
+      "PHO",
+      "AEG",
+      "CYP"
+    ]
+  },
+  "allegiance": {
+    "type": "fixed",
+    "fixed": "carthage"
+  },
+  "home_region_weights": {
+    "AFR": 0.75,
+    "SIC": 0.25
+  },
+  "travel": {
+    "destinations": {
+      "SIC": 0.35,
+      "ITA": 0.15,
+      "GRE": 0.15,
+      "EGY": 0.15,
+      "PHO": 0.1,
+      "CYR": 0.05,
+      "AEG": 0.05
+    }
+  },
+  "public_life": [
+    {
+      "id": "suffetes",
+      "kind": "public",
+      "text": "the yearly choice of the suffetes was hotly contested",
+      "p": 0.25,
+      "regions": [
+        "AFR"
+      ]
+    },
+    {
+      "id": "tribunal",
+      "kind": "public",
+      "text": "a general was tried before the tribunal",
+      "p": 0.05,
+      "p_after_war": 0.6,
+      "regions": [
+        "AFR"
+      ]
+    },
+    {
+      "id": "mercenaries",
+      "kind": "public",
+      "text": "a new body of paid soldiers was hired and camped near the city",
+      "p": 0.15,
+      "p_war": 0.6,
+      "regions": [
+        "AFR"
+      ]
+    },
+    {
+      "id": "festival",
+      "kind": "public",
+      "text": "a great festival with sacrifices to Melqart",
+      "p": 0.3,
+      "regions": [
+        "AFR"
+      ]
+    },
+    {
+      "id": "fleet",
+      "kind": "public",
+      "text": "a war fleet sailed from the harbour",
+      "p": 0.2,
+      "p_war": 0.8,
+      "regions": [
+        "AFR"
+      ]
+    },
+    {
+      "id": "embassy",
+      "kind": "public",
+      "text": "an embassy from a Greek city arrived",
+      "p": 0.15,
+      "regions": [
+        "AFR"
+      ]
+    },
+    {
+      "id": "storm",
+      "kind": "public",
+      "text": "a storm wrecked ships in the harbour",
+      "p": 0.04
+    },
+    {
+      "id": "grain",
+      "kind": "public",
+      "text": "grain ran short and prices rose",
+      "p": 0.05
+    }
+  ],
+  "rank_steps": [
+    {
+      "rank": 1,
+      "id": "office_won",
+      "ages": [
+        25,
+        45
+      ],
+      "text": "he won a seat on the council or a public office"
+    },
+    {
+      "rank": 2,
+      "id": "high_office",
+      "ages": [
+        35,
+        60
+      ],
+      "text": "he was chosen suffete or given a senior command"
+    }
+  ],
+  "fears_default": {
+    "noble": "Being blamed for a lost war.",
+    "citizen": "Losing the family's wealth."
+  },
+  "service_away_all_year": true,
+  "triumphs": false
+}

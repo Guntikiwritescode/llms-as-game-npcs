@@ -1,0 +1,27 @@
+{
+  "faction": "rom_<key from game/data/names.json>",
+  "man": "ruler-<short id, unique>",
+  "label": "<the name the other rulers see>",
+  "sheet": "rulers/<file>.md",
+  "culture": "<culture name: roman, carthaginian, macedonian, or one of your culture packs>",
+  "culture_name": "<how the culture is written in a sentence, e.g. Epirote>",
+  "language": "<his language, e.g. Greek>",
+  "knowledge": {
+    "from": "<roman, carthaginian or macedonian: which part of brain/known_world.json he knows>",
+    "leave_out_kinds": ["feeling"],
+    "leave_out_ids": []
+  },
+  "forename_key": "<names_name_... of his leader in the game; leave out if not known>",
+  "war_candidates": ["rom_<faction he may think of fighting>"],
+  "start_friends": ["rom_<faction he will not declare war on at the start>"],
+  "aggression": "<one of very_low, low, medium, medium_to_high, high, very_high, or leave out>",
+  "home_regions": ["rom_<region key from game/data/regions.json land>"],
+  "everyday_regions": ["<optional: region codes from brain/everyday/places.json, e.g. EPI, MAC>"],
+  "personality": "<a game AI personality key, or leave out>",
+  "trait_reasons": {
+    "risk appetite": "<N: why>",
+    "patience": "<N: why>",
+    "temper": "<N: why>",
+    "stubbornness": "<N: why>"
+  }
+}

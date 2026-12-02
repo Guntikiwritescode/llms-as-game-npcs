@@ -1,0 +1,5 @@
+ORDERS v2 turn=18 load=1 rulers=4
+t18 rom_rome hold #18.rom_rome.1.7195394d
+t18 rom_carthage hold #18.rom_carthage.1.32c37e8d
+t18 rom_macedon take rom_thracia_byzantion army=591 turns=8 #18.rom_macedon.1.1ee80575
+END 3

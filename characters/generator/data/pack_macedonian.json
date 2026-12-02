@@ -1,0 +1,953 @@
+{
+  "culture": "macedonian",
+  "label": "Macedonian, 272 BC",
+  "classes": {
+    "noble": 0.6,
+    "commoner": 0.4
+  },
+  "rank_names": [
+    "young noble",
+    "officer or Friend of the king",
+    "general or senior Friend"
+  ],
+  "war_regions": [
+    "MAC",
+    "GRE",
+    "THR",
+    "PEL",
+    "EPI",
+    "AEG",
+    "ASI",
+    "CYP",
+    "SYR",
+    "MES",
+    "PER",
+    "EGY",
+    "CIL",
+    "LYC",
+    "PHO",
+    "PAL",
+    "CAP",
+    "PON",
+    "BOS",
+    "EXT",
+    "ITA",
+    "SIC"
+  ],
+  "temperament_ranges": {
+    "openness": [
+      1,
+      9
+    ],
+    "conscientiousness": [
+      2,
+      9
+    ],
+    "extraversion": [
+      1,
+      9
+    ],
+    "agreeableness": [
+      1,
+      9
+    ],
+    "neuroticism": [
+      1,
+      8
+    ],
+    "stubbornness": [
+      1,
+      9
+    ],
+    "risk_appetite": [
+      1,
+      9
+    ],
+    "temper": [
+      1,
+      9
+    ],
+    "patience": [
+      1,
+      9
+    ]
+  },
+  "value_ranges": {
+    "philotimia": {
+      "noble": [
+        6,
+        10
+      ],
+      "commoner": [
+        4,
+        8
+      ]
+    },
+    "aristeia": {
+      "noble": [
+        5,
+        9
+      ],
+      "commoner": [
+        5,
+        9
+      ]
+    },
+    "loyalty_to_king": {
+      "noble": [
+        3,
+        8
+      ],
+      "commoner": [
+        3,
+        8
+      ]
+    },
+    "reward_for_service": {
+      "noble": [
+        5,
+        9
+      ],
+      "commoner": [
+        4,
+        8
+      ]
+    },
+    "macedonian_custom": {
+      "noble": [
+        5,
+        9
+      ],
+      "commoner": [
+        5,
+        9
+      ]
+    },
+    "piety": {
+      "noble": [
+        4,
+        9
+      ],
+      "commoner": [
+        4,
+        9
+      ]
+    }
+  },
+  "kind_value_moves": {
+    "battle": {
+      "aristeia": 0.2
+    },
+    "death": {
+      "loyalty_to_king": -0.2
+    },
+    "disaster": {
+      "piety": 0.2
+    }
+  },
+  "serving": {
+    "ages": [
+      18,
+      55
+    ],
+    "p_young": 0.6,
+    "p_older": 0.4,
+    "young_until": 35,
+    "war_multiplier": 1.2,
+    "home_war_min": 0.6
+  },
+  "life_table": [
+    {
+      "id": "sibling_dies",
+      "text": "a brother or sister died young",
+      "who": "all",
+      "ages": [
+        1,
+        15
+      ],
+      "p": 0.06,
+      "moves": {
+        "neuroticism": 0.2
+      }
+    },
+    {
+      "id": "father_dies",
+      "text": "his father died",
+      "who": "all",
+      "ages": [
+        0,
+        60
+      ],
+      "p": 0.024,
+      "once": true,
+      "moves": {
+        "conscientiousness": 0.3
+      }
+    },
+    {
+      "id": "marriage",
+      "text": "he married",
+      "who": "all",
+      "ages": [
+        20,
+        40
+      ],
+      "p": 0.1,
+      "once": true,
+      "moves": {
+        "agreeableness": 0.2
+      }
+    },
+    {
+      "id": "child_born",
+      "text": "a child was born to him",
+      "who": "married",
+      "ages": [
+        18,
+        50
+      ],
+      "p": 0.12,
+      "moves": {
+        "agreeableness": 0.1
+      }
+    },
+    {
+      "id": "child_lost",
+      "text": "one of his children died",
+      "who": "parent",
+      "ages": [
+        18,
+        70
+      ],
+      "p": 0.08,
+      "moves": {
+        "neuroticism": 0.3
+      }
+    },
+    {
+      "id": "first_boar",
+      "text": "he speared his first boar without a net and could now recline at dinner",
+      "who": "noble",
+      "ages": [
+        15,
+        25
+      ],
+      "p": 0.25,
+      "once": true,
+      "moves": {
+        "extraversion": 0.2
+      },
+      "value_moves": {
+        "aristeia": 0.2
+      }
+    },
+    {
+      "id": "wounded",
+      "text": "he was wounded on campaign",
+      "who": "serving",
+      "ages": [
+        16,
+        55
+      ],
+      "p": 0.08,
+      "moves": {
+        "neuroticism": 0.2,
+        "temper": 0.1
+      }
+    },
+    {
+      "id": "gift_from_king",
+      "text": "{ruler} gave him gifts or an estate",
+      "who": "rank>=1",
+      "ages": [
+        25,
+        80
+      ],
+      "p": 0.04,
+      "moves": {},
+      "value_moves": {
+        "reward_for_service": 0.3,
+        "loyalty_to_king": 0.2
+      },
+      "not_same_year_as": [
+        "lost_favor"
+      ]
+    },
+    {
+      "id": "lost_favor",
+      "text": "he lost the favour of {ruler}",
+      "who": "rank>=1",
+      "ages": [
+        25,
+        80
+      ],
+      "p": 0.03,
+      "moves": {
+        "neuroticism": 0.3
+      },
+      "value_moves": {
+        "loyalty_to_king": -0.3
+      },
+      "max_times": 2,
+      "cooldown": 5,
+      "not_same_year_as": [
+        "gift_from_king"
+      ]
+    },
+    {
+      "id": "court_quarrel",
+      "text": "a quarrel at court",
+      "who": "noble",
+      "ages": [
+        20,
+        80
+      ],
+      "p": 0.03,
+      "moves": {
+        "agreeableness": -0.2,
+        "temper": 0.2
+      }
+    },
+    {
+      "id": "illness",
+      "text": "he fell seriously ill",
+      "who": "all",
+      "ages": [
+        0,
+        80
+      ],
+      "p": 0.03,
+      "plague_multiplier": 3,
+      "moves": {
+        "neuroticism": 0.2
+      },
+      "value_moves": {
+        "piety": 0.2
+      }
+    },
+    {
+      "id": "kin_killed",
+      "text": "a brother or cousin was killed in war",
+      "who": "all",
+      "ages": [
+        5,
+        80
+      ],
+      "p": 0.006,
+      "war_multiplier": 4,
+      "moves": {
+        "neuroticism": 0.3
+      },
+      "max_times": 2,
+      "cooldown": 5
+    },
+    {
+      "id": "journey",
+      "text": "a journey abroad",
+      "who": "noble",
+      "ages": [
+        16,
+        70
+      ],
+      "p": 0.03,
+      "travel": true,
+      "moves": {
+        "openness": 0.3
+      },
+      "not_when_abroad": true
+    }
+  ],
+  "local_events": [
+    {
+      "id": "garrison",
+      "text": "garrison duty in a Greek city",
+      "who": "serving",
+      "ages": [
+        18,
+        55
+      ],
+      "p": 0.06
+    },
+    {
+      "id": "boar_hunt",
+      "text": "a boar hunt",
+      "who": "noble",
+      "ages": [
+        15,
+        60
+      ],
+      "p": 0.05
+    },
+    {
+      "id": "border_raid",
+      "text": "a raid by Gauls or Thracians on the border",
+      "who": "all",
+      "ages": [
+        10,
+        80
+      ],
+      "p": 0.02,
+      "home_only": true
+    },
+    {
+      "id": "estate_dispute",
+      "text": "a dispute over the family estates",
+      "who": "noble",
+      "ages": [
+        20,
+        80
+      ],
+      "p": 0.02,
+      "home_only": true
+    }
+  ],
+  "beliefs": [
+    {
+      "id": "kings_win",
+      "text": "A king rules because he wins; armies go over to the winner.",
+      "strength_from_inverse": "loyalty_to_king"
+    },
+    {
+      "id": "elephants",
+      "text": "Elephants decide battles.",
+      "strength_from": "aristeia"
+    },
+    {
+      "id": "gauls",
+      "text": "The Gauls are dangerous raiders, even when the king hires them.",
+      "strength_from": "macedonian_custom"
+    },
+    {
+      "id": "omens",
+      "text": "Sacrifice and omens come before every battle.",
+      "strength_from": "piety"
+    },
+    {
+      "id": "reward",
+      "text": "A king owes his loyal men gifts and land.",
+      "strength_from": "reward_for_service"
+    }
+  ],
+  "goals_by_value": {
+    "philotimia": "Be seen to excel, and be honoured for it.",
+    "aristeia": "A charge that everyone will remember.",
+    "reward_for_service": "Win land and gifts from the king.",
+    "loyalty_to_king": "Stand by his king.",
+    "macedonian_custom": {
+      "noble": "Live as a Macedonian noble should.",
+      "commoner": "Live as a good Macedonian soldier should."
+    }
+  },
+  "fears_by_trait": {
+    "neuroticism": {
+      "noble": "Being purged or passed over at court.",
+      "commoner": "Dying far from home in a lost battle."
+    },
+    "loyalty_to_king_low": "Being on the losing side when the army changes sides.",
+    "philotimia": {
+      "noble": "Being shamed in front of the other Friends.",
+      "commoner": "Being shamed in front of his comrades."
+    }
+  },
+  "names": {
+    "given": [
+      "Nicanor",
+      "Amyntas",
+      "Philotas",
+      "Menelaus",
+      "Archias",
+      "Leonnatus",
+      "Polemon",
+      "Alcetas",
+      "Ptolemaeus",
+      "Attalus"
+    ]
+  },
+  "text_screen_terms": [],
+  "news": {
+    "near": [
+      "MAC",
+      "GRE",
+      "THR",
+      "EPI",
+      "PEL",
+      "AEG"
+    ],
+    "mid": [
+      "ASI",
+      "EGY",
+      "SYR",
+      "CYP",
+      "PON",
+      "CIL",
+      "LYC",
+      "ITA",
+      "CAP",
+      "BOS"
+    ]
+  },
+  "allegiance": {
+    "type": "macedonian",
+    "joinable": [
+      "alexander",
+      "antipater",
+      "regency",
+      "cassander",
+      "antigonid",
+      "lysimachus",
+      "ptolemaic",
+      "seleucid",
+      "ceraunus"
+    ],
+    "switch_only": [
+      "epirus"
+    ],
+    "game_faction": "antigonid",
+    "join_game_faction_from": 277,
+    "loyalty_value": "loyalty_to_king",
+    "p_follow_army": 0.6,
+    "follow_per_loyalty_point_below_5": 0.06,
+    "p_change_by_choice": 0.012,
+    "change_per_loyalty_point_below_5": 0.15,
+    "from_age": 16
+  },
+  "home_region_weights": {
+    "MAC": 1.0
+  },
+  "travel": {
+    "destinations": {
+      "GRE": 0.5,
+      "ASI": 0.3,
+      "EGY": 0.2
+    }
+  },
+  "public_life": [
+    {
+      "id": "assembly",
+      "kind": "public",
+      "text": "the army gathered in assembly before {ruler}",
+      "p": 0.3
+    },
+    {
+      "id": "festival",
+      "kind": "public",
+      "text": "a festival held by {ruler}, with games and sacrifices",
+      "p": 0.3
+    },
+    {
+      "id": "levy",
+      "kind": "public",
+      "text": "a new levy of Macedonian soldiers",
+      "p": 0.15,
+      "p_war": 0.5
+    },
+    {
+      "id": "envoys",
+      "kind": "public",
+      "text": "envoys from a Greek city came to {ruler}",
+      "p": 0.2
+    },
+    {
+      "id": "winter",
+      "kind": "public",
+      "text": "a hard winter and a poor harvest",
+      "p": 0.05
+    }
+  ],
+  "faction_spans": {
+    "alexander": {
+      "to": 323,
+      "end_entry": "323/38",
+      "successors": [
+        [
+          "regency",
+          1.0,
+          "after Alexander died, he served the regents of Alexander's heirs",
+          "323/38"
+        ],
+        [
+          "antipater",
+          0.3,
+          "after Alexander died, he served Antipater, who held Macedonia",
+          "323/38"
+        ]
+      ],
+      "successor_by_station": {
+        "MAC": "antipater",
+        "GRE": "antipater",
+        "THR": "antipater",
+        "PEL": "antipater",
+        "EPI": "antipater"
+      }
+    },
+    "antipater": {
+      "from": 323,
+      "to": 320,
+      "end_entry": "320/23",
+      "successors": [
+        [
+          "regency",
+          1.0,
+          "when Antipater was named regent at Triparadeisus, he served the regents of Alexander's heirs",
+          "320/23"
+        ]
+      ]
+    },
+    "regency": {
+      "successor_if_fought": {
+        "316/12": [
+          "316/1a"
+        ]
+      },
+      "to": 316,
+      "end_entry": "316/19",
+      "successors": [
+        [
+          "cassander",
+          0.45,
+          "when the regents' cause collapsed and Polyperchon's army was won over, he went over to Cassander",
+          "316/3",
+          "when the regents' cause collapsed, he went over to Cassander"
+        ],
+        [
+          "cassander",
+          0.15,
+          "when Olympias gave herself up to Cassander, he passed into Cassander's service",
+          "316/12"
+        ],
+        [
+          "antigonid",
+          0.4,
+          "when Eumenes' own army handed him over to Antigonus, he went into Antigonus' service",
+          "316/11",
+          "when the regents' cause collapsed and Eumenes was handed over to Antigonus, he went into Antigonus' service"
+        ]
+      ]
+    },
+    "cassander": {
+      "to": 294,
+      "end_entry": "294/19",
+      "successors": [
+        [
+          "antigonid",
+          1.0,
+          "when Demetrius killed Cassander's son and took the throne, he served the new king",
+          "294/19"
+        ]
+      ],
+      "from": 319,
+      "from_entry": "319/20"
+    },
+    "lysimachus": {
+      "to": 281,
+      "end_entry": "281/14",
+      "successors": [
+        [
+          "ceraunus",
+          0.7,
+          "after Lysimachus fell at Corupedium and Ceraunus murdered Seleucus, he served Ptolemy Ceraunus",
+          "281/35"
+        ],
+        [
+          "seleucid",
+          0.3,
+          "after Lysimachus fell at Corupedium, he passed into the service of Seleucus' house",
+          "281/14"
+        ]
+      ]
+    },
+    "ceraunus": {
+      "from": 281,
+      "to": 279,
+      "end_entry": "279/6",
+      "successors": [
+        [
+          "kingless",
+          1.0,
+          "after the Gauls killed Ceraunus, he stayed with the Macedonian army, which had no settled king",
+          "279/6"
+        ]
+      ],
+      "handover": "start"
+    },
+    "kingless": {
+      "from": 279,
+      "to": 277,
+      "end_entry": "277/15",
+      "successor_only": true,
+      "entries": {
+        "279/6": "ceraunus",
+        "279/31": "other",
+        "279/36": "other",
+        "278/7": "other"
+      },
+      "successors": [
+        [
+          "antigonid",
+          1.0,
+          "when Antigonus beat Antipater and became king of Macedonia, he entered Antigonus' service",
+          "277/15"
+        ]
+      ]
+    },
+    "antigonid": {
+      "to": null
+    },
+    "ptolemaic": {
+      "to": null
+    },
+    "seleucid": {
+      "to": null,
+      "from": 317,
+      "from_entry": "317/22"
+    },
+    "epirus": {
+      "to": 272,
+      "end_entry": "272/27",
+      "successors": [
+        [
+          "antigonid",
+          1.0,
+          "after Pyrrhus died at Argos, his army surrendered to Antigonus, and he went with it",
+          "272/27",
+          "after Pyrrhus died at Argos, he went over to Antigonus"
+        ]
+      ]
+    }
+  },
+  "home_rulers": {
+    "weight_for_home_ruler": 3,
+    "spans": [
+      {
+        "from": 324,
+        "to": 323,
+        "factions": [
+          "alexander"
+        ],
+        "entries": [
+          "323/38"
+        ]
+      },
+      {
+        "from": 323,
+        "to": 320,
+        "factions": [
+          "antipater"
+        ],
+        "entries": [
+          "323/38",
+          "320/23"
+        ]
+      },
+      {
+        "from": 319,
+        "to": 317,
+        "factions": [
+          "regency"
+        ],
+        "entries": [
+          "320/23",
+          "319/18",
+          "317/4"
+        ]
+      },
+      {
+        "from": 317,
+        "to": 294,
+        "factions": [
+          "cassander"
+        ],
+        "entries": [
+          "317/4",
+          "317/13",
+          "294/19"
+        ]
+      },
+      {
+        "from": 294,
+        "to": 288,
+        "factions": [
+          "antigonid"
+        ],
+        "entries": [
+          "294/19",
+          "288/17"
+        ]
+      },
+      {
+        "from": 288,
+        "to": 285,
+        "factions": [
+          "epirus",
+          "lysimachus"
+        ],
+        "entries": [
+          "288/17",
+          "288/18",
+          "285/16"
+        ]
+      },
+      {
+        "from": 285,
+        "to": 281,
+        "factions": [
+          "lysimachus"
+        ],
+        "entries": [
+          "285/16",
+          "281/14"
+        ]
+      },
+      {
+        "from": 281,
+        "to": 279,
+        "factions": [
+          "ceraunus"
+        ],
+        "entries": [
+          "281/35",
+          "279/6"
+        ]
+      },
+      {
+        "from": 279,
+        "to": 277,
+        "factions": [
+          "kingless"
+        ],
+        "entries": [
+          "279/6",
+          "279/31",
+          "277/15"
+        ]
+      },
+      {
+        "from": 277,
+        "to": null,
+        "factions": [
+          "antigonid"
+        ],
+        "entries": [
+          "277/15"
+        ]
+      },
+      {
+        "from": 274,
+        "to": 272,
+        "factions": [
+          "epirus"
+        ],
+        "entries": [
+          "274/18",
+          "272/27"
+        ]
+      }
+    ]
+  },
+  "rank_steps": [
+    {
+      "rank": 1,
+      "id": "made_friend",
+      "ages": [
+        20,
+        40
+      ],
+      "text": "{ruler} made him one of his Friends, or gave him a command of his own"
+    },
+    {
+      "rank": 2,
+      "id": "high_command",
+      "ages": [
+        30,
+        55
+      ],
+      "text": "{ruler} gave him a high command"
+    }
+  ],
+  "fears_default": {
+    "noble": "Losing the king's favour.",
+    "commoner": "Dying far from home."
+  },
+  "home_ruler_names": {
+    "spans": [
+      {
+        "from": 334,
+        "to": 324,
+        "name": "Antipater"
+      }
+    ]
+  },
+  "rulers": {
+    "alexander": {
+      "king_from": 400,
+      "name": "Alexander"
+    },
+    "regency": {
+      "king_from": null,
+      "name": "the regent"
+    },
+    "cassander": {
+      "king_from": 305,
+      "entry": "305/24",
+      "name": "Cassander"
+    },
+    "antigonid": {
+      "king_from": 306,
+      "entry": "306/19",
+      "name": "Antigonus"
+    },
+    "lysimachus": {
+      "king_from": 305,
+      "entry": "305/24",
+      "name": "Lysimachus"
+    },
+    "ptolemaic": {
+      "king_from": 305,
+      "entry": "305/22",
+      "name": "Ptolemy"
+    },
+    "seleucid": {
+      "king_from": 305,
+      "entry": "305/23",
+      "name": "Seleucus"
+    },
+    "ceraunus": {
+      "king_from": 281,
+      "entry": "281/35",
+      "name": "Ptolemy Ceraunus"
+    },
+    "epirus": {
+      "king_from": 400,
+      "name": "Pyrrhus"
+    },
+    "kingless": {
+      "king_from": null,
+      "name": "the army's general"
+    },
+    "antipater": {
+      "king_from": null,
+      "name": "Antipater"
+    }
+  },
+  "house_names": {
+    "antigonid": {
+      "stages": [
+        {
+          "name": "Antigonus"
+        },
+        {
+          "name": "Antigonus and Demetrius",
+          "from": 314,
+          "from_entry": "314/24"
+        },
+        {
+          "name": "the Antigonid kings",
+          "from": 306,
+          "from_entry": "306/19"
+        }
+      ]
+    }
+  },
+  "triumphs": false,
+  "service_away_all_year": true
+}

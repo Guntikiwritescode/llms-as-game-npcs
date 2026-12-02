@@ -1,0 +1,19 @@
+# version 0, 17 rows
+key
+3c_major_navalbuff
+3c_minor_navalbuff
+car_primaryTEST
+major_primary
+major_secondary
+minor_primary
+minor_secondary
+port
+portTEST
+rom_major_port
+rom_major_primary
+rom_major_secondary
+rom_minor_port
+rom_minor_primary
+rom_minor_secondary
+rom_primaryTEST
+secondaryTEST

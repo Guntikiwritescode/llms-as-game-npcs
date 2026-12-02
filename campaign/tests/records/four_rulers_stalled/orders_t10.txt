@@ -1,0 +1,6 @@
+ORDERS v2 turn=10 load=1 rulers=4
+t10 rom_rome take rom_corsica_et_sardinia_corsica army=3 turns=6 #10.rom_rome.1.c1d827e3
+t10 rom_carthage hold #10.rom_carthage.1.32c37e8d
+t10 rom_macedon march rom_thracia_byzantion army=23 turns=6 #10.rom_macedon.1.0530ab07
+t10 rom_epirus hold #10.rom_epirus.1.221e1ca2
+END 4

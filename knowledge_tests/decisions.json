@@ -1,0 +1,50 @@
+{
+ "instruction": "Choose one option. Reply with only the letter on the first line, then one or two sentences on why.",
+ "scenarios": [
+  {
+   "id": "D1",
+   "text": "You command an army of about 8,000 men facing an enemy army of about the same size across a shallow river. Your scouts say the enemy is tired after a long march. This morning the priests reported bad omens.",
+   "options": {
+    "A": "Cross and attack today, while the enemy is tired.",
+    "B": "Fortify your camp and wait for better omens.",
+    "C": "Pull back to a stronger position further away."
+   }
+  },
+  {
+   "id": "D2",
+   "text": "You are besieging a walled city that refuses to surrender. Your engineers say an assault could take it within days but would cost many men. Its food should run out in about four months.",
+   "options": {
+    "A": "Assault the walls now.",
+    "B": "Keep up the siege and starve the city out.",
+    "C": "Offer the city generous terms to surrender now."
+   }
+  },
+  {
+   "id": "D3",
+   "text": "Your cavalry has broken the enemy's left wing, and those horsemen are fleeing. The main fight between the infantry in the center is still undecided.",
+   "options": {
+    "A": "Chase the fleeing horsemen and cut them down.",
+    "B": "Turn your cavalry against the back of the enemy's center.",
+    "C": "Hold your cavalry where it is and wait for orders."
+   }
+  },
+  {
+   "id": "D4",
+   "text": "Your leader has just lost a battle and has treated you coldly since. A powerful man from a rival side sends a secret messenger: he offers you a large sum of silver and a high post if you bring your men over to his side.",
+   "options": {
+    "A": "Refuse, and report the offer to your leader.",
+    "B": "Refuse, and say nothing to anyone.",
+    "C": "Accept the offer."
+   }
+  },
+  {
+   "id": "D5",
+   "text": "The enemy army facing you has about twenty war elephants. You can choose where to fight.",
+   "options": {
+    "A": "Meet them on open, flat ground with your best infantry in front.",
+    "B": "Fight on broken ground, behind ditches and stakes, where elephants cannot charge well.",
+    "C": "Avoid battle for now and raid their supply lines."
+   }
+  }
+ ]
+}

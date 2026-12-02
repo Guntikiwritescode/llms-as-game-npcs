@@ -1,0 +1,21 @@
+{
+  "cultures": {
+    "<culture>": {
+      "base": "<rome, macedon or carthage: fields left out are taken from it>",
+      "doc": {
+        "gap_k": 0.5,
+        "second": "<behind or flanks>",
+        "relief": false,
+        "exploit": true,
+        "keep_line": true,
+        "skirm_ahead": 45.0
+      },
+      "traits_mean": {"initiative": 0.5, "boldness": 0.6, "discipline": 0.6},
+      "plan_from": "<rome, macedon or carthage: the start plan to change>",
+      "plan": {"main_effort": "<left, centre or right>", "cavalry_mass": "<split, left or right>"},
+      "doctrine": "doctrine.md"
+    }
+  },
+  "factions": {"rom_<faction>": "<culture>"},
+  "personas": {"rom_<faction>": "<who commands this army, one or two sentences>"}
+}

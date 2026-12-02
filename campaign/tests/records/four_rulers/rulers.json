@@ -1,0 +1,169 @@
+{
+ "order": [
+  "rom_rome",
+  "rom_carthage",
+  "rom_macedon",
+  "rom_epirus"
+ ],
+ "MEN": {
+  "rom_rome": {
+   "man": "ruler-rome",
+   "label": "Lucius Julius Libo",
+   "war_candidates": [
+    "rom_epirus",
+    "rom_syracuse",
+    "rom_carthage",
+    "rom_macedon"
+   ],
+   "always_offer": [],
+   "forename_key": "names_name_2147319505",
+   "other_name_keys": [
+    "names_name_2147328419",
+    "names_name_2147326845"
+   ]
+  },
+  "rom_carthage": {
+   "man": "ruler-carthage",
+   "label": "Hannibal",
+   "war_candidates": [
+    "rom_syracuse",
+    "rom_turdetani",
+    "rom_rome",
+    "rom_macedon"
+   ],
+   "always_offer": [
+    "rom_rome"
+   ],
+   "forename_key": "names_name_2147331980",
+   "other_name_keys": []
+  },
+  "rom_macedon": {
+   "man": "ruler-macedon",
+   "label": "Antigonos II Gonatas, son of Demetrius",
+   "war_candidates": [
+    "rom_epirus",
+    "rom_tylis",
+    "rom_athens",
+    "rom_sparta",
+    "rom_rome",
+    "rom_carthage"
+   ],
+   "always_offer": [],
+   "forename_key": "names_name_2147349766",
+   "other_name_keys": [
+    "names_name_2147337783"
+   ]
+  },
+  "rom_epirus": {
+   "man": "ruler-epirus",
+   "label": "Pyrrhus, son of Aeacides",
+   "war_candidates": [
+    "rom_sparta",
+    "rom_macedon",
+    "rom_rome",
+    "rom_athens"
+   ],
+   "always_offer": [],
+   "other_name_keys": [],
+   "culture": "epirote",
+   "start_friends": [],
+   "language": "Greek",
+   "home_regions": [
+    "rom_macedonia_epeiros",
+    "rom_macedonia_thessalia"
+   ],
+   "everyday_regions": [
+    "EPI",
+    "MAC",
+    "ITA",
+    "SIC",
+    "PEL"
+   ],
+   "culture_name": "Epirote",
+   "aggression": "high",
+   "forename_key_note": "Not known: game/data/leaders.json has leaders for Rome, Carthage and Macedon only. With no key, the bridge takes the first leader= it sees for Epirus as the man he starts with; a later leader_changed event still gives an heir."
+  }
+ },
+ "traits": {
+  "rom_rome": {
+   "risk appetite": {
+    "score": 4,
+    "reason": "4: Roman virtue is a sure camp and good ground, not a gamble; mid band, so he can still fight every front (aggression 'high' comes from the war, not from gambling)."
+   },
+   "patience": {
+    "score": 6,
+    "reason": "6: Rome wins by outlasting (Pyrrhus), but presses a war once begun; mid band. (lowered from 8 after a test where Rome kept still all 12 turns.)"
+   },
+   "temper": {
+    "score": 3,
+    "reason": "3: gravitas and restraint; a defeat makes him more careful, not vengeful."
+   },
+   "stubbornness": {
+    "score": 9,
+    "reason": "9: constantia, no peace while an enemy army stands in Italy; Rome did not treat after Heraclea or Asculum."
+   }
+  },
+  "rom_carthage": {
+   "risk appetite": {
+    "score": 8,
+    "reason": "8: the Agathocles lesson, a bold stroke when the enemy looks away; strategic opportunist, very high aggression."
+   },
+   "patience": {
+    "score": 6,
+    "reason": "6: waits years for the opening, then moves at once; mid band, not high."
+   },
+   "temper": {
+    "score": 4,
+    "reason": "4: hides anger and strikes only when it pays; mid band."
+   },
+   "stubbornness": {
+    "score": 8,
+    "reason": "8: a city judged an enemy is not forgotten (historian memory); keeps the aim."
+   }
+  },
+  "rom_macedon": {
+   "risk appetite": {
+    "score": 9,
+    "reason": "9: reckless; the front-rank charge over walls and safety."
+   },
+   "patience": {
+    "score": 2,
+    "reason": "2: wants action this season; low band, so he cannot sit out two quiet years."
+   },
+   "temper": {
+    "score": 8,
+    "reason": "8: an insult or defeat means blood at once; warlike, very high aggression."
+   },
+   "stubbornness": {
+    "score": 5,
+    "reason": "5: drops a plan for a better one (Alexander's speed) but never the wish to win back what he lost; mid band."
+   }
+  },
+  "rom_epirus": {
+   "risk appetite": {
+    "score": 9,
+    "reason": "9: crossed the sea to fight Rome, then went to Sicily, then back to Italy (the example author's judgment)"
+   },
+   "patience": {
+    "score": 2,
+    "reason": "2: left each war for the next before it was won (example author's judgment)"
+   },
+   "temper": {
+    "score": 6,
+    "reason": "6: quick to take offence, quick to forgive (example author's judgment)"
+   },
+   "stubbornness": {
+    "score": 4,
+    "reason": "4: drops a plan when a better chance shows (example author's judgment)"
+   },
+   "loyalty": {
+    "score": 6
+   },
+   "friendliness": {
+    "score": 7
+   }
+  }
+ },
+ "built_by": "mods/build.py",
+ "mod": "epirus_pyrrhus"
+}

@@ -1,0 +1,6 @@
+ORDERS v2 turn=19 load=1 rulers=4
+t19 rom_rome guard rom_italia_latium #19.rom_rome.1.2a4648c1
+t19 rom_carthage hold #19.rom_carthage.1.32c37e8d
+t19 rom_macedon guard rom_macedonia_makedonia #19.rom_macedon.1.18f8aa1f
+t19 rom_epirus hold #19.rom_epirus.1.221e1ca2
+END 4

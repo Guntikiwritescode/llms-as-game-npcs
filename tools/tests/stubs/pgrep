@@ -1,0 +1,4 @@
+#!/bin/bash
+name="${@: -1}"
+if [ "$name" = fakegame ] && [ -f "$STUB_DIR/game_pid" ] && kill -0 "$(cat "$STUB_DIR/game_pid")" 2>/dev/null; then cat "$STUB_DIR/game_pid"; exit 0; fi
+exit 1

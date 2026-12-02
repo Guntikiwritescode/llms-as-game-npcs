@@ -1,0 +1,11 @@
+ORDERS v2 turn=8 load=1 rulers=4
+t8 rom_rome march rom_macedonia_epeiros army=8 turns=1 #8.rom_rome.1.bdaebb4e
+t8 rom_carthage allow_peace rom_gaetuli #8.rom_carthage.1.e6bdca2d
+t8 rom_carthage make_peace rom_gaetuli #8.rom_carthage.2.693f67ba
+t8 rom_carthage block_war rom_gaetuli #8.rom_carthage.3.3e22323a
+t8 rom_carthage hold #8.rom_carthage.4.32c37e8d
+t8 rom_epirus allow_war rom_athens #8.rom_epirus.1.daf5f468
+t8 rom_epirus declare_war rom_athens #8.rom_epirus.2.6e70f8f1
+t8 rom_epirus block_peace rom_athens #8.rom_epirus.3.6897558d
+t8 rom_epirus march rom_hellas_attiki army=123 turns=3 #8.rom_epirus.4.f8b0cbe2
+END 9

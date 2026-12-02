@@ -1,0 +1,11 @@
+ORDERS v2 turn=5 load=1 rulers=4
+t5 rom_carthage hold #5.rom_carthage.1.32c37e8d
+t5 rom_macedon allow_war rom_tylis #5.rom_macedon.1.eb70e6a1
+t5 rom_macedon declare_war rom_tylis #5.rom_macedon.2.2fb6beb9
+t5 rom_macedon block_peace rom_tylis #5.rom_macedon.3.875aff6c
+t5 rom_macedon march rom_thracia_byzantion army=23 turns=6 #5.rom_macedon.4.0530ab07
+t5 rom_epirus allow_war rom_sparta #5.rom_epirus.1.e69583df
+t5 rom_epirus declare_war rom_sparta #5.rom_epirus.2.19ecdd8f
+t5 rom_epirus block_peace rom_sparta #5.rom_epirus.3.a1582eed
+t5 rom_epirus march rom_hellas_peloponnesos army=125 turns=6 #5.rom_epirus.4.2c58ec02
+END 9

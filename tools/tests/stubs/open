@@ -1,0 +1,8 @@
+#!/bin/bash
+echo "open $*" >> "$STUB_DIR/open.log"
+[ "$STUB_NO_GAME" = 1 ] && exit 0
+nohup sleep 300 </dev/null >/dev/null 2>&1 &
+echo $! > "$STUB_DIR/game_pid"
+if [ "$STUB_NO_LOG" != 1 ]; then ( sleep 1; echo "00:00:01 t1 | stub game started" >> "$TW_GAME_IO/from_game.log"
+  [ "$STUB_NO_BUILD" = 1 ] || echo "00:00:01 t1 | demo block loaded build_id=${STUB_BUILD_ID:-bid123} (brains: x)" >> "$TW_GAME_IO/from_game.log" ) </dev/null >/dev/null 2>&1 & fi
+exit 0

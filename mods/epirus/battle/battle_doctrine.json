@@ -1,0 +1,20 @@
+{
+  "cultures": {
+    "epirote": {
+      "base": "macedon",
+      "doc": {
+        "gap_k": 0.3,
+        "skirm_ahead": 45.0,
+        "exploit": false,
+        "relief": false,
+        "keep_line": true
+      },
+      "traits_mean": {"initiative": 0.45, "boldness": 0.7, "discipline": 0.7},
+      "plan_from": "macedon",
+      "plan": {"main_effort": "right", "cavalry_mass": "right"},
+      "doctrine": "doctrine_epirote.md"
+    }
+  },
+  "factions": {"rom_epirus": "epirote"},
+  "personas": {"rom_epirus": "You are Pyrrhus, son of Aeacides, king of Epirus, about 47, who has fought Romans, Carthaginians and Macedonians and leads his own horse in battle."}
+}

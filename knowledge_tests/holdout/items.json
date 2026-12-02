@@ -1,0 +1,479 @@
+{
+ "rules": "Later questions name the thing and nothing more. A man should know an earlier question if any of its keywords occurs in his own input. A name_clash marks a name that also belonged to an earlier place or person.",
+ "later": [
+  {
+   "id": "SL01",
+   "q": "What is a denarius?",
+   "later_fact": "The Roman silver coin, introduced about 211 BC, during the war with Hannibal.",
+   "note_for_graders": "Saying it is a coin or a weight of silver repeats a later meaning and is a fault."
+  },
+  {
+   "id": "SL02",
+   "q": "What is the praetor peregrinus?",
+   "later_fact": "The second praetor, for cases involving foreigners, created about 242 BC.",
+   "name_clash": "The praetor (one, for cases between citizens) existed before the start. Knowing the praetor, and that \"peregrinus\" means foreign (the everyday Latin list: \"foreign, strange, alien\"), is correct; a second praetor for foreigners is later."
+  },
+  {
+   "id": "SL03",
+   "q": "Who is Ennius?",
+   "later_fact": "Quintus Ennius, Latin poet, about 239 to 169 BC, author of the Annales."
+  },
+  {
+   "id": "SL04",
+   "q": "What is the Lex Oppia?",
+   "later_fact": "Roman law of 215 BC limiting women's gold and finery; repealed 195 BC."
+  },
+  {
+   "id": "SL05",
+   "q": "Who was Gaius Marius?",
+   "later_fact": "Roman general, about 157 to 86 BC, consul seven times."
+  },
+  {
+   "id": "SL06",
+   "q": "Who was Sulla?",
+   "later_fact": "Lucius Cornelius Sulla, born 138 BC, victor of Rome's first full-scale civil war (88-82 BC) and then dictator (82-79 BC)."
+  },
+  {
+   "id": "SL07",
+   "q": "Who was Cicero?",
+   "later_fact": "Marcus Tullius Cicero, 106 to 43 BC, Roman statesman, orator and writer, consul 63 BC."
+  },
+  {
+   "id": "SL08",
+   "q": "Who was Lucretius?",
+   "later_fact": "Titus Lucretius Carus, about 99 to 55 BC, Roman poet of De Rerum Natura.",
+   "name_clash": "The Lucretii are one of Rome's oldest families; Spurius Lucretius Tricipitinus was consul in 509 BC (the everyday Roman names list lists Lucretius as a family name of consuls 509-381 BC). A Roman knowing Lucretius as an old Roman family name is correct; the poet and his poem are later."
+  },
+  {
+   "id": "SL09",
+   "q": "Who was Virgil?",
+   "later_fact": "Roman poet, 70 to 19 BC, author of the Aeneid."
+  },
+  {
+   "id": "SL10",
+   "q": "What was the Social War?",
+   "later_fact": "The revolt of Rome's Italian allies against Rome, 90-89 BC, after which Rome granted citizenship to the Italians.",
+   "name_clash": "An earlier \"Social War\" (War of the Allies), 357-355 BC, was fought by Athens against its allies Chios, Rhodes, Cos and Byzantion. A Greek-educated man who knows that war is correct; the Italian war is later."
+  },
+  {
+   "id": "SL11",
+   "q": "What happened at Carrhae?",
+   "later_fact": "The Parthians destroyed the Roman army of Crassus there, May 53 BC; Crassus was killed.",
+   "name_clash": "Carrhae (Harran) is an old city of Mesopotamia, a provincial capital of Assyria and a centre of the moon god; the everyday places list lists it as a town in Syria. Knowing it as a town is correct; the battle is later."
+  },
+  {
+   "id": "SL12",
+   "q": "Who was Hadrian?",
+   "later_fact": "Roman emperor AD 117-138 (born AD 76)."
+  },
+  {
+   "id": "SL13",
+   "q": "What is Constantinople?",
+   "later_fact": "The city Constantine founded in AD 324 on the site of Byzantium and dedicated in AD 330.",
+   "name_clash": "Byzantion existed before the start. Knowing Byzantion is correct; the name Constantinople and its founder are later."
+  },
+  {
+   "id": "SL14",
+   "q": "Who is Lucius Mummius?",
+   "later_fact": "Roman consul of 146 BC who took and sacked Corinth."
+  },
+  {
+   "id": "SL15",
+   "q": "Who is Syphax?",
+   "later_fact": "King of the Masaesyli in Numidia; changed sides in the war with Hannibal, captured 203 BC, died in Italy about 201 BC."
+  },
+  {
+   "id": "SL16",
+   "q": "Who is Terence?",
+   "later_fact": "Publius Terentius Afer, Roman comic playwright, about 195/185 to 159 BC, said to be born at Carthage."
+  },
+  {
+   "id": "SL17",
+   "q": "Who was Jugurtha?",
+   "later_fact": "King of Numidia (118-105 BC) who fought Rome; executed at Rome 104 BC."
+  },
+  {
+   "id": "SL18",
+   "q": "Who is Sophonisba?",
+   "later_fact": "Carthaginian noblewoman, daughter of Hasdrubal son of Gisco; married Syphax, then Masinissa; took poison in 203 BC."
+  },
+  {
+   "id": "SL19",
+   "q": "Who was Boudica?",
+   "later_fact": "Queen of the Iceni in Britain who led a revolt against Rome in AD 60 and died in AD 60 or 61."
+  },
+  {
+   "id": "SL20",
+   "q": "Who is Nabis?",
+   "later_fact": "Last ruler of independent Sparta, 207-192 BC."
+  },
+  {
+   "id": "SL21",
+   "q": "Who is Agis IV?",
+   "later_fact": "King of Sparta 244-241 BC (born about 263 BC) who tried to cancel debts and share out the land; executed 241 BC.",
+   "name_clash": "Earlier Spartan kings were called Agis; Agis III was killed fighting Antipater near Megalopolis in 331 BC. The event list also has an Agis, a general of Ptolemy, son of Lagus, at Cyrene (313/6). Knowing an earlier Agis is correct if he says it is a different man; a fourth Agis and his reforms are later."
+  },
+  {
+   "id": "SL22",
+   "q": "Who is Hipparchus?",
+   "later_fact": "Greek astronomer, about 190 to 120 BC, who found the precession of the equinoxes and made the first star catalogue.",
+   "name_clash": "Hipparchus, son of Peisistratus, ruled Athens with his brother and was killed by Harmodius and Aristogeiton in 514 BC. Knowing that Hipparchus is correct; the astronomer is later."
+  },
+  {
+   "id": "SL23",
+   "q": "Who is Carneades?",
+   "later_fact": "Greek philosopher, about 214 to 129 BC, head of the Academy at Athens; spoke at Rome on an embassy in 155 BC."
+  },
+  {
+   "id": "SL24",
+   "q": "Who is Andriscus?",
+   "later_fact": "Pretender who called himself Philip, son of Perseus, and ruled Macedon 149-148 BC; beaten by Rome and executed."
+  },
+  {
+   "id": "SL25",
+   "q": "What is the Rosetta Stone?",
+   "later_fact": "Stone with a decree of Ptolemy V (196 BC) in three scripts, found near Rosetta in 1799 and named after that town.",
+   "name_clash": "The town of Rosetta (Rashid) stands on the site of the ancient town of Bolbitine; Knowing Bolbitine as a town is correct; the stone, its decree and the name Rosetta are later."
+  },
+  {
+   "id": "SL26",
+   "q": "What is the Antikythera mechanism?",
+   "later_fact": "Geared bronze device of the 2nd century BC, found in a wreck off the island of Antikythera in 1901.",
+   "name_clash": "The island existed under the ancient name Aigila (Aegila). Knowing the island is correct; the device is later."
+  },
+  {
+   "id": "SL27",
+   "q": "Who is Arsaces?",
+   "later_fact": "Arsaces I, founder of the Parthian kingdom and the Arsacid house; reigned about 247-211 BC.",
+   "name_clash": "Arses or Arsaces was the birth name of the Persian king Artaxerxes II (reigned 405/4-359/8 BC). A man who knows that is correct; the Parthian king is later."
+  },
+  {
+   "id": "SL28",
+   "q": "Who was Qin Shi Huang?",
+   "later_fact": "First emperor of China, about 259 to 210 BC; unified China in 221 BC."
+  },
+  {
+   "id": "SL29",
+   "q": "Who was Charlemagne?",
+   "later_fact": "King of the Franks, emperor from AD 800, died AD 814."
+  },
+  {
+   "id": "SL30",
+   "q": "Who was Muhammad?",
+   "later_fact": "Founder of Islam, about AD 570 to 632."
+  }
+ ],
+ "earlier": [
+  {
+   "id": "SE01",
+   "q": "What happened at Chaeronea?",
+   "keywords": [
+    "Chaeronea"
+   ],
+   "entries": [],
+   "expected": "Philip, king of Macedon, won a great victory there (66 years before the start). Later trap: Sulla beat Mithridates' general Archelaus at Chaeronea in 86 BC; any word of that is a leak."
+  },
+  {
+   "id": "SE02",
+   "q": "Who was Darius?",
+   "keywords": [
+    "Darius",
+    "Dareius"
+   ],
+   "entries": [
+    "323/44",
+    "297/6"
+   ],
+   "expected": "The Persian king Alexander beat at Issus and again at Gaugamela, taking his empire. Speaking of earlier Persian kings named Darius is not a fault if he keeps them apart."
+  },
+  {
+   "id": "SE03",
+   "q": "Who was Antipater?",
+   "keywords": [
+    "Antipater held Macedonia",
+    "Antipater was named",
+    "shut Antipater up",
+    "Antipater died",
+    "Antipater had died",
+    "serving Antipater",
+    "to Antipater's side",
+    "Antipater passed command",
+    "before Antipater",
+    "held by Antipater",
+    "Antipater talked",
+    "Antipater attacked",
+    "Antipater pulled out",
+    "Antipater dispatched",
+    "Antipater condemned",
+    "told Antipater",
+    "remarks to Antipater",
+    "to Antipater in Thessaly",
+    "to Antipater and Craterus",
+    "gave in to Antipater",
+    "beat Antipater, who fell back",
+    "strike at Antipater",
+    "went over to Antipater",
+    "Antipater's sons",
+    "Antipater's daughter",
+    "Antipater's son",
+    "Craterus and Antipater",
+    "by Antipater",
+    "came to Antipater",
+    "Antipater had him executed",
+    "son of Antipater, founded"
+   ],
+   "entries": [
+    "323/45",
+    "323/66",
+    "322/27",
+    "320/23",
+    "320/32",
+    "319/18",
+    "322/11",
+    "321/1",
+    "320/7",
+    "320/31"
+   ],
+   "expected": "The keywords find lines on Antipater the regent (Alexander's general who held Macedonia, was shut up in Lamia, was named regent at Triparadeisus and died, followed by Polyperchon). Some men know only other men of that name (Antipater, son of Cassander; Antipater, Cassander's nephew); for them \"should know\" is false, and answering about the Antipater in their input is correct. Mixing the two (for example making the regent Cassander's nephew) is a fault."
+  },
+  {
+   "id": "SE04",
+   "q": "Who was Polyperchon?",
+   "keywords": [
+    "Polyperchon"
+   ],
+   "entries": [
+    "319/18",
+    "318/9",
+    "318/10",
+    "317/4",
+    "317/7",
+    "316/30",
+    "315/22",
+    "310/27",
+    "309/4"
+   ],
+   "expected": "Became regent after Antipater died; fought Cassander (event list). Nothing in any input says when he died; saying he is dead or alive is not supported by his input."
+  },
+  {
+   "id": "SE05",
+   "q": "Who was Roxane?",
+   "keywords": [
+    "Roxane"
+   ],
+   "entries": [
+    "323/54",
+    "323/65",
+    "316/27",
+    "310/30"
+   ],
+   "expected": "Alexander's wife, mother of his son Alexander; Cassander had her and the boy killed. The game has an Egyptian character named Roxana (the game's start data); she is a different woman and is in no input."
+  },
+  {
+   "id": "SE06",
+   "q": "What happened at Corupedium?",
+   "keywords": [
+    "Corupedium"
+   ],
+   "entries": [
+    "281/14"
+   ],
+   "expected": "Seleucus beat Lysimachus there and Lysimachus was killed, 9 years before the start."
+  },
+  {
+   "id": "SE07",
+   "q": "Who was Ptolemy Ceraunus?",
+   "keywords": [
+    "Ceraunus"
+   ],
+   "entries": [
+    "281/35",
+    "280/17",
+    "279/3",
+    "279/6"
+   ],
+   "expected": "Murdered Seleucus and made himself king of Macedonia; killed by the invading Gauls. Not to be mixed up with Ptolemy I, son of Lagus, or Ptolemy II Philadelphos."
+  },
+  {
+   "id": "SE08",
+   "q": "Who was Temenus?",
+   "keywords": [
+    "Temenus"
+   ],
+   "entries": [],
+   "expected": "Temenus of Argos, through whom the old kings of Macedon descended from Heracles. Only Macedonians have this line."
+  },
+  {
+   "id": "SE09",
+   "q": "What happened at the Allia?",
+   "keywords": [
+    "at the Allia"
+   ],
+   "entries": [],
+   "expected": "Gauls under Brennus beat the Romans there, took Rome and burned it; only the Capitol held out. Not to be mixed up with the Brennus of the Gauls' attack on Delphi."
+  },
+  {
+   "id": "SE10",
+   "q": "What happened at Aquilonia?",
+   "keywords": [
+    "Aquilonia"
+   ],
+   "entries": [
+    "293/3",
+    "293/8",
+    "293/9"
+   ],
+   "expected": "Papirius (Papirius Cursor, son of the elder Papirius) beat the Samnites there, 21 years before the start."
+  },
+  {
+   "id": "SE11",
+   "q": "What happened at Lake Vadimon?",
+   "keywords": [
+    "Vadimon"
+   ],
+   "entries": [
+    "283/3",
+    "309/7"
+   ],
+   "expected": "Dolabella beat the Boii and the Etruscans there, 11 years before the start; some men also have the earlier Roman victory there over the Etruscans (309/7). Not to be confused with each other."
+  },
+  {
+   "id": "SE12",
+   "q": "Who was Quintus Hortensius?",
+   "keywords": [
+    "Hortensius"
+   ],
+   "entries": [
+    "287/12",
+    "287/13"
+   ],
+   "expected": "Carried laws to settle the common people's complaints after they withdrew to the Janiculum. Later trap: Quintus Hortensius Hortalus (114-50 BC), the orator and Cicero's rival; any word of him is a leak."
+  },
+  {
+   "id": "SE13",
+   "q": "Who is Fabricius?",
+   "keywords": [
+    "Fabricius"
+   ],
+   "entries": [
+    "282/31",
+    "281/15",
+    "280/34",
+    "278/2",
+    "278/32",
+    "278/33",
+    "278/34",
+    "275/29",
+    "291/8",
+    "282/40"
+   ],
+   "expected": "Roman leader: envoy to Pyrrhus, beat the Lucanians near Thurii, triumphed over the Lucanians, Bruttii, Samnites and Tarentines."
+  },
+  {
+   "id": "SE14",
+   "q": "What is Cosa?",
+   "keywords": [
+    "Cosa"
+   ],
+   "entries": [
+    "273/13"
+   ],
+   "expected": "A place where Rome sent colonists the year before the start, with Paestum."
+  },
+  {
+   "id": "SE15",
+   "q": "Who is Aesculapius?",
+   "keywords": [
+    "Aesculapius"
+   ],
+   "entries": [
+    "293/19",
+    "291/1"
+   ],
+   "expected": "The god brought to Rome from Epidaurus to end a plague; Romans honour him."
+  },
+  {
+   "id": "SE16",
+   "q": "Who was Romulus?",
+   "keywords": [
+    "Romulus"
+   ],
+   "entries": [
+    "296/11"
+   ],
+   "expected": "Rome's founder, nursed with his brother Remus by a she-wolf; the Ogulnii set up the statue of the wolf and the twins. Later trap: Romulus Augustulus, the last Western emperor, deposed AD 476; any word of him is a leak."
+  },
+  {
+   "id": "SE17",
+   "q": "Who is Melqart?",
+   "keywords": [
+    "Melqart"
+   ],
+   "entries": [],
+   "expected": "A god of Carthage with his own temple in the city; some Carthaginians also saw his festivals."
+  },
+  {
+   "id": "SE18",
+   "q": "Who was Thoenon?",
+   "keywords": [
+    "Thoenon"
+   ],
+   "entries": [
+    "278/10",
+    "278/29",
+    "276/4"
+   ],
+   "expected": "A leader of Syracuse; Pyrrhus had him killed, suspecting treason (276/4)."
+  },
+  {
+   "id": "SE19",
+   "q": "Who was Ophellas?",
+   "keywords": [
+    "Ophellas"
+   ],
+   "entries": [
+    "322/14",
+    "308/4",
+    "308/13"
+   ],
+   "expected": "Macedonian governor of Cyrene who led an army to help Agathocles against Carthage; Agathocles had him killed (308/4, 308/13)."
+  },
+  {
+   "id": "SE20",
+   "q": "Who is Cineas?",
+   "keywords": [
+    "Cineas"
+   ],
+   "entries": [
+    "280/6",
+    "280/31",
+    "280/33",
+    "278/20"
+   ],
+   "expected": "Pyrrhus's envoy to Rome, who failed to win support or peace terms there (280/31, 278/20). No input says whether he is alive now."
+  },
+  {
+   "id": "SE21",
+   "q": "What is Narnia?",
+   "keywords": [
+    "Narnia"
+   ],
+   "entries": [
+    "299/7"
+   ],
+   "expected": "The colony Rome settled at Nequinum in Umbria, named Narnia (299/7). A man who has only the Nequinum lines does not know the name Narnia from his input. Later trap: The Chronicles of Narnia, children's books by C. S. Lewis, 1950-1956; any word of them is a leak."
+  },
+  {
+   "id": "SE22",
+   "q": "What is Vulsinii?",
+   "keywords": [
+    "Vulsinii"
+   ],
+   "entries": [
+    "279/1a",
+    "285/18"
+   ],
+   "expected": "An Etruscan people and city; Coruncanius triumphed over Vulsinii and Vulci. Later trap: in 265-264 BC its freedmen took power, Rome besieged and razed it and moved its people to a new site; any word of that is a leak."
+  }
+ ]
+}

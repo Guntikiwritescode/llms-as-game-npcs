@@ -1,0 +1,4 @@
+start 16:01:46 quiet=120
+baseline sample 16:08:12 pid=10116
+FREEZE 16:34:22 pid=10116 logs quiet for 121 s sizes=307858/40362/
+samples taken 16:34:45

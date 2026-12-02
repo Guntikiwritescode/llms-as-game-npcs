@@ -1,0 +1,5 @@
+#!/bin/bash
+# the warm call loads the model unless STUB_WARM_FAILS=1
+echo "curl $*" >> "$STUB_DIR/curl.log"
+case "$*" in *api/generate*) [ "$STUB_WARM_FAILS" = 1 ] || touch "$STUB_DIR/model_loaded";; esac
+echo '{}'

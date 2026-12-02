@@ -1,0 +1,15 @@
+ORDERS v2 turn=1 load=0 rulers=4
+t1 rom_rome march rom_italia_etruria army=5 turns=2 #1.rom_rome.1.08369ad5
+t1 rom_carthage allow_war rom_rome #1.rom_carthage.1.6a6d6fed
+t1 rom_carthage declare_war rom_rome #1.rom_carthage.2.86099c4f
+t1 rom_carthage block_peace rom_rome #1.rom_carthage.3.8a983435
+t1 rom_carthage guard rom_africa_zeugitana #1.rom_carthage.4.1008b6ad
+t1 rom_macedon allow_peace rom_tylis #1.rom_macedon.1.b46bdeec
+t1 rom_macedon make_peace rom_tylis #1.rom_macedon.2.1ed20bcb
+t1 rom_macedon block_war rom_tylis #1.rom_macedon.3.992c6654
+t1 rom_macedon hold #1.rom_macedon.4.937704cc
+t1 rom_epirus allow_peace rom_sparta #1.rom_epirus.1.16a4b07e
+t1 rom_epirus make_peace rom_sparta #1.rom_epirus.2.4c8e24fd
+t1 rom_epirus block_war rom_sparta #1.rom_epirus.3.a68b30bd
+t1 rom_epirus hold #1.rom_epirus.4.221e1ca2
+END 13

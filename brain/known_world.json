@@ -1,0 +1,727 @@
+{
+ "items": [
+  {
+   "id": "W01",
+   "year_bc": 338,
+   "text": "Philip, king of Macedon, won a great victory at Chaeronea.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "upper"
+   }
+  },
+  {
+   "id": "W02",
+   "year_bc": 336,
+   "text": "King Philip was murdered, and his son Alexander became king.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "all"
+   }
+  },
+  {
+   "id": "W03",
+   "year_bc": 334,
+   "text": "Alexander crossed into Asia with the Macedonian army to make war on the Persian king.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "all"
+   }
+  },
+  {
+   "id": "W04",
+   "year_bc": 333,
+   "text": "Alexander beat the Persian king Darius at Issus.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "all"
+   }
+  },
+  {
+   "id": "W05",
+   "year_bc": 332,
+   "text": "Alexander took Tyre after a hard siege.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all"
+   }
+  },
+  {
+   "id": "W06",
+   "year_bc": 331,
+   "text": "While he was in Egypt, Alexander founded the city of Alexandria.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "all"
+   },
+   "order": 1
+  },
+  {
+   "id": "W07",
+   "year_bc": 323,
+   "text": "Alexander died at Babylon.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "all"
+   }
+  },
+  {
+   "who": {
+    "macedonian": "all"
+   },
+   "id": "W08a",
+   "year_bc": 323,
+   "text": "After Alexander died, Antipater held Macedonia, and the regent Perdiccas led the army in Asia."
+  },
+  {
+   "who": {
+    "macedonian": "all"
+   },
+   "id": "W08b",
+   "year_bc": 320,
+   "text": "At Triparadeisus, Antipater was named regent."
+  },
+  {
+   "who": {
+    "macedonian": "all"
+   },
+   "id": "W09a",
+   "year_bc": 323,
+   "text": "The Greeks rose against Macedon and shut Antipater up in Lamia."
+  },
+  {
+   "who": {
+    "macedonian": "all"
+   },
+   "id": "W09b",
+   "year_bc": 322,
+   "text": "The Macedonians beat the Greeks near Crannon."
+  },
+  {
+   "id": "W10",
+   "year_bc": 319,
+   "text": "Antipater died, and Polyperchon became regent.",
+   "who": {
+    "macedonian": "all"
+   }
+  },
+  {
+   "id": "W11",
+   "year_bc": 317,
+   "text": "Olympias, Alexander's mother, had King Philippus killed. Cassander besieged her at Pydna; she gave herself up, and he had her executed.",
+   "who": {
+    "macedonian": "all"
+   }
+  },
+  {
+   "id": "W12",
+   "year_bc": 310,
+   "text": "Cassander had Alexander's young son, also called Alexander, killed with his mother Roxane.",
+   "who": {
+    "macedonian": "all"
+   }
+  },
+  {
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "upper"
+   },
+   "id": "W13a",
+   "year_bc": 306,
+   "text": "Antigonus the One-Eyed, one of Alexander's generals, and his son Demetrius took the title of king."
+  },
+  {
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "upper"
+   },
+   "id": "W13b",
+   "year_bc": 305,
+   "text": "After Antigonus the One-Eyed and Demetrius, Ptolemy, son of Lagus, in Egypt, Seleucus and Lysimachus took the title of king too, and so did Cassander, son of Antipater, in Macedonia."
+  },
+  {
+   "id": "W14",
+   "year_bc": 305,
+   "text": "Demetrius besieged Rhodes for about a year and then gave it up.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "upper"
+   }
+  },
+  {
+   "id": "W15",
+   "year_bc": 301,
+   "text": "At Ipsus, Seleucus and Lysimachus beat Antigonus the One-Eyed, who was killed there.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "upper"
+   }
+  },
+  {
+   "id": "W16",
+   "year_bc": 297,
+   "text": "Cassander died.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "upper"
+   }
+  },
+  {
+   "id": "W17",
+   "year_bc": 294,
+   "text": "Demetrius murdered Cassander's son Alexander and took the throne of Macedonia.",
+   "who": {
+    "macedonian": "all"
+   }
+  },
+  {
+   "who": {
+    "macedonian": "all"
+   },
+   "id": "W18a",
+   "year_bc": 288,
+   "text": "Demetrius's army went over to Pyrrhus. Pyrrhus and Lysimachus divided Macedonia between them."
+  },
+  {
+   "who": {
+    "macedonian": "all"
+   },
+   "id": "W18b",
+   "year_bc": 285,
+   "text": "Lysimachus drove Pyrrhus out of Macedonia."
+  },
+  {
+   "id": "W19",
+   "year_bc": 282,
+   "text": "Demetrius, son of Antigonus the One-Eyed, died.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "upper"
+   }
+  },
+  {
+   "id": "W20",
+   "year_bc": 282,
+   "text": "Ptolemy I, son of Lagus, king of Egypt, died, and his son Ptolemy II Philadelphos became king there.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "upper"
+   }
+  },
+  {
+   "id": "W21",
+   "year_bc": 281,
+   "text": "At Corupedium, Seleucus beat Lysimachus, who was killed.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "upper"
+   }
+  },
+  {
+   "id": "W22",
+   "year_bc": 281,
+   "text": "Ptolemy Ceraunus, a son of Ptolemy I, murdered Seleucus and made himself king of Macedonia.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "upper"
+   }
+  },
+  {
+   "id": "W23",
+   "year_bc": 279,
+   "text": "The Gauls under Bolgius invaded Macedonia, and King Ptolemy Ceraunus fell fighting them. Then another Gallic leader, Brennus, beat Sosthenes.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "upper"
+   }
+  },
+  {
+   "id": "W24",
+   "year_bc": 279,
+   "text": "The Gauls invaded Greece as far as Delphi. The Greeks beat them there, the Aetolians finished them off, and their leader Brennus took his own life.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "upper"
+   }
+  },
+  {
+   "id": "W25",
+   "year_bc": 277,
+   "text": "Antigonus, son of Demetrius, beat the Gauls near Lysimacheia and became king of Macedonia.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "upper"
+   }
+  },
+  {
+   "id": "W26",
+   "year_bc": 274,
+   "text": "Pyrrhus came back from Italy, beat Antigonus, son of Demetrius, and took over the Macedonian army.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "upper",
+    "roman": "upper"
+   }
+  },
+  {
+   "id": "R01",
+   "year_bc": 390,
+   "text": "Gauls under Brennus beat the Romans at the Allia, took Rome and burned it; only the Capitol held out.",
+   "who": {
+    "roman": "all"
+   }
+  },
+  {
+   "id": "R02",
+   "year_bc": 321,
+   "text": "The Samnites trapped a Roman army at the Caudine Forks and sent it under the yoke.",
+   "who": {
+    "roman": "all"
+   }
+  },
+  {
+   "id": "R03a",
+   "year_bc": 312,
+   "text": "Appius Claudius, as censor, built the Via Appia, a road from Rome south to Capua.",
+   "who": {
+    "roman": "all"
+   }
+  },
+  {
+   "id": "R03b",
+   "year_bc": 312,
+   "text": "Appius Claudius, as censor, also brought water to Rome by an aqueduct.",
+   "who": {
+    "roman": "all"
+   }
+  },
+  {
+   "id": "R04",
+   "year_bc": 315,
+   "text": "Over many years, Quintus Fabius won war after war: against the Samnites, at Sora and Allifae, against the Etruscans near Perusia and against the Umbrians at Mevania, and he triumphed more than once.",
+   "who": {
+    "roman": "all"
+   }
+  },
+  {
+   "who": {
+    "roman": "all"
+   },
+   "id": "R05a",
+   "year_bc": 295,
+   "text": "At Sentinum the consuls Fabius and Decius beat the Samnites and the Gauls; Decius was killed. The Etruscans had gone home before the battle to protect their own lands."
+  },
+  {
+   "who": {
+    "roman": "all"
+   },
+   "id": "R05b",
+   "year_bc": 295,
+   "text": "After Sentinum, Fabius held a triumph in Rome over the Gauls, the Etruscans and the Samnites."
+  },
+  {
+   "id": "R06",
+   "year_bc": 293,
+   "text": "Papirius beat the Samnites at Aquilonia.",
+   "who": {
+    "roman": "all"
+   }
+  },
+  {
+   "id": "R07",
+   "year_bc": 290,
+   "text": "Manius Curius beat the Samnites and the Sabines and triumphed twice.",
+   "who": {
+    "roman": "all"
+   }
+  },
+  {
+   "id": "R08",
+   "year_bc": 287,
+   "text": "The common people withdrew to the Janiculum over debts, and Quintus Hortensius carried laws to settle their complaints.",
+   "who": {
+    "roman": "all"
+   }
+  },
+  {
+   "id": "R09",
+   "year_bc": 283,
+   "text": "Dolabella beat the Boii and the Etruscans beside Lake Vadimon.",
+   "who": {
+    "roman": "all"
+   }
+  },
+  {
+   "id": "R10",
+   "year_bc": 282,
+   "text": "The Tarentines attacked a Roman fleet and insulted a Roman embassy, and Rome voted for war with Tarentum.",
+   "who": {
+    "roman": "all",
+    "carthaginian": "upper"
+   }
+  },
+  {
+   "id": "R11a",
+   "year_bc": 280,
+   "text": "Pyrrhus came to help Tarentum and beat the Romans at Heracleia.",
+   "who": {
+    "roman": "all",
+    "carthaginian": "all",
+    "macedonian": "all"
+   }
+  },
+  {
+   "id": "R11b",
+   "year_bc": 279,
+   "text": "Pyrrhus beat the Romans again at Asculum, at a heavy cost to his own army.",
+   "who": {
+    "roman": "all",
+    "carthaginian": "all",
+    "macedonian": "all"
+   }
+  },
+  {
+   "id": "R11c",
+   "year_bc": 275,
+   "text": "Manius Curius beat Pyrrhus near Beneventum; afterwards he held a triumph in Rome for that win.",
+   "who": {
+    "roman": "all",
+    "carthaginian": "all",
+    "macedonian": "all"
+   }
+  },
+  {
+   "who": {
+    "roman": "upper"
+   },
+   "id": "R12a",
+   "year_bc": 281,
+   "text": "Fabricius held a triumph over the Lucanians, Bruttii and Samnites."
+  },
+  {
+   "who": {
+    "roman": "upper"
+   },
+   "id": "R12b",
+   "year_bc": 280,
+   "text": "Fabricius went to Pyrrhus as an envoy."
+  },
+  {
+   "who": {
+    "roman": "upper"
+   },
+   "id": "R12c",
+   "year_bc": 279,
+   "text": "Coruncanius held a triumph over Vulsinii and Vulci."
+  },
+  {
+   "who": {
+    "roman": "upper"
+   },
+   "id": "R12d",
+   "year_bc": 278,
+   "text": "Fabricius held a triumph over the Samnites, Tarentines, Bruttii and Lucanians."
+  },
+  {
+   "id": "R13a",
+   "year_bc": 306,
+   "text": "Rome and Carthage renewed their treaty.",
+   "who": {
+    "roman": "upper",
+    "carthaginian": "upper"
+   }
+  },
+  {
+   "id": "R13b",
+   "year_bc": 279,
+   "text": "During the war with Pyrrhus, the Carthaginian admiral Mago offered Rome his support, and Rome and Carthage agreed a further treaty.",
+   "who": {
+    "roman": "upper",
+    "carthaginian": "upper"
+   }
+  },
+  {
+   "id": "R14",
+   "year_bc": 273,
+   "text": "The first embassy from Egypt came to Rome, and Rome sent colonists to Cosa and Paestum.",
+   "who": {
+    "roman": "upper"
+   }
+  },
+  {
+   "id": "C01",
+   "year_bc": 311,
+   "text": "Hamilcar's Carthaginian army beat Agathocles of Syracuse beside the river Himera.",
+   "who": {
+    "carthaginian": "all"
+   }
+  },
+  {
+   "id": "C02a",
+   "year_bc": 310,
+   "text": "Agathocles landed in Africa and beat a Carthaginian army under Hanno and Bomilcar.",
+   "who": {
+    "carthaginian": "all"
+   }
+  },
+  {
+   "id": "C02b",
+   "year_bc": 308,
+   "text": "Bomilcar tried to seize power in Carthage and was executed.",
+   "who": {
+    "carthaginian": "all"
+   }
+  },
+  {
+   "id": "C02c",
+   "year_bc": 307,
+   "text": "Agathocles's own soldiers murdered his sons.",
+   "who": {
+    "carthaginian": "all"
+   }
+  },
+  {
+   "id": "C03",
+   "year_bc": 288,
+   "text": "Agathocles, king of Syracuse, died.",
+   "who": {
+    "carthaginian": "all",
+    "roman": "upper"
+   }
+  },
+  {
+   "who": {
+    "carthaginian": "all",
+    "roman": "all",
+    "macedonian": "all"
+   },
+   "id": "C04a",
+   "year_bc": 278,
+   "text": "Sicilian cities asked Pyrrhus to help them against Carthage."
+  },
+  {
+   "who": {
+    "carthaginian": "all",
+    "roman": "all",
+    "macedonian": "all"
+   },
+   "id": "C04b",
+   "year_bc": 277,
+   "text": "Pyrrhus took Eryx."
+  },
+  {
+   "who": {
+    "carthaginian": "all",
+    "roman": "all",
+    "macedonian": "all"
+   },
+   "id": "C04c",
+   "year_bc": 276,
+   "text": "Pyrrhus gave up besieging Lilybaeum and beat the Carthaginians in a last battle. Sailing back to Italy, he was beaten at sea by the Carthaginian fleet."
+  },
+  {
+   "who": {
+    "carthaginian": "all"
+   },
+   "id": "C05a",
+   "year_bc": 275,
+   "text": "Hieron was made a general at Syracuse."
+  },
+  {
+   "who": {
+    "carthaginian": "all"
+   },
+   "id": "C05b",
+   "year_bc": 274,
+   "text": "The Mamertines beat Hieron; then he took Mylae."
+  },
+  {
+   "id": "F01",
+   "kind": "feeling",
+   "year_bc": null,
+   "text": "You revere Alexander of Macedon as the greatest general who ever lived.",
+   "who": {
+    "roman": "all"
+   }
+  },
+  {
+   "id": "F02",
+   "kind": "feeling",
+   "year_bc": null,
+   "text": "You revere Alexander, son of Philip, as the greatest king and general who ever lived, and Philip as the king who made Macedon great; you are proud of them, as every Macedonian is.",
+   "who": {
+    "macedonian": "all"
+   }
+  },
+  {
+   "id": "N01",
+   "kind": "now",
+   "year_bc": 272,
+   "text": "Rome holds Roma, Neapolis, Cosentia in Bruttium and Brundisium in Calabria. Rome is at war with the Etruscan League, which holds Velathri, Ariminum and Alalia on Corsica.",
+   "who": {
+    "roman": "all",
+    "carthaginian": "upper",
+    "macedonian": "upper"
+   }
+  },
+  {
+   "id": "N02",
+   "kind": "now",
+   "year_bc": 272,
+   "text": "Hiero II holds Syracusae and trades with Rome and with Pyrrhus.",
+   "who": {
+    "roman": "all",
+    "carthaginian": "all"
+   }
+  },
+  {
+   "id": "N03",
+   "kind": "now",
+   "year_bc": 272,
+   "text": "Carthage holds Carthago, Lilybaeum in Sicily, Karalis in Sardinia, and Qart Hadasht and Ibossim in Iberia. It protects Libya and Nova Carthago, and is at war with the Turdetani.",
+   "who": {
+    "carthaginian": "all"
+   }
+  },
+  {
+   "id": "N04",
+   "kind": "now",
+   "year_bc": 272,
+   "text": "Carthage holds Lilybaeum in Sicily and Karalis in Sardinia.",
+   "who": {
+    "roman": "all"
+   }
+  },
+  {
+   "id": "N05",
+   "kind": "now",
+   "year_bc": 272,
+   "text": "Antigonos II Gonatas, son of Demetrius, holds Pella, and Pulpudeva in Thrace. He protects Athens, is allied with Sparta, and is at war with Tylis.",
+   "who": {
+    "macedonian": "all"
+   }
+  },
+  {
+   "id": "N06",
+   "kind": "now",
+   "year_bc": 272,
+   "text": "Antigonos II Gonatas, son of Demetrius, rules Macedon and holds Pella.",
+   "who": {
+    "roman": "upper",
+    "carthaginian": "upper"
+   }
+  },
+  {
+   "id": "N07",
+   "kind": "now",
+   "year_bc": 272,
+   "text": "Pyrrhus is alive. He rules Epirus, holds Apollonia and Larissa in Thessaly, and is at war with Sparta, where Areus is king.",
+   "who": {
+    "macedonian": "all",
+    "roman": "upper",
+    "carthaginian": "upper"
+   }
+  },
+  {
+   "id": "N08",
+   "kind": "now",
+   "year_bc": 272,
+   "text": "Ptolemy II Philadelphos, son of Ptolemy I, rules Egypt, holding Alexandria and Memphis, and is overlord of Cyprus; he is at war with Cyrenaica.",
+   "who": {
+    "macedonian": "all",
+    "roman": "upper",
+    "carthaginian": "upper"
+   }
+  },
+  {
+   "id": "N09",
+   "kind": "now",
+   "year_bc": 272,
+   "text": "Antiochos I Soter, son of Seleucus, holds Antioch and Syria and is overlord of Sardes, Media, Persia, Parthava, Sagartia, Drangiana and Aria. He and Ptolemy II are not at war.",
+   "who": {
+    "macedonian": "all",
+    "roman": "upper",
+    "carthaginian": "upper"
+   }
+  },
+  {
+   "id": "W04b",
+   "year_bc": 331,
+   "order": 2,
+   "text": "Alexander beat Darius again, at Gaugamela, and took his empire.",
+   "who": {
+    "macedonian": "all",
+    "carthaginian": "all",
+    "roman": "all"
+   }
+  },
+  {
+   "id": "F03",
+   "kind": "feeling",
+   "year_bc": null,
+   "text": "You honour Rome's gods in their temples: Jupiter Victor, Quirinus, Victoria, Salus, Venus and Bellona; and Aesculapius, brought from Epidaurus to end a plague.",
+   "who": {
+    "roman": "all"
+   }
+  },
+  {
+   "id": "F04",
+   "kind": "feeling",
+   "year_bc": null,
+   "text": "You honour Romulus, Rome's founder, who with his brother Remus was nursed by a she-wolf; the Ogulnii set up a statue of the wolf and the twins in Rome.",
+   "who": {
+    "roman": "all"
+   }
+  },
+  {
+   "id": "F05",
+   "kind": "feeling",
+   "year_bc": null,
+   "text": "You honour the great Romans of your own and your fathers' time: Quintus Fabius, who won war after war; Decius Mus, who gave his life to the gods at Sentinum; Papirius, who beat the Samnites at Aquilonia; and Manius Curius, who beat the Samnites, the Sabines and Pyrrhus.",
+   "who": {
+    "roman": "all"
+   }
+  },
+  {
+   "id": "F06",
+   "kind": "feeling",
+   "year_bc": null,
+   "text": "The old kings of Macedon, Philip and Alexander among them, descended from Heracles, son of Zeus, through Temenus of Argos, and you honour Heracles as their forefather.",
+   "who": {
+    "macedonian": "all"
+   }
+  },
+  {
+   "id": "F07",
+   "kind": "feeling",
+   "year_bc": null,
+   "text": "You honour Carthage's gods: Baal Hammon and Tanit above all, and Melqart and Eshmun, who have their own temples in the city.",
+   "who": {
+    "carthaginian": "all"
+   }
+  },
+  {
+   "id": "F08",
+   "kind": "feeling",
+   "year_bc": null,
+   "text": "You honour the generals who held Sicily for Carthage against Syracuse, like Hamilcar, who beat Agathocles beside the river Himera.",
+   "who": {
+    "carthaginian": "all"
+   }
+  }
+ ]
+}
