@@ -1,4 +1,4 @@
-# rome2-ai
+# llms-as-game-npcs
 
 This is an experiment designed to see if Local models could be used to enhance user experiences in games by allowing them to control npc's and systems in-game as if the user were playing against real opponents with complex inner thoughts and unique decision-making paths. In this case the LLM agents play historical rulers, with Total War: Rome II as the game chosen due to its mechanics and setting. The rulers have a knowledge cutoff of 272 BC appropriate to the game start, and each ruler is a unique individual with memory of earlier turns and battle reports that are delayed by distance and period-accurate travel conditions, which are all factored into every decision made, modified by their personality and around 200 other factors like recklessness, honor, trauma, dignitas(Roman virtue values), and desire to emulate other characters.
 
